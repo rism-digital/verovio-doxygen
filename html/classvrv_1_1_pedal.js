@@ -10,11 +10,12 @@ var classvrv_1_1_pedal =
     [ "EndsWithBounce", "classvrv_1_1_pedal.html#a494fad59b2cb35cba023a5c0a4f88cc0", null ],
     [ "EndsWithBounce", "classvrv_1_1_pedal.html#a06e5a67b00c9c8f8e560d174c36fb309", null ],
     [ "GetClassName", "classvrv_1_1_pedal.html#af24a83a273daf5c3ab0e72e0a5127505", null ],
-    [ "GetPedalForm", "classvrv_1_1_pedal.html#a09cba0ba9a6158ff73a97718a518f8fa", null ],
+    [ "GetDrawingStyle", "classvrv_1_1_pedal.html#a1a427a99a7ea7f42422e476ac7a4c14e", null ],
     [ "GetPedalGlyph", "classvrv_1_1_pedal.html#a07a9260b7a5e4999fdd32d1bbd10c6d3", null ],
     [ "GetTimePointInterface", "classvrv_1_1_pedal.html#ab243eb990a388a5259ea2c1e2d90fc0d", null ],
     [ "GetTimePointInterface", "classvrv_1_1_pedal.html#a737339b0c5f99d825e422af863105482", null ],
     [ "GetTimeSpanningInterface", "classvrv_1_1_pedal.html#a8e8433ff619574bfdd28d77105e64110", null ],
     [ "GetTimeSpanningInterface", "classvrv_1_1_pedal.html#a94793761ed37668ea956bc78d8e0c703", null ],
-    [ "Reset", "classvrv_1_1_pedal.html#a2261ebf8824e419224c376fa42b1db70", null ]
+    [ "Reset", "classvrv_1_1_pedal.html#a2261ebf8824e419224c376fa42b1db70", null ],
+    [ "SetDrawingStyle", "classvrv_1_1_pedal.html#a1e1ccd2aa6c844f78dfda386722a446e", null ]
 ];

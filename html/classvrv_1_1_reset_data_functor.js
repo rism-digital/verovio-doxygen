@@ -33,6 +33,7 @@ var classvrv_1_1_reset_data_functor =
     [ "VisitNote", "classvrv_1_1_reset_data_functor.html#a09dad5f775bbe7baeda902ac2c21fa41", null ],
     [ "VisitObject", "classvrv_1_1_reset_data_functor.html#a7cabb905452e6f2221d88b2cfc006496", null ],
     [ "VisitPage", "classvrv_1_1_reset_data_functor.html#a943e51bbb5a6a93741cabfd171920281", null ],
+    [ "VisitPedal", "classvrv_1_1_reset_data_functor.html#aab521e7b63a3d2c126f9fadb26211af7", null ],
     [ "VisitRefrain", "classvrv_1_1_reset_data_functor.html#a4bed47aad375edea3b3267b9a1aa1f3a", null ],
     [ "VisitRepeatMark", "classvrv_1_1_reset_data_functor.html#a53f821d4f14732621644dd5ae7ddc232", null ],
     [ "VisitRest", "classvrv_1_1_reset_data_functor.html#a61c902ab708a7c4b85cdc54a44de391c", null ],
