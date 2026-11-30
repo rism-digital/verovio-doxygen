@@ -2637,6 +2637,8 @@
     <member refid="classvrv_1_1_device_context_1a50044b797f183ccb01274eb5cc6bb4e8" kind="function"><name>GetMusicGlyph</name></member>
     <member refid="classvrv_1_1_device_context_1a98b03a16d2a3ead9ac3d7e3bafe2490d" kind="function"><name>DrawPlaceholder</name></member>
     <member refid="classvrv_1_1_device_context_1a3e1c874b1a3f037f6dfda23e7c2647b9" kind="function"><name>ApplyOffset</name></member>
+    <member refid="classvrv_1_1_device_context_1a3599bd1688724bfa4a11ead025694eee" kind="function"><name>CreateGraphicPlaceholder</name></member>
+    <member refid="classvrv_1_1_device_context_1a8abe8142c1ea3e57e729e0e2e2d8b793" kind="function"><name>DrawGraphicBoundingBox</name></member>
     <member refid="classvrv_1_1_device_context_1a135649ef93deb35278b06dbc541b24d5" kind="function"><name>SetCustomGraphicColor</name></member>
     <member refid="classvrv_1_1_device_context_1a38235e843ab93fa1fe79ec8af24e1f45" kind="function"><name>SetCustomGraphicAttributes</name></member>
     <member refid="classvrv_1_1_device_context_1afd76f01c9742de3d4a0446f905b1003b" kind="function"><name>UseGlobalStyling</name></member>
@@ -3808,6 +3810,10 @@
     <member refid="classvrv_1_1_floating_positioner_1af826adf8c650a5e8ff858f7179da56b3" kind="function"><name>AdjustExtenders</name></member>
     <member refid="classvrv_1_1_floating_positioner_1a41e76ae10db9e8cb08ea407aa8c4bbd9" kind="function"><name>GetSpaceBelow</name></member>
     <member refid="classvrv_1_1_floating_positioner_1af47842971525f2065e7dc49bdd0f60e5" kind="function"><name>HasVerticalContentOverlap</name></member>
+  </compound>
+  <compound refid="structvrv_1_1_svg_device_context_1_1_floating_span_graphic" kind="struct"><name>vrv::SvgDeviceContext::FloatingSpanGraphic</name>
+    <member refid="structvrv_1_1_svg_device_context_1_1_floating_span_graphic_1aede4a7b8a2e470f550dfdab5162111e7" kind="variable"><name>graphicID</name></member>
+    <member refid="structvrv_1_1_svg_device_context_1_1_floating_span_graphic_1a947ff1693c85208186c8473360380791" kind="variable"><name>drawnPositioners</name></member>
   </compound>
   <compound refid="structvrv_1_1_font_store_1_1_font_file" kind="struct"><name>vrv::FontStore::FontFile</name>
     <member refid="structvrv_1_1_font_store_1_1_font_file_1a508b1cc1cbb6c50b33a82400a92a25de" kind="variable"><name>m_weight</name></member>
@@ -9983,12 +9989,14 @@
     <member refid="classvrv_1_1_svg_device_context_1a9b82e2625b53dcd637d53b0b8a397a96" kind="variable"><name>m_pageNode</name></member>
     <member refid="classvrv_1_1_svg_device_context_1a79fab8345d12d615353d646d0fbc4977" kind="variable"><name>m_currentNode</name></member>
     <member refid="classvrv_1_1_svg_device_context_1ab31fe6357db3d17a24c70852a152aeb9" kind="variable"><name>m_svgNodeStack</name></member>
+    <member refid="classvrv_1_1_svg_device_context_1ab822e7d9e232d42b57aa2d361c256b62" kind="variable"><name>m_graphicPlaceholders</name></member>
+    <member refid="classvrv_1_1_svg_device_context_1a6236849675c89929b5fc8f7790c32f6b" kind="variable"><name>m_floatingSpanGraphics</name></member>
     <member refid="classvrv_1_1_svg_device_context_1a0c4a124f95be1529a2d6392253c70023" kind="variable"><name>m_mmOutput</name></member>
     <member refid="classvrv_1_1_svg_device_context_1ae076153409413acb47bb96c956887c94" kind="variable"><name>m_showHidden</name></member>
     <member refid="classvrv_1_1_svg_device_context_1a89043a67354672f664125a38335bb1a7" kind="variable"><name>m_facsimile</name></member>
     <member refid="classvrv_1_1_svg_device_context_1aeecbb65f37519370932e63cd3bfffe4b" kind="variable"><name>m_svgBoundingBoxes</name></member>
     <member refid="classvrv_1_1_svg_device_context_1ab12ac974a85bad184611cd9279a9fb7a" kind="variable"><name>m_svgContentBoundingBoxes</name></member>
-    <member refid="classvrv_1_1_svg_device_context_1ac937080a5abb2279d25546948b8d4e15" kind="variable"><name>m_textBoundingBoxNodes</name></member>
+    <member refid="classvrv_1_1_svg_device_context_1a2a86922c045d4054e1f1c9aea564c033" kind="variable"><name>m_boundingBoxNodes</name></member>
     <member refid="classvrv_1_1_svg_device_context_1a88f621fa5b159ddfc8c5ed63583c0a40" kind="variable"><name>m_svgViewBox</name></member>
     <member refid="classvrv_1_1_svg_device_context_1a2c965223da045c62c00022bdc4bf8995" kind="variable"><name>m_html5</name></member>
     <member refid="classvrv_1_1_svg_device_context_1a1bab58ca676db44ed4bacc143f039311" kind="variable"><name>m_css</name></member>
@@ -10002,6 +10010,8 @@
     <member refid="classvrv_1_1_svg_device_context_1a103a0745d2b08c0214d72930965612a1" kind="variable"><name>m_textAsPaths</name></member>
     <member refid="classvrv_1_1_svg_device_context_1afee663261898ba2445f1482ed73ce470" kind="variable"><name>m_docId</name></member>
     <member refid="classvrv_1_1_svg_device_context_1ab0a402361306d2957ab9be9ba2c24393" kind="function"><name>ApplyOffset</name></member>
+    <member refid="classvrv_1_1_svg_device_context_1ad36227b979263a884e07fd451fc9370f" kind="function"><name>CreateGraphicPlaceholder</name></member>
+    <member refid="classvrv_1_1_svg_device_context_1a823718d6c5303bd32e0c53b444b66837" kind="function"><name>DrawGraphicBoundingBox</name></member>
     <member refid="classvrv_1_1_svg_device_context_1ae747f2e0c21d2d1d777e8c429a909649" kind="function"><name>SetCustomGraphicColor</name></member>
     <member refid="classvrv_1_1_svg_device_context_1ad4787278c4b3bd9fc2ab8d72162223e5" kind="function"><name>SetCustomGraphicAttributes</name></member>
     <member refid="classvrv_1_1_svg_device_context_1aa978c5f1995e03c72f491407086894eb" kind="function"><name>AppendIdAndClass</name></member>
@@ -10025,8 +10035,7 @@
     <member refid="classvrv_1_1_svg_device_context_1a2b329795c6187baeeddc831782e1918e" kind="function"><name>SetTextEmbedFont</name></member>
     <member refid="classvrv_1_1_svg_device_context_1a606793969633cdac6c7fc30ee530d6e1" kind="function"><name>SetTextAsPaths</name></member>
     <member refid="classvrv_1_1_svg_device_context_1a98b9adbbd2c5998c9e219fbc51a89700" kind="function"><name>CopyFileToStream</name></member>
-    <member refid="classvrv_1_1_svg_device_context_1a9c5ad4036cfe9cefc1e9cedd34eefd96" kind="function"><name>DrawSvgBoundingBox</name></member>
-    <member refid="classvrv_1_1_svg_device_context_1a7edfbbfa776e4beff65e4b0d04911b13" kind="function"><name>StartBoundingBoxGraphic</name></member>
+    <member refid="classvrv_1_1_svg_device_context_1a11e7011b60f320821c7ac3e6394c7f08" kind="function"><name>StartBoundingBoxGraphic</name></member>
     <member refid="classvrv_1_1_svg_device_context_1ad54ccf427dc297c450a39ae1bbf3ddf4" kind="function"><name>DrawSvgBoundingBoxRectangle</name></member>
     <member refid="classvrv_1_1_svg_device_context_1a7abe1801d138c3b4c28bf0df55c27f1c" kind="function"><name>VrvTextFont</name></member>
     <member refid="classvrv_1_1_svg_device_context_1acd44e950a2c3446f70a4a13cc90eb17d" kind="function"><name>VrvTextFontFallback</name></member>

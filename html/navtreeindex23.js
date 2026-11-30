@@ -1,5 +1,7 @@
 var NAVTREEINDEX23 =
 {
+"classvrv_1_1_ossia.html#a33555f15130640f3efb09c5a09922ab3":[1,0,0,327,4],
+"classvrv_1_1_ossia.html#a374a4bc3ce51dd041ce7071ed2811cfe":[1,0,0,327,24],
 "classvrv_1_1_ossia.html#a38f1fcb375d1ae2e94c12721547e1c96":[1,0,0,327,25],
 "classvrv_1_1_ossia.html#a3f1647794fb5221f74aa85a653619939":[1,0,0,327,29],
 "classvrv_1_1_ossia.html#a48ee8485bf5f3adb6d190b077e3e764b":[1,0,0,327,20],
@@ -247,7 +249,5 @@ var NAVTREEINDEX23 =
 "classvrv_1_1_phrase.html#a4fcd76890ca606b8c40a5a94610ee62b":[1,0,0,340,1],
 "classvrv_1_1_phrase.html#a64f3c28f7cda9be40cd6d28c492e837d":[1,0,0,340,4],
 "classvrv_1_1_phrase.html#a932c6566da05faa0d8709ba7f9bdfd22":[1,0,0,340,2],
-"classvrv_1_1_phrase.html#ab64e689bec01f5b27bdee2df0f005668":[1,0,0,340,6],
-"classvrv_1_1_phrase.html#aceaeb06568d7f04c59ac4e4d6fe7f7de":[1,0,0,340,0],
-"classvrv_1_1_pitch_inflection.html":[1,0,0,341]
+"classvrv_1_1_phrase.html#ab64e689bec01f5b27bdee2df0f005668":[1,0,0,340,6]
 };

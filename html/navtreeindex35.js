@@ -1,5 +1,9 @@
 var NAVTREEINDEX35 =
 {
+"structvrv_1_1_font_store_1_1_glyph_metrics.html#a3f6845d96cad4898e00b2ac1c8a74295":[1,0,0,205,4,6],
+"structvrv_1_1_font_store_1_1_glyph_metrics.html#a4bd0a79f0e01bcebf21b91412870224f":[1,0,0,205,4,0],
+"structvrv_1_1_font_store_1_1_glyph_metrics.html#a63f7ac4fa6a6ee6ef41173c73ce7ade4":[1,0,0,205,4,5],
+"structvrv_1_1_font_store_1_1_glyph_metrics.html#aa54e0b5d9a8178dbeacd2d90560f6891":[1,0,0,205,4,4],
 "structvrv_1_1_font_store_1_1_glyph_metrics.html#ab6d219f9bb3ac61e54cf93be8dafe727":[1,0,0,205,4,3],
 "structvrv_1_1_font_store_1_1_glyph_metrics.html#ae3ee9f1aefd4be1252bc256ab4d9efef":[1,0,0,205,4,2],
 "structvrv_1_1_font_store_1_1_glyph_placement.html":[1,0,0,205,5],
