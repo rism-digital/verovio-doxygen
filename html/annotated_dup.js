@@ -251,6 +251,7 @@ var annotated_dup =
       [ "MEIInput", "classvrv_1_1_m_e_i_input.html", "classvrv_1_1_m_e_i_input" ],
       [ "MEIInputExtended", "classvrv_1_1_m_e_i_input_extended.html", "classvrv_1_1_m_e_i_input_extended" ],
       [ "MusicXmlInput", "classvrv_1_1_music_xml_input.html", "classvrv_1_1_music_xml_input" ],
+      [ "MusicXmlOutput", "classvrv_1_1_music_xml_output.html", "classvrv_1_1_music_xml_output" ],
       [ "PAEOutput", "classvrv_1_1_p_a_e_output.html", "classvrv_1_1_p_a_e_output" ],
       [ "PAEInput", "classvrv_1_1_p_a_e_input.html", "classvrv_1_1_p_a_e_input" ],
       [ "VolpianoInput", "classvrv_1_1_volpiano_input.html", "classvrv_1_1_volpiano_input" ],

@@ -1415,6 +1415,7 @@ var hierarchy =
       [ "vrv::MEIOutput", "classvrv_1_1_m_e_i_output.html", [
         [ "vrv::MEIOutputExtended", "classvrv_1_1_m_e_i_output_extended.html", null ]
       ] ],
+      [ "vrv::MusicXmlOutput", "classvrv_1_1_music_xml_output.html", null ],
       [ "vrv::PAEOutput", "classvrv_1_1_p_a_e_output.html", null ]
     ] ],
     [ "vrv::PageMilestoneInterface", "classvrv_1_1_page_milestone_interface.html", [

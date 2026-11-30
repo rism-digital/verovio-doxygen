@@ -232,6 +232,12 @@ std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" hre
 <tr class="memitem:ad9663f5e31458ce254cdd35f323021ca"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classvrv_1_1_toolkit.html#ad9663f5e31458ce254cdd35f323021ca">RenderToMIDIJsonFile</a> (const std::string &amp;filename)</td></tr>
 <tr class="memdesc:ad9663f5e31458ce254cdd35f323021ca"><td class="mdescLeft">&#160;</td><td class="mdescRight">Render the document to MIDI as JSON and save it to the file.  <a href="classvrv_1_1_toolkit.html#ad9663f5e31458ce254cdd35f323021ca">More...</a><br /></td></tr>
 <tr class="separator:ad9663f5e31458ce254cdd35f323021ca"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae61024a1e9a2bb92544ed7a1e3fcb85c"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classvrv_1_1_toolkit.html#ae61024a1e9a2bb92544ed7a1e3fcb85c">ExportToMusicXML</a> ()</td></tr>
+<tr class="memdesc:ae61024a1e9a2bb92544ed7a1e3fcb85c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Export the loaded score as partwise MusicXML.  <a href="classvrv_1_1_toolkit.html#ae61024a1e9a2bb92544ed7a1e3fcb85c">More...</a><br /></td></tr>
+<tr class="separator:ae61024a1e9a2bb92544ed7a1e3fcb85c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac030b34228a8aca42b15987bd0179529"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classvrv_1_1_toolkit.html#ac030b34228a8aca42b15987bd0179529">ExportToMusicXMLFile</a> (const std::string &amp;filename)</td></tr>
+<tr class="memdesc:ac030b34228a8aca42b15987bd0179529"><td class="mdescLeft">&#160;</td><td class="mdescRight">Export the loaded score to a partwise MusicXML file.  <a href="classvrv_1_1_toolkit.html#ac030b34228a8aca42b15987bd0179529">More...</a><br /></td></tr>
+<tr class="separator:ac030b34228a8aca42b15987bd0179529"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a572174dc1e44773a2ab83a0ac79b479c"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classvrv_1_1_toolkit.html#a572174dc1e44773a2ab83a0ac79b479c">RenderToPAE</a> ()</td></tr>
 <tr class="memdesc:a572174dc1e44773a2ab83a0ac79b479c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Render a document to Plaine &amp; Easie code.  <a href="classvrv_1_1_toolkit.html#a572174dc1e44773a2ab83a0ac79b479c">More...</a><br /></td></tr>
 <tr class="separator:a572174dc1e44773a2ab83a0ac79b479c"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -563,6 +569,54 @@ Protected Attributes</h2></td></tr>
 
 <p>Return the editor status - experimental code not to rely on. </p>
 <dl class="section return"><dt>Returns</dt><dd>The editor status as a string </dd></dl>
+
+</div>
+</div>
+<a id="ae61024a1e9a2bb92544ed7a1e3fcb85c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae61024a1e9a2bb92544ed7a1e3fcb85c">&#9670;&nbsp;</a></span>ExportToMusicXML()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string vrv::Toolkit::ExportToMusicXML </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Export the loaded score as partwise MusicXML. </p>
+<dl class="section return"><dt>Returns</dt><dd>The MusicXML as a string, or an empty string on failure </dd></dl>
+
+</div>
+</div>
+<a id="ac030b34228a8aca42b15987bd0179529"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac030b34228a8aca42b15987bd0179529">&#9670;&nbsp;</a></span>ExportToMusicXMLFile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool vrv::Toolkit::ExportToMusicXMLFile </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>filename</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Export the loaded score to a partwise MusicXML file. </p>
+<dl class="section remark"><dt>Remarks</dt><dd>nojs</dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">filename</td><td>The output filename </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>True if the file was successfully written </dd></dl>
 
 </div>
 </div>
@@ -2229,7 +2283,7 @@ Protected Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><b>vrv</b></li><li class="navelem"><a class="el" href="classvrv_1_1_toolkit.html">Toolkit</a></li>
-    <li class="footer">Generated on Mon Nov 30 2026 14:20:45 for Verovio by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Mon Nov 30 2026 14:22:31 for Verovio by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>

@@ -133,6 +133,7 @@ var files_dup =
     [ "iohumdrum.h", "iohumdrum_8h_source.html", null ],
     [ "iomei.h", "iomei_8h_source.html", null ],
     [ "iomusxml.h", "iomusxml_8h_source.html", null ],
+    [ "iomusxmloutput.h", "iomusxmloutput_8h_source.html", null ],
     [ "iopae.h", "iopae_8h_source.html", null ],
     [ "iovolpiano.h", "iovolpiano_8h_source.html", null ],
     [ "justifyfunctor.h", "justifyfunctor_8h_source.html", null ],

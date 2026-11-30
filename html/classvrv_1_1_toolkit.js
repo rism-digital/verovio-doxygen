@@ -9,6 +9,8 @@ var classvrv_1_1_toolkit =
     [ "Edit", "classvrv_1_1_toolkit.html#a25adbe86763cca1c51603b9e4c4831f3", null ],
     [ "EditResponse", "classvrv_1_1_toolkit.html#ab2c9f9cecbb6e3b498cb73c1d8c10fbb", null ],
     [ "EditStatus", "classvrv_1_1_toolkit.html#a82b0ec75b2e6d36cae2cbfdadd12ec7d", null ],
+    [ "ExportToMusicXML", "classvrv_1_1_toolkit.html#ae61024a1e9a2bb92544ed7a1e3fcb85c", null ],
+    [ "ExportToMusicXMLFile", "classvrv_1_1_toolkit.html#ac030b34228a8aca42b15987bd0179529", null ],
     [ "GetAvailableOptions", "classvrv_1_1_toolkit.html#a2ca1aa7fcc49d2b8b7717dec136c5e86", null ],
     [ "GetCString", "group__nodoc.html#ga409f7f6411678f02d7bc9a73be29c7d6", null ],
     [ "GetDefaultOptions", "classvrv_1_1_toolkit.html#a33570df5ac75d86628a7db641d83ec8b", null ],

@@ -3,6 +3,7 @@
   <compounddef id="classvrv_1_1_output" kind="class" language="C++" prot="public" abstract="yes">
     <compoundname>vrv::Output</compoundname>
     <derivedcompoundref refid="classvrv_1_1_m_e_i_output" prot="public" virt="non-virtual">vrv::MEIOutput</derivedcompoundref>
+    <derivedcompoundref refid="classvrv_1_1_music_xml_output" prot="public" virt="non-virtual">vrv::MusicXmlOutput</derivedcompoundref>
     <derivedcompoundref refid="classvrv_1_1_p_a_e_output" prot="public" virt="non-virtual">vrv::PAEOutput</derivedcompoundref>
     <includes refid="iobase_8h" local="no">iobase.h</includes>
       <sectiondef kind="protected-attrib">
@@ -91,6 +92,7 @@
         <argsstring>()=0</argsstring>
         <name>Export</name>
         <reimplementedby refid="classvrv_1_1_m_e_i_output_1acb24963f5cf79d29b199e530c40583bc">Export</reimplementedby>
+        <reimplementedby refid="classvrv_1_1_music_xml_output_1adba51069b145f3418478157a07f44a17">Export</reimplementedby>
         <reimplementedby refid="classvrv_1_1_p_a_e_output_1a888221542f8f4ad3728540a74a9ea355">Export</reimplementedby>
         <briefdescription>
 <para>Main method for exporting the data. </para>
@@ -175,9 +177,15 @@
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="4">
+      <node id="5">
         <label>vrv::PAEOutput</label>
         <link refid="classvrv_1_1_p_a_e_output"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>vrv::MusicXmlOutput</label>
+        <link refid="classvrv_1_1_music_xml_output"/>
         <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
