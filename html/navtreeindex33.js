@@ -1,5 +1,6 @@
 var NAVTREEINDEX33 =
 {
+"classvrv_1_1_view.html#a5f538ab501c4e9c232c76852e1a5dfb2":[1,0,0,458,192],
 "classvrv_1_1_view.html#a63a1674d9b36c2b1d1ccb358cc968961":[1,0,0,458,212],
 "classvrv_1_1_view.html#a6497c22584cbfd87df72917d2d478450":[1,0,0,458,25],
 "classvrv_1_1_view.html#a651558f192674df0282bd069fb7a8e9c":[1,0,0,458,95],
@@ -232,8 +233,8 @@ var NAVTREEINDEX33 =
 "fontstore_8h_source.html":[2,0,109],
 "fraction_8h_source.html":[2,0,110],
 "ftrem_8h_source.html":[2,0,111],
-"functions.html":[1,3,0],
 "functions.html":[1,3,0,0],
+"functions.html":[1,3,0],
 "functions_b.html":[1,3,0,1],
 "functions_c.html":[1,3,0,2],
 "functions_d.html":[1,3,0,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX33 =
 "functions_func_e.html":[1,3,1,4],
 "functions_func_f.html":[1,3,1,5],
 "functions_func_g.html":[1,3,1,6],
-"functions_func_h.html":[1,3,1,7],
-"functions_func_i.html":[1,3,1,8]
+"functions_func_h.html":[1,3,1,7]
 };

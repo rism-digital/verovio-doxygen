@@ -1,5 +1,7 @@
 var NAVTREEINDEX24 =
 {
+"classvrv_1_1_phrase.html#a36b1cd2220c66943455904b5901ca420":[1,0,0,341,7],
+"classvrv_1_1_phrase.html#a4fcd76890ca606b8c40a5a94610ee62b":[1,0,0,341,1],
 "classvrv_1_1_phrase.html#a64f3c28f7cda9be40cd6d28c492e837d":[1,0,0,341,4],
 "classvrv_1_1_phrase.html#a932c6566da05faa0d8709ba7f9bdfd22":[1,0,0,341,2],
 "classvrv_1_1_phrase.html#ab64e689bec01f5b27bdee2df0f005668":[1,0,0,341,6],
@@ -195,13 +197,12 @@ var NAVTREEINDEX24 =
 "classvrv_1_1_prepare_milestones_functor.html#af71adc893ce571f99b18558454e72456":[1,0,0,364,9],
 "classvrv_1_1_prepare_pedals_functor.html":[1,0,0,358],
 "classvrv_1_1_prepare_pedals_functor.html#a1659fec8302ddd96913a98f12702eed8":[1,0,0,358,2],
-"classvrv_1_1_prepare_pedals_functor.html#a1df3a50ac3f371882a32761b6e3b2414":[1,0,0,358,4],
-"classvrv_1_1_prepare_pedals_functor.html#a2a74dd2ad1f346256acd16f459ab4278":[1,0,0,358,7],
-"classvrv_1_1_prepare_pedals_functor.html#a2e92281b95d352f6b9e1c8b1be9fed7b":[1,0,0,358,3],
-"classvrv_1_1_prepare_pedals_functor.html#a3dc01f0c29681eb00b01dcf784fc2ae7":[1,0,0,358,6],
+"classvrv_1_1_prepare_pedals_functor.html#a1df3a50ac3f371882a32761b6e3b2414":[1,0,0,358,3],
+"classvrv_1_1_prepare_pedals_functor.html#a2a74dd2ad1f346256acd16f459ab4278":[1,0,0,358,6],
+"classvrv_1_1_prepare_pedals_functor.html#a3dc01f0c29681eb00b01dcf784fc2ae7":[1,0,0,358,5],
 "classvrv_1_1_prepare_pedals_functor.html#a60ef178240b80dff66fe9464974daab6":[1,0,0,358,1],
 "classvrv_1_1_prepare_pedals_functor.html#a707c18dacfa05531d004718cdbce67a4":[1,0,0,358,0],
-"classvrv_1_1_prepare_pedals_functor.html#aaf7acfbf6fd9b001cf1185f3a8ba1935":[1,0,0,358,5],
+"classvrv_1_1_prepare_pedals_functor.html#aaf7acfbf6fd9b001cf1185f3a8ba1935":[1,0,0,358,4],
 "classvrv_1_1_prepare_plist_functor.html":[1,0,0,353],
 "classvrv_1_1_prepare_plist_functor.html#a26d07524cf6d94b60ff9601000ed4592":[1,0,0,353,1],
 "classvrv_1_1_prepare_plist_functor.html#a2fe459a478b0485e6a8269685edea1aa":[1,0,0,353,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX24 =
 "classvrv_1_1_prepare_time_pointing_functor.html#ae2b45cb9140e792f8a5b7a745c6756de":[1,0,0,355,3],
 "classvrv_1_1_prepare_time_pointing_functor.html#aed06d95defe7e8f33f63e1b06570e43e":[1,0,0,355,1],
 "classvrv_1_1_prepare_time_pointing_functor.html#aff86abec74df36b752bb069dc6d1ffdd":[1,0,0,355,7],
-"classvrv_1_1_prepare_time_spanning_functor.html":[1,0,0,356],
-"classvrv_1_1_prepare_time_spanning_functor.html#a000ec7a74f095d9d925efed392bde285":[1,0,0,356,2]
+"classvrv_1_1_prepare_time_spanning_functor.html":[1,0,0,356]
 };

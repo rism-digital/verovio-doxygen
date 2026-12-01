@@ -4,6 +4,7 @@
     <compoundname>vrv::PreparePedalsFunctor</compoundname>
     <basecompoundref refid="classvrv_1_1_doc_functor" prot="public" virt="non-virtual">vrv::DocFunctor</basecompoundref>
     <includes refid="preparedatafunctor_8h" local="no">preparedatafunctor.h</includes>
+    <innerclass refid="structvrv_1_1_prepare_pedals_functor_1_1_active_pedal_segment" prot="private">vrv::PreparePedalsFunctor::ActivePedalSegment</innerclass>
       <sectiondef kind="user-defined">
       <header>Constructors, destructors</header>
       <memberdef kind="function" id="classvrv_1_1_prepare_pedals_functor_1a707c18dacfa05531d004718cdbce67a4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
@@ -38,24 +39,6 @@
       </memberdef>
       </sectiondef>
       <sectiondef kind="user-defined">
-      <memberdef kind="function" id="classvrv_1_1_prepare_pedals_functor_1a2e92281b95d352f6b9e1c8b1be9fed7b" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
-        <type>FunctorCode</type>
-        <definition>FunctorCode vrv::PreparePedalsFunctor::VisitMeasureEnd</definition>
-        <argsstring>(Measure *measure) override</argsstring>
-        <name>VisitMeasureEnd</name>
-        <reimplements refid="classvrv_1_1_functor_interface_1ac0574ac1eed98cd6f39621233ff0bcee">VisitMeasureEnd</reimplements>
-        <param>
-          <type><ref refid="classvrv_1_1_measure" kindref="compound">Measure</ref> *</type>
-          <declname>measure</declname>
-        </param>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" line="600" column="17"/>
-      </memberdef>
       <memberdef kind="function" id="classvrv_1_1_prepare_pedals_functor_1a1df3a50ac3f371882a32761b6e3b2414" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>FunctorCode</type>
         <definition>FunctorCode vrv::PreparePedalsFunctor::VisitPedal</definition>
@@ -72,7 +55,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" line="601" column="17"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" line="600" column="17"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_prepare_pedals_functor_1aaf7acfbf6fd9b001cf1185f3a8ba1935" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>FunctorCode</type>
@@ -90,7 +73,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" line="602" column="17"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" line="601" column="17"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_prepare_pedals_functor_1a3dc01f0c29681eb00b01dcf784fc2ae7" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>FunctorCode</type>
@@ -108,7 +91,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" line="603" column="17"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" line="602" column="17"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_prepare_pedals_functor_1a2a74dd2ad1f346256acd16f459ab4278" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>FunctorCode</type>
@@ -126,22 +109,50 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" line="604" column="17"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" line="603" column="17"/>
       </memberdef>
       </sectiondef>
-      <sectiondef kind="private-attrib">
-      <memberdef kind="variable" id="classvrv_1_1_prepare_pedals_functor_1aaea8c495a089fd5b2023a76723ae5daf" prot="private" static="no" mutable="no">
-        <type>std::list&lt; <ref refid="classvrv_1_1_pedal" kindref="compound">Pedal</ref> * &gt;</type>
-        <definition>std::list&lt;Pedal *&gt; vrv::PreparePedalsFunctor::m_pedalLines</definition>
+      <sectiondef kind="private-type">
+      <memberdef kind="typedef" id="classvrv_1_1_prepare_pedals_functor_1a95ac18e8de9b48f13537caa3a34bda4a" prot="private" static="no">
+        <type>std::pair&lt; std::vector&lt; int &gt;, std::string &gt;</type>
+        <definition>using vrv::PreparePedalsFunctor::PedalKey =  std::pair&lt;std::vector&lt;int&gt;, std::string&gt;</definition>
         <argsstring></argsstring>
-        <name>m_pedalLines</name>
+        <name>PedalKey</name>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" line="615" column="15" bodyfile="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" bodystart="615" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" line="613" column="5" bodyfile="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" bodystart="613" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+      <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classvrv_1_1_prepare_pedals_functor_1a403d1a6958130ad4756e9af99e69a0e0" prot="private" static="no" mutable="no">
+        <type>std::map&lt; PedalKey, ActivePedalSegment &gt;</type>
+        <definition>std::map&lt;PedalKey, ActivePedalSegment&gt; vrv::PreparePedalsFunctor::m_activePedals</definition>
+        <argsstring></argsstring>
+        <name>m_activePedals</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" line="619" column="14" bodyfile="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" bodystart="619" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classvrv_1_1_prepare_pedals_functor_1a24c599645913ab9e7ea26cf945e1c6c0" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int vrv::PreparePedalsFunctor::m_nextGrpId</definition>
+        <argsstring></argsstring>
+        <name>m_nextGrpId</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" line="621" column="9" bodyfile="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" bodystart="621" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classvrv_1_1_prepare_pedals_functor_1a4cef5c0eb7927c74e46e7dfb03fc3ddd" prot="private" static="no" mutable="no">
         <type>data_PEDALSTYLE</type>
@@ -154,7 +165,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" line="617" column="21" bodyfile="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" bodystart="617" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" line="623" column="21" bodyfile="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" bodystart="623" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classvrv_1_1_prepare_pedals_functor_1aa242abb0017de6190c63c0f69c1669ef" prot="private" static="no" mutable="no">
         <type>std::map&lt; int, data_PEDALSTYLE &gt;</type>
@@ -167,7 +178,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" line="619" column="14" bodyfile="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" bodystart="619" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" line="625" column="14" bodyfile="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" bodystart="625" bodyend="-1"/>
       </memberdef>
       </sectiondef>
       <sectiondef kind="public-func">
@@ -481,7 +492,7 @@
         <label>AttLabelled</label>
       </node>
     </collaborationgraph>
-    <location file="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" line="581" column="1" bodyfile="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" bodystart="581" bodyend="620"/>
+    <location file="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" line="581" column="1" bodyfile="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" bodystart="581" bodyend="626"/>
     <listofallmembers>
       <member refid="classvrv_1_1_doc_functor_1a25eb1412bf1c48280933292b0dd26c39" prot="public" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>DocFunctor</name></member>
       <member refid="classvrv_1_1_functor_1a49b8e700f8f3b3b232d6a7e558438908" prot="public" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>Functor</name></member>
@@ -492,10 +503,12 @@
       <member refid="classvrv_1_1_doc_functor_1a529b3b4a949efdad3088db07eb96f6f3" prot="public" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>GetDoc</name></member>
       <member refid="classvrv_1_1_functor_base_1abd2a529c6eb36f4fe29ef14792766433" prot="public" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>GetFilters</name></member>
       <member refid="classvrv_1_1_prepare_pedals_functor_1a1659fec8302ddd96913a98f12702eed8" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>ImplementsEndInterface</name></member>
+      <member refid="classvrv_1_1_prepare_pedals_functor_1a403d1a6958130ad4756e9af99e69a0e0" prot="private" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>m_activePedals</name></member>
       <member refid="classvrv_1_1_doc_functor_1a7ea8ec6a07220ec7287e648e0a4ce8df" prot="protected" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>m_doc</name></member>
       <member refid="classvrv_1_1_prepare_pedals_functor_1a4cef5c0eb7927c74e46e7dfb03fc3ddd" prot="private" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>m_drawingPedalStyle</name></member>
       <member refid="classvrv_1_1_prepare_pedals_functor_1aa242abb0017de6190c63c0f69c1669ef" prot="private" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>m_drawingPedalStyleForStaffN</name></member>
-      <member refid="classvrv_1_1_prepare_pedals_functor_1aaea8c495a089fd5b2023a76723ae5daf" prot="private" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>m_pedalLines</name></member>
+      <member refid="classvrv_1_1_prepare_pedals_functor_1a24c599645913ab9e7ea26cf945e1c6c0" prot="private" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>m_nextGrpId</name></member>
+      <member refid="classvrv_1_1_prepare_pedals_functor_1a95ac18e8de9b48f13537caa3a34bda4a" prot="private" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>PedalKey</name></member>
       <member refid="classvrv_1_1_prepare_pedals_functor_1a707c18dacfa05531d004718cdbce67a4" prot="public" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>PreparePedalsFunctor</name></member>
       <member refid="classvrv_1_1_functor_base_1a08c690f2a45f5c15e38c86f1d461f02c" prot="public" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>ResetCode</name></member>
       <member refid="classvrv_1_1_functor_base_1af34204cf6852d525df006eb588cb2111" prot="public" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>SetCode</name></member>
@@ -632,7 +645,7 @@
       <member refid="classvrv_1_1_functor_interface_1ad128b5777dd03b5f74206c31ddd5e464" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitMeasure</name></member>
       <member refid="classvrv_1_1_functor_interface_1ab29e108ec8ccfac5798f8411559ccf7a" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitMeasureAligner</name></member>
       <member refid="classvrv_1_1_functor_interface_1ac3b027742e0c46243eb4b7cfe1dd50ab" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitMeasureAlignerEnd</name></member>
-      <member refid="classvrv_1_1_prepare_pedals_functor_1a2e92281b95d352f6b9e1c8b1be9fed7b" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitMeasureEnd</name></member>
+      <member refid="classvrv_1_1_functor_interface_1ac0574ac1eed98cd6f39621233ff0bcee" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitMeasureEnd</name></member>
       <member refid="classvrv_1_1_functor_interface_1ad0cb80221b52c0f84f6f9b113fe3f1f9" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitMensur</name></member>
       <member refid="classvrv_1_1_functor_interface_1ad5274bc1fa7d42487447b59aae7eaab0" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitMensurEnd</name></member>
       <member refid="classvrv_1_1_functor_interface_1a7910c2579969a2a82b079568fcdeed9a" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitMeterSig</name></member>
