@@ -70,18 +70,18 @@ var NAVTREEINDEX =
 "classvrv_1_1_object_list_interface.html#a5262feebeeb70f9a2583c6750daa6e54",
 "classvrv_1_1_options.html#a2f6b32078b92991f5f576d7d4fb02051",
 "classvrv_1_1_ossia.html#a2aad5012237ab01f0261916d0b9c792b",
-"classvrv_1_1_phrase.html#a36b1cd2220c66943455904b5901ca420",
-"classvrv_1_1_prepare_time_spanning_functor.html#a000ec7a74f095d9d925efed392bde285",
-"classvrv_1_1_resources.html#a9bb7af5aae009ce92ffeb8d6eaa4f197",
-"classvrv_1_1_score_def_set_current_functor.html#af4e6ac40383ca498225a8be7f45fa9a5",
-"classvrv_1_1_staff_alignment.html#a1ec16a162765884463be39d74fba526a",
-"classvrv_1_1_svg_device_context.html",
-"classvrv_1_1_system_aligner.html#aa65b8e4dace06199b8c35622ff834a1f",
-"classvrv_1_1_time_point_interface.html#aedd9182fd1cd2cc1bcfdf5b9de955ab7",
-"classvrv_1_1_transposer.html#ad64a4c7dec16cf9c7d9359c3de9f9b1a",
-"classvrv_1_1_view.html#a5f538ab501c4e9c232c76852e1a5dfb2",
-"functions_func_i.html",
-"structvrv_1_1_font_store_1_1_glyph_anchor.html"
+"classvrv_1_1_phrase.html#a35adbf12cc4a7be1d4b83eeca72ff21d",
+"classvrv_1_1_prepare_time_spanning_functor.html",
+"classvrv_1_1_resources.html#a8d262db67c0625b9f25d0eb60abab5b5",
+"classvrv_1_1_score_def_set_current_functor.html#aee2515137c7ac14fb59266cb73bca65c",
+"classvrv_1_1_staff_alignment.html#a1abdba3b5c8406e42f16e06340a906b5",
+"classvrv_1_1_svg.html#afcda3e2234b21771ac9c6cbdb85d6f78",
+"classvrv_1_1_system_aligner.html#aa5961fa9bf6c71d9871c33f263d5faa8",
+"classvrv_1_1_time_point_interface.html#ae4f6394e5f3bf1d2bc5b027f1c964cdc",
+"classvrv_1_1_transposer.html#ad1ca7e0c4bb790c6f650451846766485",
+"classvrv_1_1_view.html#a5f1597c4415673c261d4616b505be7fd",
+"functions_func_h.html",
+"structvrv_1_1_font_store_1_1_font_file.html#ad108d9c154d9f82165e54b24cd4b3935"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronisation';

@@ -10,6 +10,7 @@ var classvrv_1_1_pedal =
     [ "GetClassName", "classvrv_1_1_pedal.html#af24a83a273daf5c3ab0e72e0a5127505", null ],
     [ "GetDrawingStyle", "classvrv_1_1_pedal.html#a1a427a99a7ea7f42422e476ac7a4c14e", null ],
     [ "GetEndJoint", "classvrv_1_1_pedal.html#a93aa36a71744a5f56d0c9fc8af7db3a5", null ],
+    [ "GetLineWidth", "classvrv_1_1_pedal.html#a174aca794496a2449ad5f7dd6c237a65", null ],
     [ "GetPedalGlyph", "classvrv_1_1_pedal.html#a07a9260b7a5e4999fdd32d1bbd10c6d3", null ],
     [ "GetStartJoint", "classvrv_1_1_pedal.html#a5e717731d357c23d29cc97384274dd43", null ],
     [ "GetTimePointInterface", "classvrv_1_1_pedal.html#ab243eb990a388a5259ea2c1e2d90fc0d", null ],

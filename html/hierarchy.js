@@ -504,6 +504,7 @@ var hierarchy =
       [ "vrv::Ending", "classvrv_1_1_ending.html", null ],
       [ "vrv::Gliss", "classvrv_1_1_gliss.html", null ],
       [ "vrv::Octave", "classvrv_1_1_octave.html", null ],
+      [ "vrv::Pedal", "classvrv_1_1_pedal.html", null ],
       [ "vrv::Trill", "classvrv_1_1_trill.html", null ]
     ] ],
     [ "AttLineRendBase", null, [
@@ -514,6 +515,7 @@ var hierarchy =
       [ "vrv::Gliss", "classvrv_1_1_gliss.html", null ],
       [ "vrv::Hairpin", "classvrv_1_1_hairpin.html", null ],
       [ "vrv::Octave", "classvrv_1_1_octave.html", null ],
+      [ "vrv::Pedal", "classvrv_1_1_pedal.html", null ],
       [ "vrv::Slur", "classvrv_1_1_slur.html", null ],
       [ "vrv::Tie", "classvrv_1_1_tie.html", null ]
     ] ],

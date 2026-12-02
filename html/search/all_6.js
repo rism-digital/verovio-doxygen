@@ -165,7 +165,7 @@ var searchData=
   ['getleftalignment_538',['GetLeftAlignment',['../classvrv_1_1_measure_aligner.html#a820ff586b2d660db7cc3a04d088d87b7',1,'vrv::MeasureAligner']]],
   ['getleftright_539',['GetLeftRight',['../classvrv_1_1_alignment.html#a522317d835a28e60074f4b1c3ff38829',1,'vrv::Alignment']]],
   ['getlevel_540',['GetLevel',['../classvrv_1_1_app.html#a587f1669cfde483d22495b3c4902a47b',1,'vrv::App::GetLevel()'],['../classvrv_1_1_choice.html#ac0bd6d35eb17c51cc09302acaa7e7f40',1,'vrv::Choice::GetLevel()'],['../classvrv_1_1_subst.html#a0ff61d39499040145cb2b143868d6653',1,'vrv::Subst::GetLevel()']]],
-  ['getlinewidth_541',['GetLineWidth',['../classvrv_1_1_octave.html#ab156e3fd834ad083da894777e44ee444',1,'vrv::Octave::GetLineWidth()'],['../classvrv_1_1_bracket_span.html#a5a9a4a3536448a42be32dd6a008dd709',1,'vrv::BracketSpan::GetLineWidth()']]],
+  ['getlinewidth_541',['GetLineWidth',['../classvrv_1_1_pedal.html#a174aca794496a2449ad5f7dd6c237a65',1,'vrv::Pedal::GetLineWidth()'],['../classvrv_1_1_octave.html#ab156e3fd834ad083da894777e44ee444',1,'vrv::Octave::GetLineWidth()'],['../classvrv_1_1_bracket_span.html#a5a9a4a3536448a42be32dd6a008dd709',1,'vrv::BracketSpan::GetLineWidth()']]],
   ['getlist_542',['GetList',['../classvrv_1_1_object_list_interface.html#a8bc25b8ab455533f14b56bb66bc7ff73',1,'vrv::ObjectListInterface']]],
   ['getlistfirst_543',['GetListFirst',['../classvrv_1_1_object_list_interface.html#ab95aaf8f363f9229cc5ea15fe38f0b89',1,'vrv::ObjectListInterface']]],
   ['getlistindex_544',['GetListIndex',['../classvrv_1_1_object_list_interface.html#a1858b93f447366ddfbdeb011845e3f25',1,'vrv::ObjectListInterface']]],
