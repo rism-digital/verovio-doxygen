@@ -13,6 +13,7 @@ var classvrv_1_1_m_i_d_i_builder =
     [ "AddNoteOn", "classvrv_1_1_m_i_d_i_builder.html#a0e4bd5386242905b4388acbaeaeacbbf", null ],
     [ "AddProgramChange", "classvrv_1_1_m_i_d_i_builder.html#afb08efc7ac7ae4ec8d07ba7efc444493", null ],
     [ "AddSustainPedal", "classvrv_1_1_m_i_d_i_builder.html#aec4d687fa65ee0f8724a052daada44c3", null ],
+    [ "AddSustainPedalValue", "classvrv_1_1_m_i_d_i_builder.html#aabf1be49edc989057cbcb45635aecaee", null ],
     [ "AddTempo", "classvrv_1_1_m_i_d_i_builder.html#a56a1e66740c482b41fb4bc962dcc7927", null ],
     [ "AddTimeSignature", "classvrv_1_1_m_i_d_i_builder.html#a65e1f2d1b78dfc8e2cd30926656dbd5f", null ],
     [ "AddTrackName", "classvrv_1_1_m_i_d_i_builder.html#a84ef4e6d190e4c4b65115392b6ab1b9c", null ],

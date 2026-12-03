@@ -130,61 +130,62 @@ $(document).ready(function(){initNavTree('midibuilder_8h_source.html',''); initR
 <div class="line"><a name="l00052"></a><span class="lineno">   52</span>&#160;    <span class="keywordtype">void</span> AddNoteOn(<span class="keywordtype">int</span> track, <span class="keywordtype">int</span> tick, <span class="keywordtype">int</span> channel, <span class="keywordtype">int</span> key, <span class="keywordtype">int</span> velocity, <span class="keyword">const</span> std::string &amp;<span class="keywordtype">id</span>);</div>
 <div class="line"><a name="l00053"></a><span class="lineno">   53</span>&#160;    <span class="keywordtype">void</span> AddNoteOff(<span class="keywordtype">int</span> track, <span class="keywordtype">int</span> tick, <span class="keywordtype">int</span> channel, <span class="keywordtype">int</span> key);</div>
 <div class="line"><a name="l00054"></a><span class="lineno">   54</span>&#160;    <span class="keywordtype">void</span> AddSustainPedal(<span class="keywordtype">int</span> track, <span class="keywordtype">int</span> tick, <span class="keywordtype">int</span> channel, <span class="keywordtype">bool</span> on);</div>
-<div class="line"><a name="l00055"></a><span class="lineno">   55</span>&#160;    <span class="keywordtype">void</span> AddProgramChange(<span class="keywordtype">int</span> track, <span class="keywordtype">int</span> tick, <span class="keywordtype">int</span> channel, <span class="keywordtype">int</span> program);</div>
-<div class="line"><a name="l00056"></a><span class="lineno">   56</span>&#160;    <span class="keywordtype">void</span> AddTempo(<span class="keywordtype">int</span> track, <span class="keywordtype">int</span> tick, <span class="keywordtype">double</span> bpm);</div>
-<div class="line"><a name="l00057"></a><span class="lineno">   57</span>&#160;    <span class="keywordtype">void</span> AddTimeSignature(<span class="keywordtype">int</span> track, <span class="keywordtype">int</span> tick, <span class="keywordtype">int</span> numerator, <span class="keywordtype">int</span> denominator);</div>
-<div class="line"><a name="l00058"></a><span class="lineno">   58</span>&#160;    <span class="keywordtype">void</span> AddKeySignature(<span class="keywordtype">int</span> track, <span class="keywordtype">int</span> tick, <span class="keywordtype">int</span> fifths, <span class="keywordtype">bool</span> minor);</div>
-<div class="line"><a name="l00059"></a><span class="lineno">   59</span>&#160;    <span class="keywordtype">void</span> AddTrackName(<span class="keywordtype">int</span> track, <span class="keywordtype">int</span> tick, <span class="keyword">const</span> std::string &amp;name);</div>
-<div class="line"><a name="l00060"></a><span class="lineno">   60</span>&#160;    <span class="keywordtype">void</span> AddLyric(<span class="keywordtype">int</span> track, <span class="keywordtype">int</span> tick, <span class="keyword">const</span> std::string &amp;text);</div>
-<div class="line"><a name="l00061"></a><span class="lineno">   61</span>&#160;    <span class="keywordtype">void</span> AddTuningEvent(<span class="keywordtype">int</span> track, smf::MidiEvent &amp;event);</div>
-<div class="line"><a name="l00063"></a><span class="lineno">   63</span>&#160; </div>
-<div class="line"><a name="l00068"></a><span class="lineno"><a class="line" href="classvrv_1_1_m_i_d_i_builder.html#a2f2c781cbe1254ac9398ffb95a481fb9">   68</a></span>&#160;    <span class="keywordtype">void</span> <a class="code" href="classvrv_1_1_m_i_d_i_builder.html#a2f2c781cbe1254ac9398ffb95a481fb9">CopyNotesForBeatRepeat</a>(<span class="keywordtype">int</span> track, <span class="keywordtype">double</span> firstTick, <span class="keywordtype">double</span> lastTick, <span class="keywordtype">double</span> tickOffset, <span class="keyword">const</span> std::string &amp;<span class="keywordtype">id</span>);</div>
-<div class="line"><a name="l00069"></a><span class="lineno">   69</span>&#160; </div>
-<div class="line"><a name="l00070"></a><span class="lineno">   70</span>&#160;<span class="keyword">private</span>:</div>
-<div class="line"><a name="l00071"></a><span class="lineno">   71</span>&#160;    <span class="keyword">enum class</span> EventType {</div>
-<div class="line"><a name="l00072"></a><span class="lineno">   72</span>&#160;        NoteOn,</div>
-<div class="line"><a name="l00073"></a><span class="lineno">   73</span>&#160;        NoteOff,</div>
-<div class="line"><a name="l00074"></a><span class="lineno">   74</span>&#160;        Controller,</div>
-<div class="line"><a name="l00075"></a><span class="lineno">   75</span>&#160;        ProgramChange,</div>
-<div class="line"><a name="l00076"></a><span class="lineno">   76</span>&#160;        <a class="code" href="classvrv_1_1_tempo.html">Tempo</a>,</div>
-<div class="line"><a name="l00077"></a><span class="lineno">   77</span>&#160;        TimeSignature,</div>
-<div class="line"><a name="l00078"></a><span class="lineno">   78</span>&#160;        KeySignature,</div>
-<div class="line"><a name="l00079"></a><span class="lineno">   79</span>&#160;        Meta,</div>
-<div class="line"><a name="l00080"></a><span class="lineno">   80</span>&#160;        <a class="code" href="classvrv_1_1_tuning.html">Tuning</a></div>
-<div class="line"><a name="l00081"></a><span class="lineno">   81</span>&#160;    };</div>
-<div class="line"><a name="l00082"></a><span class="lineno">   82</span>&#160;    <span class="keyword">enum class</span> MetaType { <a class="code" href="classvrv_1_1_text.html">Text</a>, TrackName, Lyrics, Marker, CuePoint };</div>
-<div class="line"><a name="l00083"></a><span class="lineno">   83</span>&#160; </div>
-<div class="line"><a name="l00084"></a><span class="lineno">   84</span>&#160;    <span class="keyword">struct </span>Event {</div>
-<div class="line"><a name="l00085"></a><span class="lineno">   85</span>&#160;        EventType type;</div>
-<div class="line"><a name="l00086"></a><span class="lineno">   86</span>&#160;        <span class="keywordtype">int</span> tick;</div>
-<div class="line"><a name="l00087"></a><span class="lineno">   87</span>&#160;        <span class="keywordtype">int</span> channel = 0;</div>
-<div class="line"><a name="l00088"></a><span class="lineno">   88</span>&#160;        <span class="comment">// Key, controller, program, numerator or fifths</span></div>
-<div class="line"><a name="l00089"></a><span class="lineno">   89</span>&#160;        <span class="keywordtype">int</span> data1 = 0;</div>
-<div class="line"><a name="l00090"></a><span class="lineno">   90</span>&#160;        <span class="comment">// Velocity, controller value, denominator or minor (0/1)</span></div>
-<div class="line"><a name="l00091"></a><span class="lineno">   91</span>&#160;        <span class="keywordtype">int</span> data2 = 0;</div>
-<div class="line"><a name="l00092"></a><span class="lineno">   92</span>&#160;        <span class="keywordtype">double</span> bpm = 0.0;</div>
-<div class="line"><a name="l00093"></a><span class="lineno">   93</span>&#160;        MetaType metaType = MetaType::Text;</div>
-<div class="line"><a name="l00094"></a><span class="lineno">   94</span>&#160;        <span class="comment">// The text of a meta event or the ID of the note of a note-on event</span></div>
-<div class="line"><a name="l00095"></a><span class="lineno">   95</span>&#160;        std::string text;</div>
-<div class="line"><a name="l00096"></a><span class="lineno">   96</span>&#160;    };</div>
-<div class="line"><a name="l00097"></a><span class="lineno">   97</span>&#160; </div>
-<div class="line"><a name="l00098"></a><span class="lineno">   98</span>&#160;    <span class="keywordtype">void</span> EnsureTrack(<span class="keywordtype">int</span> track);</div>
-<div class="line"><a name="l00099"></a><span class="lineno">   99</span>&#160;    Event &amp;AddJsonEvent(<span class="keywordtype">int</span> track, EventType type, <span class="keywordtype">int</span> tick);</div>
-<div class="line"><a name="l00100"></a><span class="lineno">  100</span>&#160;    <span class="keywordtype">void</span> AddJsonMeta(<span class="keywordtype">int</span> track, <span class="keywordtype">int</span> tick, MetaType type, <span class="keyword">const</span> std::string &amp;text);</div>
-<div class="line"><a name="l00101"></a><span class="lineno">  101</span>&#160;    <span class="keywordtype">void</span> CopyJsonNotesForBeatRepeat(</div>
-<div class="line"><a name="l00102"></a><span class="lineno">  102</span>&#160;        <span class="keywordtype">int</span> track, <span class="keywordtype">double</span> firstTick, <span class="keywordtype">double</span> lastTick, <span class="keywordtype">double</span> tickOffset, <span class="keyword">const</span> std::string &amp;<span class="keywordtype">id</span>);</div>
-<div class="line"><a name="l00103"></a><span class="lineno">  103</span>&#160;    <span class="keyword">static</span> <span class="keywordtype">bool</span> IsMeta(<span class="keyword">const</span> Event &amp;event);</div>
-<div class="line"><a name="l00104"></a><span class="lineno">  104</span>&#160; </div>
-<div class="line"><a name="l00105"></a><span class="lineno">  105</span>&#160;    <span class="comment">// Use the same resolution for both output formats when we own the timing.</span></div>
-<div class="line"><a name="l00106"></a><span class="lineno">  106</span>&#160;    <span class="keyword">static</span> constexpr <span class="keywordtype">int</span> s_defaultTPQ = 120;</div>
-<div class="line"><a name="l00107"></a><span class="lineno">  107</span>&#160;    std::optional&lt;smf::MidiFile&gt; m_ownedMidiFile;</div>
-<div class="line"><a name="l00108"></a><span class="lineno">  108</span>&#160;    smf::MidiFile *m_midiFile = NULL;</div>
-<div class="line"><a name="l00109"></a><span class="lineno">  109</span>&#160;    std::optional&lt;std::vector&lt;std::vector&lt;Event&gt;&gt;&gt; m_jsonTracks;</div>
-<div class="line"><a name="l00110"></a><span class="lineno">  110</span>&#160;};</div>
-<div class="line"><a name="l00111"></a><span class="lineno">  111</span>&#160; </div>
-<div class="line"><a name="l00112"></a><span class="lineno">  112</span>&#160;} <span class="comment">// namespace vrv</span></div>
-<div class="line"><a name="l00113"></a><span class="lineno">  113</span>&#160; </div>
-<div class="line"><a name="l00114"></a><span class="lineno">  114</span>&#160;<span class="preprocessor">#endif </span><span class="comment">// __VRV_MIDIBUILDER_H__</span></div>
+<div class="line"><a name="l00055"></a><span class="lineno">   55</span>&#160;    <span class="keywordtype">void</span> AddSustainPedalValue(<span class="keywordtype">int</span> track, <span class="keywordtype">int</span> tick, <span class="keywordtype">int</span> channel, <span class="keywordtype">int</span> value);</div>
+<div class="line"><a name="l00056"></a><span class="lineno">   56</span>&#160;    <span class="keywordtype">void</span> AddProgramChange(<span class="keywordtype">int</span> track, <span class="keywordtype">int</span> tick, <span class="keywordtype">int</span> channel, <span class="keywordtype">int</span> program);</div>
+<div class="line"><a name="l00057"></a><span class="lineno">   57</span>&#160;    <span class="keywordtype">void</span> AddTempo(<span class="keywordtype">int</span> track, <span class="keywordtype">int</span> tick, <span class="keywordtype">double</span> bpm);</div>
+<div class="line"><a name="l00058"></a><span class="lineno">   58</span>&#160;    <span class="keywordtype">void</span> AddTimeSignature(<span class="keywordtype">int</span> track, <span class="keywordtype">int</span> tick, <span class="keywordtype">int</span> numerator, <span class="keywordtype">int</span> denominator);</div>
+<div class="line"><a name="l00059"></a><span class="lineno">   59</span>&#160;    <span class="keywordtype">void</span> AddKeySignature(<span class="keywordtype">int</span> track, <span class="keywordtype">int</span> tick, <span class="keywordtype">int</span> fifths, <span class="keywordtype">bool</span> minor);</div>
+<div class="line"><a name="l00060"></a><span class="lineno">   60</span>&#160;    <span class="keywordtype">void</span> AddTrackName(<span class="keywordtype">int</span> track, <span class="keywordtype">int</span> tick, <span class="keyword">const</span> std::string &amp;name);</div>
+<div class="line"><a name="l00061"></a><span class="lineno">   61</span>&#160;    <span class="keywordtype">void</span> AddLyric(<span class="keywordtype">int</span> track, <span class="keywordtype">int</span> tick, <span class="keyword">const</span> std::string &amp;text);</div>
+<div class="line"><a name="l00062"></a><span class="lineno">   62</span>&#160;    <span class="keywordtype">void</span> AddTuningEvent(<span class="keywordtype">int</span> track, smf::MidiEvent &amp;event);</div>
+<div class="line"><a name="l00064"></a><span class="lineno">   64</span>&#160; </div>
+<div class="line"><a name="l00069"></a><span class="lineno"><a class="line" href="classvrv_1_1_m_i_d_i_builder.html#a2f2c781cbe1254ac9398ffb95a481fb9">   69</a></span>&#160;    <span class="keywordtype">void</span> <a class="code" href="classvrv_1_1_m_i_d_i_builder.html#a2f2c781cbe1254ac9398ffb95a481fb9">CopyNotesForBeatRepeat</a>(<span class="keywordtype">int</span> track, <span class="keywordtype">double</span> firstTick, <span class="keywordtype">double</span> lastTick, <span class="keywordtype">double</span> tickOffset, <span class="keyword">const</span> std::string &amp;<span class="keywordtype">id</span>);</div>
+<div class="line"><a name="l00070"></a><span class="lineno">   70</span>&#160; </div>
+<div class="line"><a name="l00071"></a><span class="lineno">   71</span>&#160;<span class="keyword">private</span>:</div>
+<div class="line"><a name="l00072"></a><span class="lineno">   72</span>&#160;    <span class="keyword">enum class</span> EventType {</div>
+<div class="line"><a name="l00073"></a><span class="lineno">   73</span>&#160;        NoteOn,</div>
+<div class="line"><a name="l00074"></a><span class="lineno">   74</span>&#160;        NoteOff,</div>
+<div class="line"><a name="l00075"></a><span class="lineno">   75</span>&#160;        Controller,</div>
+<div class="line"><a name="l00076"></a><span class="lineno">   76</span>&#160;        ProgramChange,</div>
+<div class="line"><a name="l00077"></a><span class="lineno">   77</span>&#160;        <a class="code" href="classvrv_1_1_tempo.html">Tempo</a>,</div>
+<div class="line"><a name="l00078"></a><span class="lineno">   78</span>&#160;        TimeSignature,</div>
+<div class="line"><a name="l00079"></a><span class="lineno">   79</span>&#160;        KeySignature,</div>
+<div class="line"><a name="l00080"></a><span class="lineno">   80</span>&#160;        Meta,</div>
+<div class="line"><a name="l00081"></a><span class="lineno">   81</span>&#160;        <a class="code" href="classvrv_1_1_tuning.html">Tuning</a></div>
+<div class="line"><a name="l00082"></a><span class="lineno">   82</span>&#160;    };</div>
+<div class="line"><a name="l00083"></a><span class="lineno">   83</span>&#160;    <span class="keyword">enum class</span> MetaType { <a class="code" href="classvrv_1_1_text.html">Text</a>, TrackName, Lyrics, Marker, CuePoint };</div>
+<div class="line"><a name="l00084"></a><span class="lineno">   84</span>&#160; </div>
+<div class="line"><a name="l00085"></a><span class="lineno">   85</span>&#160;    <span class="keyword">struct </span>Event {</div>
+<div class="line"><a name="l00086"></a><span class="lineno">   86</span>&#160;        EventType type;</div>
+<div class="line"><a name="l00087"></a><span class="lineno">   87</span>&#160;        <span class="keywordtype">int</span> tick;</div>
+<div class="line"><a name="l00088"></a><span class="lineno">   88</span>&#160;        <span class="keywordtype">int</span> channel = 0;</div>
+<div class="line"><a name="l00089"></a><span class="lineno">   89</span>&#160;        <span class="comment">// Key, controller, program, numerator or fifths</span></div>
+<div class="line"><a name="l00090"></a><span class="lineno">   90</span>&#160;        <span class="keywordtype">int</span> data1 = 0;</div>
+<div class="line"><a name="l00091"></a><span class="lineno">   91</span>&#160;        <span class="comment">// Velocity, controller value, denominator or minor (0/1)</span></div>
+<div class="line"><a name="l00092"></a><span class="lineno">   92</span>&#160;        <span class="keywordtype">int</span> data2 = 0;</div>
+<div class="line"><a name="l00093"></a><span class="lineno">   93</span>&#160;        <span class="keywordtype">double</span> bpm = 0.0;</div>
+<div class="line"><a name="l00094"></a><span class="lineno">   94</span>&#160;        MetaType metaType = MetaType::Text;</div>
+<div class="line"><a name="l00095"></a><span class="lineno">   95</span>&#160;        <span class="comment">// The text of a meta event or the ID of the note of a note-on event</span></div>
+<div class="line"><a name="l00096"></a><span class="lineno">   96</span>&#160;        std::string text;</div>
+<div class="line"><a name="l00097"></a><span class="lineno">   97</span>&#160;    };</div>
+<div class="line"><a name="l00098"></a><span class="lineno">   98</span>&#160; </div>
+<div class="line"><a name="l00099"></a><span class="lineno">   99</span>&#160;    <span class="keywordtype">void</span> EnsureTrack(<span class="keywordtype">int</span> track);</div>
+<div class="line"><a name="l00100"></a><span class="lineno">  100</span>&#160;    Event &amp;AddJsonEvent(<span class="keywordtype">int</span> track, EventType type, <span class="keywordtype">int</span> tick);</div>
+<div class="line"><a name="l00101"></a><span class="lineno">  101</span>&#160;    <span class="keywordtype">void</span> AddJsonMeta(<span class="keywordtype">int</span> track, <span class="keywordtype">int</span> tick, MetaType type, <span class="keyword">const</span> std::string &amp;text);</div>
+<div class="line"><a name="l00102"></a><span class="lineno">  102</span>&#160;    <span class="keywordtype">void</span> CopyJsonNotesForBeatRepeat(</div>
+<div class="line"><a name="l00103"></a><span class="lineno">  103</span>&#160;        <span class="keywordtype">int</span> track, <span class="keywordtype">double</span> firstTick, <span class="keywordtype">double</span> lastTick, <span class="keywordtype">double</span> tickOffset, <span class="keyword">const</span> std::string &amp;<span class="keywordtype">id</span>);</div>
+<div class="line"><a name="l00104"></a><span class="lineno">  104</span>&#160;    <span class="keyword">static</span> <span class="keywordtype">bool</span> IsMeta(<span class="keyword">const</span> Event &amp;event);</div>
+<div class="line"><a name="l00105"></a><span class="lineno">  105</span>&#160; </div>
+<div class="line"><a name="l00106"></a><span class="lineno">  106</span>&#160;    <span class="comment">// Use the same resolution for both output formats when we own the timing.</span></div>
+<div class="line"><a name="l00107"></a><span class="lineno">  107</span>&#160;    <span class="keyword">static</span> constexpr <span class="keywordtype">int</span> s_defaultTPQ = 120;</div>
+<div class="line"><a name="l00108"></a><span class="lineno">  108</span>&#160;    std::optional&lt;smf::MidiFile&gt; m_ownedMidiFile;</div>
+<div class="line"><a name="l00109"></a><span class="lineno">  109</span>&#160;    smf::MidiFile *m_midiFile = NULL;</div>
+<div class="line"><a name="l00110"></a><span class="lineno">  110</span>&#160;    std::optional&lt;std::vector&lt;std::vector&lt;Event&gt;&gt;&gt; m_jsonTracks;</div>
+<div class="line"><a name="l00111"></a><span class="lineno">  111</span>&#160;};</div>
+<div class="line"><a name="l00112"></a><span class="lineno">  112</span>&#160; </div>
+<div class="line"><a name="l00113"></a><span class="lineno">  113</span>&#160;} <span class="comment">// namespace vrv</span></div>
+<div class="line"><a name="l00114"></a><span class="lineno">  114</span>&#160; </div>
+<div class="line"><a name="l00115"></a><span class="lineno">  115</span>&#160;<span class="preprocessor">#endif </span><span class="comment">// __VRV_MIDIBUILDER_H__</span></div>
 <div class="ttc" id="aclassvrv_1_1_doc_html"><div class="ttname"><a href="classvrv_1_1_doc.html">vrv::Doc</a></div><div class="ttdoc">This class is a hold the data and corresponds to the model of a MVC design pattern.</div><div class="ttdef"><b>Definition:</b> doc.h:41</div></div>
 <div class="ttc" id="aclassvrv_1_1_m_i_d_i_builder_html"><div class="ttname"><a href="classvrv_1_1_m_i_d_i_builder.html">vrv::MIDIBuilder</a></div><div class="ttdoc">Builds the MIDI events of a playback document for binary or JSON output.</div><div class="ttdef"><b>Definition:</b> midibuilder.h:31</div></div>
 <div class="ttc" id="aclassvrv_1_1_m_i_d_i_builder_html_a2f2c781cbe1254ac9398ffb95a481fb9"><div class="ttname"><a href="classvrv_1_1_m_i_d_i_builder.html#a2f2c781cbe1254ac9398ffb95a481fb9">vrv::MIDIBuilder::CopyNotesForBeatRepeat</a></div><div class="ttdeci">void CopyNotesForBeatRepeat(int track, double firstTick, double lastTick, double tickOffset, const std::string &amp;id)</div><div class="ttdoc">Copy the note events in a tick range to the repeated beat.</div></div>
@@ -199,7 +200,7 @@ $(document).ready(function(){initNavTree('midibuilder_8h_source.html',''); initR
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_c4b80f8a98d79512eca1f5c943145ccd.html">vrv</a></li><li class="navelem"><b>midibuilder.h</b></li>
-    <li class="footer">Generated on Wed Dec 2 2026 15:30:27 for Verovio by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Thu Dec 3 2026 08:20:30 for Verovio by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>

@@ -1,5 +1,6 @@
 var NAVTREEINDEX22 =
 {
+"classvrv_1_1_options.html#a2f3aedad50e6626c21a4406822440893":[1,0,0,324,49],
 "classvrv_1_1_options.html#a2f6b32078b92991f5f576d7d4fb02051":[1,0,0,324,235],
 "classvrv_1_1_options.html#a2f7899685445e82ff96770b404cf8410":[1,0,0,324,79],
 "classvrv_1_1_options.html#a308e1293398611385edb59298035db1f":[1,0,0,324,23],
@@ -248,6 +249,5 @@ var NAVTREEINDEX22 =
 "classvrv_1_1_ornam.html#af70530e670e3cf0a2fb13a167a5875d4":[1,0,0,327,11],
 "classvrv_1_1_ornam.html#afcb1e53de061e0a2d7696aff8f1fb8d2":[1,0,0,327,8],
 "classvrv_1_1_ornam.html#aff6473237bc6ca65c0697f5ec659508b":[1,0,0,327,0],
-"classvrv_1_1_ossia.html":[1,0,0,328],
-"classvrv_1_1_ossia.html#a147f2ae9be03d8beb8ab24941df450a3":[1,0,0,328,11]
+"classvrv_1_1_ossia.html":[1,0,0,328]
 };
