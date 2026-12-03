@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.1" xml:lang="en-US">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
   <compounddef id="classvrv_1_1_score_def_interface" kind="class" language="C++" prot="public">
     <compoundname>vrv::ScoreDefInterface</compoundname>
     <basecompoundref refid="classvrv_1_1_interface" prot="public" virt="non-virtual">vrv::Interface</basecompoundref>
@@ -18,7 +18,7 @@
     <basecompoundref prot="public" virt="non-virtual">AttTextStyle</basecompoundref>
     <derivedcompoundref refid="classvrv_1_1_score_def_element" prot="public" virt="non-virtual">vrv::ScoreDefElement</derivedcompoundref>
     <includes refid="scoredefinterface_8h" local="no">scoredefinterface.h</includes>
-      <sectiondef kind="user-defined">
+    <sectiondef kind="user-defined">
       <header>Constructors, destructors, reset methods</header>
       <description><para>Reset method resets all attribute classes </para>
 </description>
@@ -27,6 +27,7 @@
         <definition>vrv::ScoreDefInterface::ScoreDefInterface</definition>
         <argsstring>()</argsstring>
         <name>ScoreDefInterface</name>
+        <qualifiedname>vrv::ScoreDefInterface::ScoreDefInterface</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -40,6 +41,7 @@
         <definition>virtual vrv::ScoreDefInterface::~ScoreDefInterface</definition>
         <argsstring>()</argsstring>
         <name>~ScoreDefInterface</name>
+        <qualifiedname>vrv::ScoreDefInterface::~ScoreDefInterface</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -53,6 +55,7 @@
         <definition>void vrv::ScoreDefInterface::Reset</definition>
         <argsstring>() override</argsstring>
         <name>Reset</name>
+        <qualifiedname>vrv::ScoreDefInterface::Reset</qualifiedname>
         <reimplements refid="classvrv_1_1_interface_1a5dac3707db3650101729ff5610bb6200">Reset</reimplements>
         <reimplementedby refid="classvrv_1_1_staff_def_1a5b130da96f4e9bf269dc12fd2c5f1952">Reset</reimplementedby>
         <briefdescription>
@@ -70,6 +73,7 @@
         <definition>InterfaceId vrv::ScoreDefInterface::IsInterface</definition>
         <argsstring>() const override</argsstring>
         <name>IsInterface</name>
+        <qualifiedname>vrv::ScoreDefInterface::IsInterface</qualifiedname>
         <reimplements refid="classvrv_1_1_interface_1a00a809d1924fd17cfdb6327179148f4d">IsInterface</reimplements>
         <briefdescription>
 <para>Virtual method returning the InterfaceId of the interface. </para>
@@ -81,13 +85,14 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/scoredefinterface.h" line="54" column="17" bodyfile="/home/runner/work/verovio/verovio/include/vrv/scoredefinterface.h" bodystart="54" bodyend="54"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classvrv_1_1_score_def_interface_1a9536e36e391ad884a85ed3ed24288488" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::ScoreDefInterface::HasTextStyles</definition>
         <argsstring>() const</argsstring>
         <name>HasTextStyles</name>
+        <qualifiedname>vrv::ScoreDefInterface::HasTextStyles</qualifiedname>
         <briefdescription>
 <para>Return true if at least one lyric or text style attribute is set. </para>
         </briefdescription>
@@ -102,8 +107,9 @@
         <definition>void vrv::ScoreDefInterface::MergeTextStyles</definition>
         <argsstring>(const ScoreDefInterface *other)</argsstring>
         <name>MergeTextStyles</name>
+        <qualifiedname>vrv::ScoreDefInterface::MergeTextStyles</qualifiedname>
         <param>
-          <type>const <ref refid="classvrv_1_1_score_def_interface" kindref="compound">ScoreDefInterface</ref> *</type>
+          <type>const ScoreDefInterface *</type>
           <declname>other</declname>
         </param>
         <briefdescription>
@@ -115,93 +121,55 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/scoredefinterface.h" line="65" column="10"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>This class is an interface for elements implementing score attributes, such as &lt;scoreDef&gt;, or &lt;staffDef&gt; It is not an abstract class but should not be instanciated directly. </para>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
-      <node id="10">
-        <label>AttMultinumMeasures</label>
+      <node id="3">
+        <label>AttBarring</label>
       </node>
-      <node id="16">
-        <label>vrv::ScoreDefElement</label>
-        <link refid="classvrv_1_1_score_def_element"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
+      <node id="4">
+        <label>AttDurationDefault</label>
       </node>
       <node id="5">
         <label>AttDurationRatio</label>
       </node>
-      <node id="14">
-        <label>AttSystems</label>
+      <node id="6">
+        <label>AttLyricStyle</label>
       </node>
-      <node id="3">
-        <label>AttBarring</label>
-      </node>
-      <node id="1">
-        <label>vrv::ScoreDefInterface</label>
-        <link refid="classvrv_1_1_score_def_interface"/>
-        <childnode refid="2" relation="public-inheritance">
-        </childnode>
-        <childnode refid="3" relation="public-inheritance">
-        </childnode>
-        <childnode refid="4" relation="public-inheritance">
-        </childnode>
-        <childnode refid="5" relation="public-inheritance">
-        </childnode>
-        <childnode refid="6" relation="public-inheritance">
-        </childnode>
-        <childnode refid="7" relation="public-inheritance">
-        </childnode>
-        <childnode refid="8" relation="public-inheritance">
-        </childnode>
-        <childnode refid="9" relation="public-inheritance">
-        </childnode>
-        <childnode refid="10" relation="public-inheritance">
-        </childnode>
-        <childnode refid="11" relation="public-inheritance">
-        </childnode>
-        <childnode refid="12" relation="public-inheritance">
-        </childnode>
-        <childnode refid="13" relation="public-inheritance">
-        </childnode>
-        <childnode refid="14" relation="public-inheritance">
-        </childnode>
-        <childnode refid="15" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="2">
-        <label>vrv::Interface</label>
-        <link refid="classvrv_1_1_interface"/>
-      </node>
-      <node id="15">
-        <label>AttTextStyle</label>
-      </node>
-      <node id="9">
-        <label>AttMmTempo</label>
+      <node id="7">
+        <label>AttMeasureNumbers</label>
       </node>
       <node id="8">
         <label>AttMidiTempo</label>
       </node>
-      <node id="13">
-        <label>AttSpacing</label>
+      <node id="9">
+        <label>AttMmTempo</label>
+      </node>
+      <node id="10">
+        <label>AttMultinumMeasures</label>
       </node>
       <node id="11">
         <label>AttOctaveDefault</label>
       </node>
-      <node id="18">
-        <label>vrv::StaffDef</label>
-        <link refid="classvrv_1_1_staff_def"/>
-        <childnode refid="16" relation="public-inheritance">
-        </childnode>
+      <node id="12">
+        <label>AttPianoPedals</label>
       </node>
-      <node id="6">
-        <label>AttLyricStyle</label>
+      <node id="13">
+        <label>AttSpacing</label>
       </node>
-      <node id="4">
-        <label>AttDurationDefault</label>
+      <node id="14">
+        <label>AttSystems</label>
+      </node>
+      <node id="15">
+        <label>AttTextStyle</label>
+      </node>
+      <node id="2">
+        <label>vrv::Interface</label>
+        <link refid="classvrv_1_1_interface"/>
       </node>
       <node id="17">
         <label>vrv::ScoreDef</label>
@@ -209,25 +177,11 @@
         <childnode refid="16" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="12">
-        <label>AttPianoPedals</label>
-      </node>
-      <node id="7">
-        <label>AttMeasureNumbers</label>
-      </node>
-    </inheritancegraph>
-    <collaborationgraph>
-      <node id="10">
-        <label>AttMultinumMeasures</label>
-      </node>
-      <node id="5">
-        <label>AttDurationRatio</label>
-      </node>
-      <node id="14">
-        <label>AttSystems</label>
-      </node>
-      <node id="3">
-        <label>AttBarring</label>
+      <node id="16">
+        <label>vrv::ScoreDefElement</label>
+        <link refid="classvrv_1_1_score_def_element"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
       </node>
       <node id="1">
         <label>vrv::ScoreDefInterface</label>
@@ -261,41 +215,93 @@
         <childnode refid="15" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="2">
-        <label>vrv::Interface</label>
-        <link refid="classvrv_1_1_interface"/>
+      <node id="18">
+        <label>vrv::StaffDef</label>
+        <link refid="classvrv_1_1_staff_def"/>
+        <childnode refid="16" relation="public-inheritance">
+        </childnode>
       </node>
-      <node id="15">
-        <label>AttTextStyle</label>
-      </node>
-      <node id="9">
-        <label>AttMmTempo</label>
-      </node>
-      <node id="8">
-        <label>AttMidiTempo</label>
-      </node>
-      <node id="13">
-        <label>AttSpacing</label>
-      </node>
-      <node id="11">
-        <label>AttOctaveDefault</label>
-      </node>
-      <node id="6">
-        <label>AttLyricStyle</label>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="3">
+        <label>AttBarring</label>
       </node>
       <node id="4">
         <label>AttDurationDefault</label>
       </node>
-      <node id="12">
-        <label>AttPianoPedals</label>
+      <node id="5">
+        <label>AttDurationRatio</label>
+      </node>
+      <node id="6">
+        <label>AttLyricStyle</label>
       </node>
       <node id="7">
         <label>AttMeasureNumbers</label>
       </node>
+      <node id="8">
+        <label>AttMidiTempo</label>
+      </node>
+      <node id="9">
+        <label>AttMmTempo</label>
+      </node>
+      <node id="10">
+        <label>AttMultinumMeasures</label>
+      </node>
+      <node id="11">
+        <label>AttOctaveDefault</label>
+      </node>
+      <node id="12">
+        <label>AttPianoPedals</label>
+      </node>
+      <node id="13">
+        <label>AttSpacing</label>
+      </node>
+      <node id="14">
+        <label>AttSystems</label>
+      </node>
+      <node id="15">
+        <label>AttTextStyle</label>
+      </node>
+      <node id="2">
+        <label>vrv::Interface</label>
+        <link refid="classvrv_1_1_interface"/>
+      </node>
+      <node id="1">
+        <label>vrv::ScoreDefInterface</label>
+        <link refid="classvrv_1_1_score_def_interface"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+        <childnode refid="4" relation="public-inheritance">
+        </childnode>
+        <childnode refid="5" relation="public-inheritance">
+        </childnode>
+        <childnode refid="6" relation="public-inheritance">
+        </childnode>
+        <childnode refid="7" relation="public-inheritance">
+        </childnode>
+        <childnode refid="8" relation="public-inheritance">
+        </childnode>
+        <childnode refid="9" relation="public-inheritance">
+        </childnode>
+        <childnode refid="10" relation="public-inheritance">
+        </childnode>
+        <childnode refid="11" relation="public-inheritance">
+        </childnode>
+        <childnode refid="12" relation="public-inheritance">
+        </childnode>
+        <childnode refid="13" relation="public-inheritance">
+        </childnode>
+        <childnode refid="14" relation="public-inheritance">
+        </childnode>
+        <childnode refid="15" relation="public-inheritance">
+        </childnode>
+      </node>
     </collaborationgraph>
     <location file="/home/runner/work/verovio/verovio/include/vrv/scoredefinterface.h" line="31" column="1" bodyfile="/home/runner/work/verovio/verovio/include/vrv/scoredefinterface.h" bodystart="44" bodyend="72"/>
     <listofallmembers>
-      <member refid="classvrv_1_1_interface_1aa0b1e2570e8f6c9d0c7f9edd28fc344c" prot="public" virt="non-virtual"><scope>vrv::ScoreDefInterface</scope><name>GetAttClasses</name></member>
+      <member refid="classvrv_1_1_interface_1a4b2d60e3fcdf743bc801ae29ddcfc0e9" prot="public" virt="non-virtual"><scope>vrv::ScoreDefInterface</scope><name>GetAttClasses</name></member>
       <member refid="classvrv_1_1_score_def_interface_1a9536e36e391ad884a85ed3ed24288488" prot="public" virt="non-virtual"><scope>vrv::ScoreDefInterface</scope><name>HasTextStyles</name></member>
       <member refid="classvrv_1_1_interface_1adaf168ce6b150aef8967391bf4f20e5f" prot="public" virt="non-virtual"><scope>vrv::ScoreDefInterface</scope><name>Interface</name></member>
       <member refid="classvrv_1_1_score_def_interface_1aaa4843bcd84822b7401990c55d6735d2" prot="public" virt="virtual"><scope>vrv::ScoreDefInterface</scope><name>IsInterface</name></member>

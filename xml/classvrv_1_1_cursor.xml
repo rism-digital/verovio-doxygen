@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.1" xml:lang="en-US">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
   <compounddef id="classvrv_1_1_cursor" kind="class" language="C++" prot="public">
     <compoundname>vrv::Cursor</compoundname>
     <basecompoundref refid="classvrv_1_1_note" prot="public" virt="non-virtual">vrv::Note</basecompoundref>
     <includes refid="cursor_8h" local="no">cursor.h</includes>
-      <sectiondef kind="user-defined">
+    <sectiondef kind="user-defined">
       <header>Constructors, destructors, reset and class name methods</header>
       <description><para>Reset method resets all attribute classes </para>
 </description>
@@ -13,6 +13,7 @@
         <definition>vrv::Cursor::Cursor</definition>
         <argsstring>()</argsstring>
         <name>Cursor</name>
+        <qualifiedname>vrv::Cursor::Cursor</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -26,6 +27,7 @@
         <definition>virtual vrv::Cursor::~Cursor</definition>
         <argsstring>()</argsstring>
         <name>~Cursor</name>
+        <qualifiedname>vrv::Cursor::~Cursor</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -34,12 +36,13 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/cursor.h" line="35" column="13"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_cursor_1ae5a313004c1e865596d0be702574c478" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="virtual">
+      <memberdef kind="function" id="classvrv_1_1_cursor_1a2dbf223fb2eab487cd01efe397daa1e8" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="virtual">
         <type><ref refid="classvrv_1_1_object" kindref="compound">Object</ref> *</type>
-        <definition>Object* vrv::Cursor::Clone</definition>
+        <definition>Object * vrv::Cursor::Clone</definition>
         <argsstring>() const override</argsstring>
         <name>Clone</name>
-        <reimplements refid="classvrv_1_1_object_1ab2d363effa62d58a65f8aba1330c1379">Clone</reimplements>
+        <qualifiedname>vrv::Cursor::Clone</qualifiedname>
+        <reimplements refid="classvrv_1_1_object_1a8ece425b84547c0ad6e46a830bd6640e">Clone</reimplements>
         <briefdescription>
 <para>Method call for copying child classes. </para>
         </briefdescription>
@@ -55,12 +58,13 @@
         <definition>void vrv::Cursor::Reset</definition>
         <argsstring>() override</argsstring>
         <name>Reset</name>
-        <reimplements refid="classvrv_1_1_alt_sym_interface_1aed738b60a43324a2f15fdec12d19521e">Reset</reimplements>
+        <qualifiedname>vrv::Cursor::Reset</qualifiedname>
+        <reimplements refid="classvrv_1_1_object_1acdbfa3602b2a05ed4c7ba41c77f92b7e">Reset</reimplements>
         <briefdescription>
-<para>Virtual reset method. </para>
+<para>Reset the object, that is 1) removing all children and 2) resetting all attributes. </para>
         </briefdescription>
         <detaileddescription>
-<para>Needs to be overridden in child classes. </para>
+<para>The method is virtual, so <emphasis>always</emphasis> call the parent in the method overriding it. </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
@@ -71,6 +75,7 @@
         <definition>std::string vrv::Cursor::GetClassName</definition>
         <argsstring>() const override</argsstring>
         <name>GetClassName</name>
+        <qualifiedname>vrv::Cursor::GetClassName</qualifiedname>
         <reimplements refid="classvrv_1_1_object_1a85f5f4c2c61b31f3e0cfafccf6893dd3">GetClassName</reimplements>
         <briefdescription>
         </briefdescription>
@@ -80,13 +85,14 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/cursor.h" line="38" column="17" bodyfile="/home/runner/work/verovio/verovio/include/vrv/cursor.h" bodystart="38" bodyend="38"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
+    </sectiondef>
+    <sectiondef kind="user-defined">
       <memberdef kind="function" id="classvrv_1_1_cursor_1a1116a2cbaffd1eebcb84872dd3164db5" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>FunctorCode</type>
         <definition>FunctorCode vrv::Cursor::Accept</definition>
         <argsstring>(Functor &amp;functor) override</argsstring>
         <name>Accept</name>
+        <qualifiedname>vrv::Cursor::Accept</qualifiedname>
         <reimplements refid="classvrv_1_1_object_1a4fe6d153925502ceb462193169a74891">Accept</reimplements>
         <param>
           <type><ref refid="classvrv_1_1_functor" kindref="compound">Functor</ref> &amp;</type>
@@ -106,6 +112,7 @@
         <definition>FunctorCode vrv::Cursor::Accept</definition>
         <argsstring>(ConstFunctor &amp;functor) const override</argsstring>
         <name>Accept</name>
+        <qualifiedname>vrv::Cursor::Accept</qualifiedname>
         <reimplements refid="classvrv_1_1_object_1a159b4bb92475586050e3ffdb3a7d5459">Accept</reimplements>
         <param>
           <type><ref refid="classvrv_1_1_const_functor" kindref="compound">ConstFunctor</ref> &amp;</type>
@@ -124,6 +131,7 @@
         <definition>FunctorCode vrv::Cursor::AcceptEnd</definition>
         <argsstring>(Functor &amp;functor) override</argsstring>
         <name>AcceptEnd</name>
+        <qualifiedname>vrv::Cursor::AcceptEnd</qualifiedname>
         <reimplements refid="classvrv_1_1_object_1ad93bf90a3a3a2955970a5b4c05fde748">AcceptEnd</reimplements>
         <param>
           <type><ref refid="classvrv_1_1_functor" kindref="compound">Functor</ref> &amp;</type>
@@ -142,6 +150,7 @@
         <definition>FunctorCode vrv::Cursor::AcceptEnd</definition>
         <argsstring>(ConstFunctor &amp;functor) const override</argsstring>
         <name>AcceptEnd</name>
+        <qualifiedname>vrv::Cursor::AcceptEnd</qualifiedname>
         <reimplements refid="classvrv_1_1_object_1a38c9de93620af8ace7f1832e387c22dc">AcceptEnd</reimplements>
         <param>
           <type><ref refid="classvrv_1_1_const_functor" kindref="compound">ConstFunctor</ref> &amp;</type>
@@ -155,11 +164,12 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/cursor.h" line="120" column="17"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-type">
+    </sectiondef>
+    <sectiondef kind="public-type">
       <memberdef kind="enum" id="classvrv_1_1_cursor_1a860cd22e6a97dea7f1f1b6eb8c534a77" prot="public" static="no" strong="no">
         <type>int8_t</type>
         <name>ChordMode</name>
+        <qualifiedname>vrv::Cursor::ChordMode</qualifiedname>
         <enumvalue id="classvrv_1_1_cursor_1a860cd22e6a97dea7f1f1b6eb8c534a77ab2cd37b60772263a39236b61eca208fd" prot="public">
           <name>CHORD_NONE</name>
           <initializer>= 0</initializer>
@@ -200,6 +210,7 @@
       <memberdef kind="enum" id="classvrv_1_1_cursor_1a9b67ec45c1b2c153801c2e818aef3537" prot="public" static="no" strong="no">
         <type>int8_t</type>
         <name>TieMode</name>
+        <qualifiedname>vrv::Cursor::TieMode</qualifiedname>
         <enumvalue id="classvrv_1_1_cursor_1a9b67ec45c1b2c153801c2e818aef3537a30ffcab8cd0a147c2bf8e706881b938d" prot="public">
           <name>TIE_NONE</name>
           <initializer>= 0</initializer>
@@ -233,6 +244,7 @@
       <memberdef kind="enum" id="classvrv_1_1_cursor_1abc7cc48955e49885ee99a90addd19fd8" prot="public" static="no" strong="no">
         <type>int8_t</type>
         <name>InputMode</name>
+        <qualifiedname>vrv::Cursor::InputMode</qualifiedname>
         <enumvalue id="classvrv_1_1_cursor_1abc7cc48955e49885ee99a90addd19fd8a8aaaba1e6696b03428e9d416e09ef1fd" prot="public">
           <name>PITCH_FIRST</name>
           <initializer>= 0</initializer>
@@ -256,13 +268,14 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/cursor.h" line="95" column="5" bodyfile="/home/runner/work/verovio/verovio/include/vrv/cursor.h" bodystart="95" bodyend="95"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-attrib">
+    </sectiondef>
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classvrv_1_1_cursor_1ad201116981db6fb88c91d81186fc80e2" prot="private" static="no" mutable="no">
         <type><ref refid="classvrv_1_1_layer_element" kindref="compound">LayerElement</ref> *</type>
         <definition>LayerElement* vrv::Cursor::m_position</definition>
         <argsstring></argsstring>
         <name>m_position</name>
+        <qualifiedname>vrv::Cursor::m_position</qualifiedname>
         <briefdescription>
 <para>The reference postion. </para>
         </briefdescription>
@@ -277,6 +290,7 @@
         <definition>Accid vrv::Cursor::m_accid</definition>
         <argsstring></argsstring>
         <name>m_accid</name>
+        <qualifiedname>vrv::Cursor::m_accid</qualifiedname>
         <briefdescription>
 <para>Accidentals and dots. </para>
         </briefdescription>
@@ -291,6 +305,7 @@
         <definition>bool vrv::Cursor::m_isAccidImplicit</definition>
         <argsstring></argsstring>
         <name>m_isAccidImplicit</name>
+        <qualifiedname>vrv::Cursor::m_isAccidImplicit</qualifiedname>
         <briefdescription>
 <para>A flag indicating if the accidental is implicit. </para>
         </briefdescription>
@@ -305,6 +320,7 @@
         <definition>bool vrv::Cursor::m_restMode</definition>
         <argsstring></argsstring>
         <name>m_restMode</name>
+        <qualifiedname>vrv::Cursor::m_restMode</qualifiedname>
         <briefdescription>
 <para>A flag indicating it is in restMode. </para>
         </briefdescription>
@@ -319,6 +335,7 @@
         <definition>ChordMode vrv::Cursor::m_chordMode</definition>
         <argsstring></argsstring>
         <name>m_chordMode</name>
+        <qualifiedname>vrv::Cursor::m_chordMode</qualifiedname>
         <briefdescription>
 <para>A field indicating the chordMode status. </para>
         </briefdescription>
@@ -333,6 +350,7 @@
         <definition>InputMode vrv::Cursor::m_inputMode</definition>
         <argsstring></argsstring>
         <name>m_inputMode</name>
+        <qualifiedname>vrv::Cursor::m_inputMode</qualifiedname>
         <briefdescription>
 <para>A field indicating the inputMode. </para>
         </briefdescription>
@@ -347,6 +365,7 @@
         <definition>int vrv::Cursor::m_yRelPitchC</definition>
         <argsstring></argsstring>
         <name>m_yRelPitchC</name>
+        <qualifiedname>vrv::Cursor::m_yRelPitchC</qualifiedname>
         <briefdescription>
 <para>yRel for pitch C </para>
         </briefdescription>
@@ -361,6 +380,7 @@
         <definition>TieMode vrv::Cursor::m_tieMode</definition>
         <argsstring></argsstring>
         <name>m_tieMode</name>
+        <qualifiedname>vrv::Cursor::m_tieMode</qualifiedname>
         <briefdescription>
 <para>A field indicating the tieMode status. </para>
         </briefdescription>
@@ -375,8 +395,9 @@
         <definition>std::vector&lt;LayerElement *&gt; vrv::Cursor::m_containers</definition>
         <argsstring></argsstring>
         <name>m_containers</name>
+        <qualifiedname>vrv::Cursor::m_containers</qualifiedname>
         <briefdescription>
-<para>The cursor container (e.g., tuplet, graceGrp) </para>
+<para>The cursor container (e.g., tuplet, graceGrp). </para>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
@@ -389,6 +410,7 @@
         <definition>bool vrv::Cursor::m_autoBeam</definition>
         <argsstring></argsstring>
         <name>m_autoBeam</name>
+        <qualifiedname>vrv::Cursor::m_autoBeam</qualifiedname>
         <briefdescription>
 <para>A flag indicating if autobeam is enabled. </para>
         </briefdescription>
@@ -398,13 +420,14 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/cursor.h" line="147" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/cursor.h" bodystart="147" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classvrv_1_1_cursor_1a4369952ac43cdd562225a3dd3e6e01ac" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::Cursor::CloneReset</definition>
         <argsstring>() override</argsstring>
         <name>CloneReset</name>
+        <qualifiedname>vrv::Cursor::CloneReset</qualifiedname>
         <reimplements refid="classvrv_1_1_object_1a2a1c4d0ed1a15f33637b03670c9aa98f">CloneReset</reimplements>
         <briefdescription>
 <para>Overriding <ref refid="classvrv_1_1_cursor_1a4369952ac43cdd562225a3dd3e6e01ac" kindref="member">CloneReset()</ref> method to be called after copy / assignment calls. </para>
@@ -420,6 +443,7 @@
         <definition>bool vrv::Cursor::IsCursor</definition>
         <argsstring>() const override</argsstring>
         <name>IsCursor</name>
+        <qualifiedname>vrv::Cursor::IsCursor</qualifiedname>
         <reimplements refid="classvrv_1_1_note_1acaf4ce19125dcb0fe78a75593e5870fa">IsCursor</reimplements>
         <briefdescription>
 <para><ref refid="classvrv_1_1_flag" kindref="compound">Flag</ref> indicator if or <ref refid="classvrv_1_1_cursor" kindref="compound">Cursor</ref> instance. </para>
@@ -435,7 +459,8 @@
         <definition>int vrv::Cursor::GetDrawingX</definition>
         <argsstring>() const override</argsstring>
         <name>GetDrawingX</name>
-        <reimplements refid="classvrv_1_1_facsimile_interface_1a3b371e4cbee5acbf94a885a2011a081e">GetDrawingX</reimplements>
+        <qualifiedname>vrv::Cursor::GetDrawingX</qualifiedname>
+        <reimplements refid="classvrv_1_1_bounding_box_1a97b2b5920eb6e08b8bdf8d791c853dce">GetDrawingX</reimplements>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -449,6 +474,7 @@
         <definition>void vrv::Cursor::SetCursorAlignment</definition>
         <argsstring>(Alignment *alignment)</argsstring>
         <name>SetCursorAlignment</name>
+        <qualifiedname>vrv::Cursor::SetCursorAlignment</qualifiedname>
         <param>
           <type><ref refid="classvrv_1_1_alignment" kindref="compound">Alignment</ref> *</type>
           <declname>alignment</declname>
@@ -466,6 +492,7 @@
         <definition>void vrv::Cursor::ResetCursorAlignment</definition>
         <argsstring>()</argsstring>
         <name>ResetCursorAlignment</name>
+        <qualifiedname>vrv::Cursor::ResetCursorAlignment</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -479,6 +506,7 @@
         <definition>void vrv::Cursor::SetPosition</definition>
         <argsstring>(LayerElement *position)</argsstring>
         <name>SetPosition</name>
+        <qualifiedname>vrv::Cursor::SetPosition</qualifiedname>
         <param>
           <type><ref refid="classvrv_1_1_layer_element" kindref="compound">LayerElement</ref> *</type>
           <declname>position</declname>
@@ -491,11 +519,12 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/cursor.h" line="53" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/cursor.h" bodystart="53" bodyend="53"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_cursor_1ac4df9995ac2edc6f7858079e9361acdb" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_cursor_1ab1a32ea0761a9e578f03059ce95f0498" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classvrv_1_1_layer_element" kindref="compound">LayerElement</ref> *</type>
-        <definition>LayerElement* vrv::Cursor::GetPosition</definition>
+        <definition>LayerElement * vrv::Cursor::GetPosition</definition>
         <argsstring>() const</argsstring>
         <name>GetPosition</name>
+        <qualifiedname>vrv::Cursor::GetPosition</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -509,6 +538,7 @@
         <definition>bool vrv::Cursor::HasPosition</definition>
         <argsstring>() const</argsstring>
         <name>HasPosition</name>
+        <qualifiedname>vrv::Cursor::HasPosition</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -517,11 +547,12 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/cursor.h" line="55" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/cursor.h" bodystart="55" bodyend="55"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_cursor_1a286399851a39af8fdff868ef31bf16f2" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_cursor_1a1b850005aa01e772720a5bc3686da920" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classvrv_1_1_object" kindref="compound">Object</ref> *</type>
-        <definition>Object* vrv::Cursor::GetInsertTargetObject</definition>
+        <definition>Object * vrv::Cursor::GetInsertTargetObject</definition>
         <argsstring>() const</argsstring>
         <name>GetInsertTargetObject</name>
+        <qualifiedname>vrv::Cursor::GetInsertTargetObject</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -535,6 +566,7 @@
         <definition>void vrv::Cursor::PushContainer</definition>
         <argsstring>(LayerElement *container)</argsstring>
         <name>PushContainer</name>
+        <qualifiedname>vrv::Cursor::PushContainer</qualifiedname>
         <param>
           <type><ref refid="classvrv_1_1_layer_element" kindref="compound">LayerElement</ref> *</type>
           <declname>container</declname>
@@ -552,6 +584,7 @@
         <definition>void vrv::Cursor::PopContainer</definition>
         <argsstring>()</argsstring>
         <name>PopContainer</name>
+        <qualifiedname>vrv::Cursor::PopContainer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -560,11 +593,12 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/cursor.h" line="60" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/cursor.h" bodystart="60" bodyend="60"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_cursor_1addf58f3e23db9c056b12574589778a1c" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_cursor_1a98da07635ad48fd692cdb8b205af5406" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classvrv_1_1_layer_element" kindref="compound">LayerElement</ref> *</type>
-        <definition>LayerElement* vrv::Cursor::GetContainer</definition>
+        <definition>LayerElement * vrv::Cursor::GetContainer</definition>
         <argsstring>() const</argsstring>
         <name>GetContainer</name>
+        <qualifiedname>vrv::Cursor::GetContainer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -578,6 +612,7 @@
         <definition>bool vrv::Cursor::HasContainer</definition>
         <argsstring>() const</argsstring>
         <name>HasContainer</name>
+        <qualifiedname>vrv::Cursor::HasContainer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -591,6 +626,7 @@
         <definition>bool vrv::Cursor::HasContainer</definition>
         <argsstring>(ClassId classId) const</argsstring>
         <name>HasContainer</name>
+        <qualifiedname>vrv::Cursor::HasContainer</qualifiedname>
         <param>
           <type>ClassId</type>
           <declname>classId</declname>
@@ -608,6 +644,7 @@
         <definition>void vrv::Cursor::ClearContainers</definition>
         <argsstring>()</argsstring>
         <name>ClearContainers</name>
+        <qualifiedname>vrv::Cursor::ClearContainers</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -621,6 +658,7 @@
         <definition>bool vrv::Cursor::HasAccid</definition>
         <argsstring>() const</argsstring>
         <name>HasAccid</name>
+        <qualifiedname>vrv::Cursor::HasAccid</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -634,6 +672,7 @@
         <definition>data_ACCIDENTAL_WRITTEN vrv::Cursor::GetAccid</definition>
         <argsstring>() const</argsstring>
         <name>GetAccid</name>
+        <qualifiedname>vrv::Cursor::GetAccid</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -647,6 +686,7 @@
         <definition>void vrv::Cursor::SetAccid</definition>
         <argsstring>(data_ACCIDENTAL_WRITTEN accid)</argsstring>
         <name>SetAccid</name>
+        <qualifiedname>vrv::Cursor::SetAccid</qualifiedname>
         <param>
           <type>data_ACCIDENTAL_WRITTEN</type>
           <declname>accid</declname>
@@ -664,6 +704,7 @@
         <definition>bool vrv::Cursor::IsAccidImplicit</definition>
         <argsstring>() const</argsstring>
         <name>IsAccidImplicit</name>
+        <qualifiedname>vrv::Cursor::IsAccidImplicit</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -677,6 +718,7 @@
         <definition>void vrv::Cursor::SetAccidImplicit</definition>
         <argsstring>(bool isAccidImplicit)</argsstring>
         <name>SetAccidImplicit</name>
+        <qualifiedname>vrv::Cursor::SetAccidImplicit</qualifiedname>
         <param>
           <type>bool</type>
           <declname>isAccidImplicit</declname>
@@ -694,6 +736,7 @@
         <definition>void vrv::Cursor::SetAccidValue</definition>
         <argsstring>(const Accid *accid)</argsstring>
         <name>SetAccidValue</name>
+        <qualifiedname>vrv::Cursor::SetAccidValue</qualifiedname>
         <param>
           <type>const <ref refid="classvrv_1_1_accid" kindref="compound">Accid</ref> *</type>
           <declname>accid</declname>
@@ -706,11 +749,12 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/cursor.h" line="71" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_cursor_1a09bd509d6fc1d4eeba890a883820f555" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_cursor_1a7636dea5255862b838da89be56651c2a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>std::pair&lt; data_ACCIDENTAL_WRITTEN, data_ACCIDENTAL_GESTURAL &gt;</type>
-        <definition>std::pair&lt;data_ACCIDENTAL_WRITTEN, data_ACCIDENTAL_GESTURAL&gt; vrv::Cursor::GetAccidValue</definition>
+        <definition>std::pair&lt; data_ACCIDENTAL_WRITTEN, data_ACCIDENTAL_GESTURAL &gt; vrv::Cursor::GetAccidValue</definition>
         <argsstring>()</argsstring>
         <name>GetAccidValue</name>
+        <qualifiedname>vrv::Cursor::GetAccidValue</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -719,11 +763,12 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/cursor.h" line="72" column="15"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_cursor_1a6e57e4a65a6984233be054d2d02952d8" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_cursor_1a9d1635257d178d4db74e6bd2661cbf79" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classvrv_1_1_accid" kindref="compound">Accid</ref> *</type>
-        <definition>Accid* vrv::Cursor::GetAccidElement</definition>
+        <definition>Accid * vrv::Cursor::GetAccidElement</definition>
         <argsstring>()</argsstring>
         <name>GetAccidElement</name>
+        <qualifiedname>vrv::Cursor::GetAccidElement</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -737,6 +782,7 @@
         <definition>bool vrv::Cursor::IsRestMode</definition>
         <argsstring>() const</argsstring>
         <name>IsRestMode</name>
+        <qualifiedname>vrv::Cursor::IsRestMode</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -750,6 +796,7 @@
         <definition>void vrv::Cursor::SetRestMode</definition>
         <argsstring>(bool restMode)</argsstring>
         <name>SetRestMode</name>
+        <qualifiedname>vrv::Cursor::SetRestMode</qualifiedname>
         <param>
           <type>bool</type>
           <declname>restMode</declname>
@@ -767,6 +814,7 @@
         <definition>ChordMode vrv::Cursor::GetChordMode</definition>
         <argsstring>() const</argsstring>
         <name>GetChordMode</name>
+        <qualifiedname>vrv::Cursor::GetChordMode</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -780,6 +828,7 @@
         <definition>void vrv::Cursor::SetChordMode</definition>
         <argsstring>(ChordMode chordMode)</argsstring>
         <name>SetChordMode</name>
+        <qualifiedname>vrv::Cursor::SetChordMode</qualifiedname>
         <param>
           <type>ChordMode</type>
           <declname>chordMode</declname>
@@ -797,6 +846,7 @@
         <definition>bool vrv::Cursor::IsChordMode</definition>
         <argsstring>() const</argsstring>
         <name>IsChordMode</name>
+        <qualifiedname>vrv::Cursor::IsChordMode</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -810,6 +860,7 @@
         <definition>bool vrv::Cursor::IsChordEditMode</definition>
         <argsstring>() const</argsstring>
         <name>IsChordEditMode</name>
+        <qualifiedname>vrv::Cursor::IsChordEditMode</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -823,6 +874,7 @@
         <definition>TieMode vrv::Cursor::GetTieMode</definition>
         <argsstring>() const</argsstring>
         <name>GetTieMode</name>
+        <qualifiedname>vrv::Cursor::GetTieMode</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -836,6 +888,7 @@
         <definition>void vrv::Cursor::SetTieMode</definition>
         <argsstring>(TieMode tieMode)</argsstring>
         <name>SetTieMode</name>
+        <qualifiedname>vrv::Cursor::SetTieMode</qualifiedname>
         <param>
           <type>TieMode</type>
           <declname>tieMode</declname>
@@ -853,6 +906,7 @@
         <definition>bool vrv::Cursor::IsTieMode</definition>
         <argsstring>() const</argsstring>
         <name>IsTieMode</name>
+        <qualifiedname>vrv::Cursor::IsTieMode</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -866,6 +920,7 @@
         <definition>InputMode vrv::Cursor::GetInputMode</definition>
         <argsstring>() const</argsstring>
         <name>GetInputMode</name>
+        <qualifiedname>vrv::Cursor::GetInputMode</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -879,6 +934,7 @@
         <definition>void vrv::Cursor::SetInputMode</definition>
         <argsstring>(InputMode inputMode)</argsstring>
         <name>SetInputMode</name>
+        <qualifiedname>vrv::Cursor::SetInputMode</qualifiedname>
         <param>
           <type>InputMode</type>
           <declname>inputMode</declname>
@@ -896,6 +952,7 @@
         <definition>bool vrv::Cursor::IsAutoBeam</definition>
         <argsstring>() const</argsstring>
         <name>IsAutoBeam</name>
+        <qualifiedname>vrv::Cursor::IsAutoBeam</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -909,6 +966,7 @@
         <definition>void vrv::Cursor::SetAutoBeam</definition>
         <argsstring>(bool autoBeam)</argsstring>
         <name>SetAutoBeam</name>
+        <qualifiedname>vrv::Cursor::SetAutoBeam</qualifiedname>
         <param>
           <type>bool</type>
           <declname>autoBeam</declname>
@@ -926,6 +984,7 @@
         <definition>int vrv::Cursor::GetYRelPitchC</definition>
         <argsstring>() const</argsstring>
         <name>GetYRelPitchC</name>
+        <qualifiedname>vrv::Cursor::GetYRelPitchC</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -939,6 +998,7 @@
         <definition>void vrv::Cursor::SetYRelPitchC</definition>
         <argsstring>(int yRelPitchC)</argsstring>
         <name>SetYRelPitchC</name>
+        <qualifiedname>vrv::Cursor::SetYRelPitchC</qualifiedname>
         <param>
           <type>int</type>
           <declname>yRelPitchC</declname>
@@ -956,6 +1016,7 @@
         <definition>bool vrv::Cursor::Veto</definition>
         <argsstring>(const std::string &amp;attribute) const</argsstring>
         <name>Veto</name>
+        <qualifiedname>vrv::Cursor::Veto</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>attribute</declname>
@@ -973,6 +1034,7 @@
         <definition>void vrv::Cursor::OnSet</definition>
         <argsstring>(const std::string &amp;attribute)</argsstring>
         <name>OnSet</name>
+        <qualifiedname>vrv::Cursor::OnSet</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>attribute</declname>
@@ -985,13 +1047,176 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/cursor.h" line="107" column="10"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>This class implements a curor for the editor. </para>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
+      <node id="16">
+        <label>AttAltSym</label>
+      </node>
+      <node id="18">
+        <label>AttAugmentDots</label>
+      </node>
+      <node id="19">
+        <label>AttBeamSecondary</label>
+      </node>
+      <node id="37">
+        <label>AttColor</label>
+      </node>
+      <node id="38">
+        <label>AttColoration</label>
+      </node>
+      <node id="11">
+        <label>AttCoordX1</label>
+      </node>
+      <node id="39">
+        <label>AttCue</label>
+      </node>
+      <node id="20">
+        <label>AttDurationGes</label>
+      </node>
+      <node id="21">
+        <label>AttDurationLog</label>
+      </node>
+      <node id="22">
+        <label>AttDurationQuality</label>
+      </node>
+      <node id="23">
+        <label>AttDurationRatio</label>
+      </node>
+      <node id="40">
+        <label>AttExtSymAuth</label>
+      </node>
+      <node id="41">
+        <label>AttExtSymNames</label>
+      </node>
+      <node id="8">
+        <label>AttFacsimile</label>
+      </node>
+      <node id="24">
+        <label>AttFermataPresent</label>
+      </node>
+      <node id="42">
+        <label>AttGraced</label>
+      </node>
+      <node id="43">
+        <label>AttHarmonicFunction</label>
+      </node>
+      <node id="12">
+        <label>AttLabelled</label>
+      </node>
+      <node id="10">
+        <label>AttLinking</label>
+      </node>
+      <node id="44">
+        <label>AttMidiVelocity</label>
+      </node>
+      <node id="30">
+        <label>AttNoteGes</label>
+      </node>
+      <node id="45">
+        <label>AttNoteHeads</label>
+      </node>
+      <node id="46">
+        <label>AttNoteVisMensural</label>
+      </node>
+      <node id="31">
+        <label>AttOctave</label>
+      </node>
+      <node id="32">
+        <label>AttPitch</label>
+      </node>
+      <node id="33">
+        <label>AttPitchGes</label>
+      </node>
+      <node id="25">
+        <label>AttStaffIdent</label>
+      </node>
+      <node id="35">
+        <label>AttStaffLoc</label>
+      </node>
+      <node id="36">
+        <label>AttStaffLocPitched</label>
+      </node>
+      <node id="47">
+        <label>AttStems</label>
+      </node>
+      <node id="48">
+        <label>AttStemsCmn</label>
+      </node>
+      <node id="49">
+        <label>AttStringtab</label>
+      </node>
+      <node id="50">
+        <label>AttTiePresent</label>
+      </node>
+      <node id="13">
+        <label>AttTyped</label>
+      </node>
+      <node id="51">
+        <label>AttVisibility</label>
+      </node>
+      <node id="27">
+        <label>AttVisualOffsetHo</label>
+      </node>
+      <node id="28">
+        <label>AttVisualOffsetVo</label>
+      </node>
+      <node id="15">
+        <label>vrv::AltSymInterface</label>
+        <link refid="classvrv_1_1_alt_sym_interface"/>
+        <childnode refid="7" relation="public-inheritance">
+        </childnode>
+        <childnode refid="16" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>vrv::BoundingBox</label>
+        <link refid="classvrv_1_1_bounding_box"/>
+      </node>
+      <node id="1">
+        <label>vrv::Cursor</label>
+        <link refid="classvrv_1_1_cursor"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="17">
+        <label>vrv::DurationInterface</label>
+        <link refid="classvrv_1_1_duration_interface"/>
+        <childnode refid="7" relation="public-inheritance">
+        </childnode>
+        <childnode refid="18" relation="public-inheritance">
+        </childnode>
+        <childnode refid="19" relation="public-inheritance">
+        </childnode>
+        <childnode refid="20" relation="public-inheritance">
+        </childnode>
+        <childnode refid="21" relation="public-inheritance">
+        </childnode>
+        <childnode refid="22" relation="public-inheritance">
+        </childnode>
+        <childnode refid="23" relation="public-inheritance">
+        </childnode>
+        <childnode refid="24" relation="public-inheritance">
+        </childnode>
+        <childnode refid="25" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>vrv::FacsimileInterface</label>
+        <link refid="classvrv_1_1_facsimile_interface"/>
+        <childnode refid="7" relation="public-inheritance">
+        </childnode>
+        <childnode refid="8" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>vrv::Interface</label>
+        <link refid="classvrv_1_1_interface"/>
+      </node>
       <node id="3">
         <label>vrv::LayerElement</label>
         <link refid="classvrv_1_1_layer_element"/>
@@ -1008,9 +1233,6 @@
         <childnode refid="13" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="46">
-        <label>AttNoteVisMensural</label>
-      </node>
       <node id="9">
         <label>vrv::LinkingInterface</label>
         <link refid="classvrv_1_1_linking_interface"/>
@@ -1018,52 +1240,6 @@
         </childnode>
         <childnode refid="10" relation="public-inheritance">
         </childnode>
-      </node>
-      <node id="23">
-        <label>AttDurationRatio</label>
-      </node>
-      <node id="14">
-        <label>vrv::StemmedDrawingInterface</label>
-        <link refid="classvrv_1_1_stemmed_drawing_interface"/>
-      </node>
-      <node id="30">
-        <label>AttNoteGes</label>
-      </node>
-      <node id="19">
-        <label>AttBeamSecondary</label>
-      </node>
-      <node id="38">
-        <label>AttColoration</label>
-      </node>
-      <node id="13">
-        <label>AttTyped</label>
-      </node>
-      <node id="5">
-        <label>vrv::BoundingBox</label>
-        <link refid="classvrv_1_1_bounding_box"/>
-      </node>
-      <node id="1">
-        <label>vrv::Cursor</label>
-        <link refid="classvrv_1_1_cursor"/>
-        <childnode refid="2" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="7">
-        <label>vrv::Interface</label>
-        <link refid="classvrv_1_1_interface"/>
-      </node>
-      <node id="26">
-        <label>vrv::OffsetInterface</label>
-        <link refid="classvrv_1_1_offset_interface"/>
-        <childnode refid="7" relation="public-inheritance">
-        </childnode>
-        <childnode refid="27" relation="public-inheritance">
-        </childnode>
-        <childnode refid="28" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="51">
-        <label>AttVisibility</label>
       </node>
       <node id="2">
         <label>vrv::Note</label>
@@ -1113,18 +1289,20 @@
         <childnode refid="51" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="24">
-        <label>AttFermataPresent</label>
+      <node id="4">
+        <label>vrv::Object</label>
+        <link refid="classvrv_1_1_object"/>
+        <childnode refid="5" relation="public-inheritance">
+        </childnode>
       </node>
-      <node id="21">
-        <label>AttDurationLog</label>
-      </node>
-      <node id="6">
-        <label>vrv::FacsimileInterface</label>
-        <link refid="classvrv_1_1_facsimile_interface"/>
+      <node id="26">
+        <label>vrv::OffsetInterface</label>
+        <link refid="classvrv_1_1_offset_interface"/>
         <childnode refid="7" relation="public-inheritance">
         </childnode>
-        <childnode refid="8" relation="public-inheritance">
+        <childnode refid="27" relation="public-inheritance">
+        </childnode>
+        <childnode refid="28" relation="public-inheritance">
         </childnode>
       </node>
       <node id="29">
@@ -1141,70 +1319,6 @@
         <childnode refid="33" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="11">
-        <label>AttCoordX1</label>
-      </node>
-      <node id="49">
-        <label>AttStringtab</label>
-      </node>
-      <node id="32">
-        <label>AttPitch</label>
-      </node>
-      <node id="16">
-        <label>AttAltSym</label>
-      </node>
-      <node id="17">
-        <label>vrv::DurationInterface</label>
-        <link refid="classvrv_1_1_duration_interface"/>
-        <childnode refid="7" relation="public-inheritance">
-        </childnode>
-        <childnode refid="18" relation="public-inheritance">
-        </childnode>
-        <childnode refid="19" relation="public-inheritance">
-        </childnode>
-        <childnode refid="20" relation="public-inheritance">
-        </childnode>
-        <childnode refid="21" relation="public-inheritance">
-        </childnode>
-        <childnode refid="22" relation="public-inheritance">
-        </childnode>
-        <childnode refid="23" relation="public-inheritance">
-        </childnode>
-        <childnode refid="24" relation="public-inheritance">
-        </childnode>
-        <childnode refid="25" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="35">
-        <label>AttStaffLoc</label>
-      </node>
-      <node id="50">
-        <label>AttTiePresent</label>
-      </node>
-      <node id="36">
-        <label>AttStaffLocPitched</label>
-      </node>
-      <node id="47">
-        <label>AttStems</label>
-      </node>
-      <node id="18">
-        <label>AttAugmentDots</label>
-      </node>
-      <node id="10">
-        <label>AttLinking</label>
-      </node>
-      <node id="27">
-        <label>AttVisualOffsetHo</label>
-      </node>
-      <node id="33">
-        <label>AttPitchGes</label>
-      </node>
-      <node id="8">
-        <label>AttFacsimile</label>
-      </node>
-      <node id="31">
-        <label>AttOctave</label>
-      </node>
       <node id="34">
         <label>vrv::PositionInterface</label>
         <link refid="classvrv_1_1_position_interface"/>
@@ -1215,64 +1329,275 @@
         <childnode refid="36" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="43">
-        <label>AttHarmonicFunction</label>
+      <node id="14">
+        <label>vrv::StemmedDrawingInterface</label>
+        <link refid="classvrv_1_1_stemmed_drawing_interface"/>
       </node>
-      <node id="42">
-        <label>AttGraced</label>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="56">
+        <label>AttAltSym</label>
       </node>
-      <node id="39">
-        <label>AttCue</label>
-      </node>
-      <node id="15">
-        <label>vrv::AltSymInterface</label>
-        <link refid="classvrv_1_1_alt_sym_interface"/>
-        <childnode refid="7" relation="public-inheritance">
-        </childnode>
-        <childnode refid="16" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="45">
-        <label>AttNoteHeads</label>
-      </node>
-      <node id="48">
-        <label>AttStemsCmn</label>
-      </node>
-      <node id="25">
-        <label>AttStaffIdent</label>
-      </node>
-      <node id="4">
-        <label>vrv::Object</label>
-        <link refid="classvrv_1_1_object"/>
-        <childnode refid="5" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="44">
-        <label>AttMidiVelocity</label>
-      </node>
-      <node id="28">
-        <label>AttVisualOffsetVo</label>
-      </node>
-      <node id="37">
-        <label>AttColor</label>
-      </node>
-      <node id="20">
-        <label>AttDurationGes</label>
+      <node id="58">
+        <label>AttAugmentDots</label>
       </node>
       <node id="22">
+        <label>AttBarring</label>
+      </node>
+      <node id="59">
+        <label>AttBeamSecondary</label>
+      </node>
+      <node id="76">
+        <label>AttColor</label>
+      </node>
+      <node id="77">
+        <label>AttColoration</label>
+      </node>
+      <node id="11">
+        <label>AttCoordX1</label>
+      </node>
+      <node id="16">
+        <label>AttCoordY1</label>
+      </node>
+      <node id="49">
+        <label>AttCue</label>
+      </node>
+      <node id="36">
+        <label>AttDistances</label>
+      </node>
+      <node id="23">
+        <label>AttDurationDefault</label>
+      </node>
+      <node id="60">
+        <label>AttDurationGes</label>
+      </node>
+      <node id="61">
+        <label>AttDurationLog</label>
+      </node>
+      <node id="62">
         <label>AttDurationQuality</label>
       </node>
-      <node id="40">
+      <node id="24">
+        <label>AttDurationRatio</label>
+      </node>
+      <node id="78">
         <label>AttExtSymAuth</label>
+      </node>
+      <node id="79">
+        <label>AttExtSymNames</label>
+      </node>
+      <node id="8">
+        <label>AttFacsimile</label>
+      </node>
+      <node id="63">
+        <label>AttFermataPresent</label>
+      </node>
+      <node id="53">
+        <label>AttGraced</label>
+      </node>
+      <node id="80">
+        <label>AttHarmonicFunction</label>
       </node>
       <node id="12">
         <label>AttLabelled</label>
       </node>
-      <node id="41">
-        <label>AttExtSymNames</label>
+      <node id="10">
+        <label>AttLinking</label>
       </node>
-    </inheritancegraph>
-    <collaborationgraph>
+      <node id="25">
+        <label>AttLyricStyle</label>
+      </node>
+      <node id="26">
+        <label>AttMeasureNumbers</label>
+      </node>
+      <node id="27">
+        <label>AttMidiTempo</label>
+      </node>
+      <node id="81">
+        <label>AttMidiVelocity</label>
+      </node>
+      <node id="28">
+        <label>AttMmTempo</label>
+      </node>
+      <node id="29">
+        <label>AttMultinumMeasures</label>
+      </node>
+      <node id="17">
+        <label>AttNInteger</label>
+      </node>
+      <node id="37">
+        <label>AttNotationType</label>
+      </node>
+      <node id="69">
+        <label>AttNoteGes</label>
+      </node>
+      <node id="82">
+        <label>AttNoteHeads</label>
+      </node>
+      <node id="83">
+        <label>AttNoteVisMensural</label>
+      </node>
+      <node id="70">
+        <label>AttOctave</label>
+      </node>
+      <node id="30">
+        <label>AttOctaveDefault</label>
+      </node>
+      <node id="31">
+        <label>AttPianoPedals</label>
+      </node>
+      <node id="71">
+        <label>AttPitch</label>
+      </node>
+      <node id="72">
+        <label>AttPitchGes</label>
+      </node>
+      <node id="38">
+        <label>AttScalable</label>
+      </node>
+      <node id="32">
+        <label>AttSpacing</label>
+      </node>
+      <node id="39">
+        <label>AttStaffDefLog</label>
+      </node>
+      <node id="40">
+        <label>AttStaffDefVis</label>
+      </node>
+      <node id="41">
+        <label>AttStaffDefVisTablature</label>
+      </node>
+      <node id="64">
+        <label>AttStaffIdent</label>
+      </node>
+      <node id="74">
+        <label>AttStaffLoc</label>
+      </node>
+      <node id="75">
+        <label>AttStaffLocPitched</label>
+      </node>
+      <node id="54">
+        <label>AttStemVis</label>
+      </node>
+      <node id="84">
+        <label>AttStems</label>
+      </node>
+      <node id="85">
+        <label>AttStemsCmn</label>
+      </node>
+      <node id="86">
+        <label>AttStringtab</label>
+      </node>
+      <node id="33">
+        <label>AttSystems</label>
+      </node>
+      <node id="34">
+        <label>AttTextStyle</label>
+      </node>
+      <node id="87">
+        <label>AttTiePresent</label>
+      </node>
+      <node id="42">
+        <label>AttTimeBase</label>
+      </node>
+      <node id="43">
+        <label>AttTransposition</label>
+      </node>
+      <node id="45">
+        <label>AttTuningLog</label>
+      </node>
+      <node id="13">
+        <label>AttTyped</label>
+      </node>
+      <node id="18">
+        <label>AttVisibility</label>
+      </node>
+      <node id="66">
+        <label>AttVisualOffsetHo</label>
+      </node>
+      <node id="67">
+        <label>AttVisualOffsetVo</label>
+      </node>
+      <node id="50">
+        <label>vrv::Alignment</label>
+        <link refid="classvrv_1_1_alignment"/>
+        <childnode refid="4" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="55">
+        <label>vrv::AltSymInterface</label>
+        <link refid="classvrv_1_1_alt_sym_interface"/>
+        <childnode refid="7" relation="public-inheritance">
+        </childnode>
+        <childnode refid="56" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>vrv::BoundingBox</label>
+        <link refid="classvrv_1_1_bounding_box"/>
+      </node>
+      <node id="1">
+        <label>vrv::Cursor</label>
+        <link refid="classvrv_1_1_cursor"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="47">
+        <label>vrv::DrawingListInterface</label>
+        <link refid="classvrv_1_1_drawing_list_interface"/>
+      </node>
+      <node id="57">
+        <label>vrv::DurationInterface</label>
+        <link refid="classvrv_1_1_duration_interface"/>
+        <childnode refid="7" relation="public-inheritance">
+        </childnode>
+        <childnode refid="58" relation="public-inheritance">
+        </childnode>
+        <childnode refid="59" relation="public-inheritance">
+        </childnode>
+        <childnode refid="60" relation="public-inheritance">
+        </childnode>
+        <childnode refid="61" relation="public-inheritance">
+        </childnode>
+        <childnode refid="62" relation="public-inheritance">
+        </childnode>
+        <childnode refid="24" relation="public-inheritance">
+        </childnode>
+        <childnode refid="63" relation="public-inheritance">
+        </childnode>
+        <childnode refid="64" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>vrv::FacsimileInterface</label>
+        <link refid="classvrv_1_1_facsimile_interface"/>
+        <childnode refid="7" relation="public-inheritance">
+        </childnode>
+        <childnode refid="8" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>vrv::Interface</label>
+        <link refid="classvrv_1_1_interface"/>
+      </node>
+      <node id="46">
+        <label>vrv::Layer</label>
+        <link refid="classvrv_1_1_layer"/>
+        <childnode refid="4" relation="public-inheritance">
+        </childnode>
+        <childnode refid="47" relation="public-inheritance">
+        </childnode>
+        <childnode refid="48" relation="public-inheritance">
+        </childnode>
+        <childnode refid="49" relation="public-inheritance">
+        </childnode>
+        <childnode refid="17" relation="public-inheritance">
+        </childnode>
+        <childnode refid="13" relation="public-inheritance">
+        </childnode>
+        <childnode refid="18" relation="public-inheritance">
+        </childnode>
+      </node>
       <node id="3">
         <label>vrv::LayerElement</label>
         <link refid="classvrv_1_1_layer_element"/>
@@ -1289,18 +1614,15 @@
         <childnode refid="13" relation="public-inheritance">
         </childnode>
         <childnode refid="14" relation="usage">
-          <edgelabel>m_crossLayer</edgelabel>
-        </childnode>
-        <childnode refid="20" relation="usage">
           <edgelabel>m_crossStaff</edgelabel>
+        </childnode>
+        <childnode refid="46" relation="usage">
+          <edgelabel>m_crossLayer</edgelabel>
         </childnode>
         <childnode refid="50" relation="usage">
           <edgelabel>m_alignment</edgelabel>
           <edgelabel>m_graceAlignment</edgelabel>
         </childnode>
-      </node>
-      <node id="83">
-        <label>AttNoteVisMensural</label>
       </node>
       <node id="9">
         <label>vrv::LinkingInterface</label>
@@ -1309,146 +1631,6 @@
         </childnode>
         <childnode refid="10" relation="public-inheritance">
         </childnode>
-      </node>
-      <node id="35">
-        <label>AttMultinumMeasures</label>
-      </node>
-      <node id="26">
-        <label>vrv::ScoreDefElement</label>
-        <link refid="classvrv_1_1_score_def_element"/>
-        <childnode refid="4" relation="public-inheritance">
-        </childnode>
-        <childnode refid="27" relation="public-inheritance">
-        </childnode>
-        <childnode refid="13" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="21">
-        <label>vrv::VisibilityDrawingInterface</label>
-        <link refid="classvrv_1_1_visibility_drawing_interface"/>
-      </node>
-      <node id="30">
-        <label>AttDurationRatio</label>
-      </node>
-      <node id="51">
-        <label>vrv::StemmedDrawingInterface</label>
-        <link refid="classvrv_1_1_stemmed_drawing_interface"/>
-        <childnode refid="52" relation="usage">
-          <edgelabel>m_drawingStem</edgelabel>
-        </childnode>
-      </node>
-      <node id="39">
-        <label>AttSystems</label>
-      </node>
-      <node id="20">
-        <label>vrv::Staff</label>
-        <link refid="classvrv_1_1_staff"/>
-        <childnode refid="4" relation="public-inheritance">
-        </childnode>
-        <childnode refid="21" relation="public-inheritance">
-        </childnode>
-        <childnode refid="6" relation="public-inheritance">
-        </childnode>
-        <childnode refid="22" relation="public-inheritance">
-        </childnode>
-        <childnode refid="18" relation="public-inheritance">
-        </childnode>
-        <childnode refid="13" relation="public-inheritance">
-        </childnode>
-        <childnode refid="19" relation="public-inheritance">
-        </childnode>
-        <childnode refid="23" relation="usage">
-          <edgelabel>m_drawingTuning</edgelabel>
-        </childnode>
-        <childnode refid="25" relation="usage">
-          <edgelabel>m_drawingStaffDef</edgelabel>
-        </childnode>
-      </node>
-      <node id="69">
-        <label>AttNoteGes</label>
-      </node>
-      <node id="28">
-        <label>AttBarring</label>
-      </node>
-      <node id="42">
-        <label>AttDistances</label>
-      </node>
-      <node id="59">
-        <label>AttBeamSecondary</label>
-      </node>
-      <node id="77">
-        <label>AttColoration</label>
-      </node>
-      <node id="13">
-        <label>AttTyped</label>
-      </node>
-      <node id="5">
-        <label>vrv::BoundingBox</label>
-        <link refid="classvrv_1_1_bounding_box"/>
-      </node>
-      <node id="1">
-        <label>vrv::Cursor</label>
-        <link refid="classvrv_1_1_cursor"/>
-        <childnode refid="2" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="27">
-        <label>vrv::ScoreDefInterface</label>
-        <link refid="classvrv_1_1_score_def_interface"/>
-        <childnode refid="7" relation="public-inheritance">
-        </childnode>
-        <childnode refid="28" relation="public-inheritance">
-        </childnode>
-        <childnode refid="29" relation="public-inheritance">
-        </childnode>
-        <childnode refid="30" relation="public-inheritance">
-        </childnode>
-        <childnode refid="31" relation="public-inheritance">
-        </childnode>
-        <childnode refid="32" relation="public-inheritance">
-        </childnode>
-        <childnode refid="33" relation="public-inheritance">
-        </childnode>
-        <childnode refid="34" relation="public-inheritance">
-        </childnode>
-        <childnode refid="35" relation="public-inheritance">
-        </childnode>
-        <childnode refid="36" relation="public-inheritance">
-        </childnode>
-        <childnode refid="37" relation="public-inheritance">
-        </childnode>
-        <childnode refid="38" relation="public-inheritance">
-        </childnode>
-        <childnode refid="39" relation="public-inheritance">
-        </childnode>
-        <childnode refid="40" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="7">
-        <label>vrv::Interface</label>
-        <link refid="classvrv_1_1_interface"/>
-      </node>
-      <node id="40">
-        <label>AttTextStyle</label>
-      </node>
-      <node id="34">
-        <label>AttMmTempo</label>
-      </node>
-      <node id="65">
-        <label>vrv::OffsetInterface</label>
-        <link refid="classvrv_1_1_offset_interface"/>
-        <childnode refid="7" relation="public-inheritance">
-        </childnode>
-        <childnode refid="66" relation="public-inheritance">
-        </childnode>
-        <childnode refid="67" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="33">
-        <label>AttMidiTempo</label>
-      </node>
-      <node id="19">
-        <label>AttVisibility</label>
       </node>
       <node id="2">
         <label>vrv::Note</label>
@@ -1471,7 +1653,7 @@
         </childnode>
         <childnode refid="77" relation="public-inheritance">
         </childnode>
-        <childnode refid="17" relation="public-inheritance">
+        <childnode refid="49" relation="public-inheritance">
         </childnode>
         <childnode refid="78" relation="public-inheritance">
         </childnode>
@@ -1495,52 +1677,28 @@
         </childnode>
         <childnode refid="87" relation="public-inheritance">
         </childnode>
-        <childnode refid="19" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="46">
-        <label>AttStaffDefVis</label>
-      </node>
-      <node id="18">
-        <label>AttNInteger</label>
-      </node>
-      <node id="14">
-        <label>vrv::Layer</label>
-        <link refid="classvrv_1_1_layer"/>
-        <childnode refid="4" relation="public-inheritance">
-        </childnode>
-        <childnode refid="15" relation="public-inheritance">
-        </childnode>
-        <childnode refid="16" relation="public-inheritance">
-        </childnode>
-        <childnode refid="17" relation="public-inheritance">
-        </childnode>
         <childnode refid="18" relation="public-inheritance">
         </childnode>
-        <childnode refid="13" relation="public-inheritance">
+      </node>
+      <node id="4">
+        <label>vrv::Object</label>
+        <link refid="classvrv_1_1_object"/>
+        <childnode refid="5" relation="public-inheritance">
         </childnode>
-        <childnode refid="19" relation="public-inheritance">
-        </childnode>
       </node>
-      <node id="63">
-        <label>AttFermataPresent</label>
+      <node id="48">
+        <label>vrv::ObjectListInterface</label>
+        <link refid="classvrv_1_1_object_list_interface"/>
       </node>
-      <node id="61">
-        <label>AttDurationLog</label>
-      </node>
-      <node id="38">
-        <label>AttSpacing</label>
-      </node>
-      <node id="6">
-        <label>vrv::FacsimileInterface</label>
-        <link refid="classvrv_1_1_facsimile_interface"/>
+      <node id="65">
+        <label>vrv::OffsetInterface</label>
+        <link refid="classvrv_1_1_offset_interface"/>
         <childnode refid="7" relation="public-inheritance">
         </childnode>
-        <childnode refid="8" relation="public-inheritance">
+        <childnode refid="66" relation="public-inheritance">
         </childnode>
-      </node>
-      <node id="43">
-        <label>AttNotationType</label>
+        <childnode refid="67" relation="public-inheritance">
+        </childnode>
       </node>
       <node id="68">
         <label>vrv::PitchInterface</label>
@@ -1556,123 +1714,6 @@
         <childnode refid="72" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="36">
-        <label>AttOctaveDefault</label>
-      </node>
-      <node id="11">
-        <label>AttCoordX1</label>
-      </node>
-      <node id="86">
-        <label>AttStringtab</label>
-      </node>
-      <node id="15">
-        <label>vrv::DrawingListInterface</label>
-        <link refid="classvrv_1_1_drawing_list_interface"/>
-      </node>
-      <node id="71">
-        <label>AttPitch</label>
-      </node>
-      <node id="22">
-        <label>AttCoordY1</label>
-      </node>
-      <node id="56">
-        <label>AttAltSym</label>
-      </node>
-      <node id="57">
-        <label>vrv::DurationInterface</label>
-        <link refid="classvrv_1_1_duration_interface"/>
-        <childnode refid="7" relation="public-inheritance">
-        </childnode>
-        <childnode refid="58" relation="public-inheritance">
-        </childnode>
-        <childnode refid="59" relation="public-inheritance">
-        </childnode>
-        <childnode refid="60" relation="public-inheritance">
-        </childnode>
-        <childnode refid="61" relation="public-inheritance">
-        </childnode>
-        <childnode refid="62" relation="public-inheritance">
-        </childnode>
-        <childnode refid="30" relation="public-inheritance">
-        </childnode>
-        <childnode refid="63" relation="public-inheritance">
-        </childnode>
-        <childnode refid="64" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="23">
-        <label>vrv::Tuning</label>
-        <link refid="classvrv_1_1_tuning"/>
-        <childnode refid="4" relation="public-inheritance">
-        </childnode>
-        <childnode refid="24" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="74">
-        <label>AttStaffLoc</label>
-      </node>
-      <node id="87">
-        <label>AttTiePresent</label>
-      </node>
-      <node id="75">
-        <label>AttStaffLocPitched</label>
-      </node>
-      <node id="41">
-        <label>vrv::StaffDefDrawingInterface</label>
-        <link refid="classvrv_1_1_staff_def_drawing_interface"/>
-      </node>
-      <node id="84">
-        <label>AttStems</label>
-      </node>
-      <node id="58">
-        <label>AttAugmentDots</label>
-      </node>
-      <node id="25">
-        <label>vrv::StaffDef</label>
-        <link refid="classvrv_1_1_staff_def"/>
-        <childnode refid="26" relation="public-inheritance">
-        </childnode>
-        <childnode refid="41" relation="public-inheritance">
-        </childnode>
-        <childnode refid="42" relation="public-inheritance">
-        </childnode>
-        <childnode refid="12" relation="public-inheritance">
-        </childnode>
-        <childnode refid="18" relation="public-inheritance">
-        </childnode>
-        <childnode refid="43" relation="public-inheritance">
-        </childnode>
-        <childnode refid="44" relation="public-inheritance">
-        </childnode>
-        <childnode refid="45" relation="public-inheritance">
-        </childnode>
-        <childnode refid="46" relation="public-inheritance">
-        </childnode>
-        <childnode refid="47" relation="public-inheritance">
-        </childnode>
-        <childnode refid="48" relation="public-inheritance">
-        </childnode>
-        <childnode refid="49" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="10">
-        <label>AttLinking</label>
-      </node>
-      <node id="66">
-        <label>AttVisualOffsetHo</label>
-      </node>
-      <node id="31">
-        <label>AttLyricStyle</label>
-      </node>
-      <node id="72">
-        <label>AttPitchGes</label>
-      </node>
-      <node id="8">
-        <label>AttFacsimile</label>
-      </node>
-      <node id="70">
-        <label>AttOctave</label>
-      </node>
       <node id="73">
         <label>vrv::PositionInterface</label>
         <link refid="classvrv_1_1_position_interface"/>
@@ -1683,61 +1724,103 @@
         <childnode refid="75" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="49">
-        <label>AttTransposition</label>
-      </node>
-      <node id="80">
-        <label>AttHarmonicFunction</label>
-      </node>
-      <node id="29">
-        <label>AttDurationDefault</label>
-      </node>
-      <node id="53">
-        <label>AttGraced</label>
-      </node>
-      <node id="17">
-        <label>AttCue</label>
-      </node>
-      <node id="47">
-        <label>AttStaffDefVisTablature</label>
-      </node>
-      <node id="55">
-        <label>vrv::AltSymInterface</label>
-        <link refid="classvrv_1_1_alt_sym_interface"/>
-        <childnode refid="7" relation="public-inheritance">
-        </childnode>
-        <childnode refid="56" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="50">
-        <label>vrv::Alignment</label>
-        <link refid="classvrv_1_1_alignment"/>
+      <node id="20">
+        <label>vrv::ScoreDefElement</label>
+        <link refid="classvrv_1_1_score_def_element"/>
         <childnode refid="4" relation="public-inheritance">
         </childnode>
-      </node>
-      <node id="82">
-        <label>AttNoteHeads</label>
-      </node>
-      <node id="37">
-        <label>AttPianoPedals</label>
-      </node>
-      <node id="45">
-        <label>AttStaffDefLog</label>
-      </node>
-      <node id="85">
-        <label>AttStemsCmn</label>
-      </node>
-      <node id="64">
-        <label>AttStaffIdent</label>
-      </node>
-      <node id="4">
-        <label>vrv::Object</label>
-        <link refid="classvrv_1_1_object"/>
-        <childnode refid="5" relation="public-inheritance">
+        <childnode refid="21" relation="public-inheritance">
+        </childnode>
+        <childnode refid="13" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="81">
-        <label>AttMidiVelocity</label>
+      <node id="21">
+        <label>vrv::ScoreDefInterface</label>
+        <link refid="classvrv_1_1_score_def_interface"/>
+        <childnode refid="7" relation="public-inheritance">
+        </childnode>
+        <childnode refid="22" relation="public-inheritance">
+        </childnode>
+        <childnode refid="23" relation="public-inheritance">
+        </childnode>
+        <childnode refid="24" relation="public-inheritance">
+        </childnode>
+        <childnode refid="25" relation="public-inheritance">
+        </childnode>
+        <childnode refid="26" relation="public-inheritance">
+        </childnode>
+        <childnode refid="27" relation="public-inheritance">
+        </childnode>
+        <childnode refid="28" relation="public-inheritance">
+        </childnode>
+        <childnode refid="29" relation="public-inheritance">
+        </childnode>
+        <childnode refid="30" relation="public-inheritance">
+        </childnode>
+        <childnode refid="31" relation="public-inheritance">
+        </childnode>
+        <childnode refid="32" relation="public-inheritance">
+        </childnode>
+        <childnode refid="33" relation="public-inheritance">
+        </childnode>
+        <childnode refid="34" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="14">
+        <label>vrv::Staff</label>
+        <link refid="classvrv_1_1_staff"/>
+        <childnode refid="4" relation="public-inheritance">
+        </childnode>
+        <childnode refid="15" relation="public-inheritance">
+        </childnode>
+        <childnode refid="6" relation="public-inheritance">
+        </childnode>
+        <childnode refid="16" relation="public-inheritance">
+        </childnode>
+        <childnode refid="17" relation="public-inheritance">
+        </childnode>
+        <childnode refid="13" relation="public-inheritance">
+        </childnode>
+        <childnode refid="18" relation="public-inheritance">
+        </childnode>
+        <childnode refid="19" relation="usage">
+          <edgelabel>m_drawingStaffDef</edgelabel>
+        </childnode>
+        <childnode refid="44" relation="usage">
+          <edgelabel>m_drawingTuning</edgelabel>
+        </childnode>
+      </node>
+      <node id="19">
+        <label>vrv::StaffDef</label>
+        <link refid="classvrv_1_1_staff_def"/>
+        <childnode refid="20" relation="public-inheritance">
+        </childnode>
+        <childnode refid="35" relation="public-inheritance">
+        </childnode>
+        <childnode refid="36" relation="public-inheritance">
+        </childnode>
+        <childnode refid="12" relation="public-inheritance">
+        </childnode>
+        <childnode refid="17" relation="public-inheritance">
+        </childnode>
+        <childnode refid="37" relation="public-inheritance">
+        </childnode>
+        <childnode refid="38" relation="public-inheritance">
+        </childnode>
+        <childnode refid="39" relation="public-inheritance">
+        </childnode>
+        <childnode refid="40" relation="public-inheritance">
+        </childnode>
+        <childnode refid="41" relation="public-inheritance">
+        </childnode>
+        <childnode refid="42" relation="public-inheritance">
+        </childnode>
+        <childnode refid="43" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="35">
+        <label>vrv::StaffDefDrawingInterface</label>
+        <link refid="classvrv_1_1_staff_def_drawing_interface"/>
       </node>
       <node id="52">
         <label>vrv::Stem</label>
@@ -1748,48 +1831,27 @@
         </childnode>
         <childnode refid="54" relation="public-inheritance">
         </childnode>
-        <childnode refid="19" relation="public-inheritance">
+        <childnode refid="18" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="67">
-        <label>AttVisualOffsetVo</label>
-      </node>
-      <node id="76">
-        <label>AttColor</label>
-      </node>
-      <node id="54">
-        <label>AttStemVis</label>
-      </node>
-      <node id="60">
-        <label>AttDurationGes</label>
-      </node>
-      <node id="32">
-        <label>AttMeasureNumbers</label>
-      </node>
-      <node id="62">
-        <label>AttDurationQuality</label>
+      <node id="51">
+        <label>vrv::StemmedDrawingInterface</label>
+        <link refid="classvrv_1_1_stemmed_drawing_interface"/>
+        <childnode refid="52" relation="usage">
+          <edgelabel>m_drawingStem</edgelabel>
+        </childnode>
       </node>
       <node id="44">
-        <label>AttScalable</label>
+        <label>vrv::Tuning</label>
+        <link refid="classvrv_1_1_tuning"/>
+        <childnode refid="4" relation="public-inheritance">
+        </childnode>
+        <childnode refid="45" relation="public-inheritance">
+        </childnode>
       </node>
-      <node id="16">
-        <label>vrv::ObjectListInterface</label>
-        <link refid="classvrv_1_1_object_list_interface"/>
-      </node>
-      <node id="24">
-        <label>AttTuningLog</label>
-      </node>
-      <node id="78">
-        <label>AttExtSymAuth</label>
-      </node>
-      <node id="48">
-        <label>AttTimeBase</label>
-      </node>
-      <node id="12">
-        <label>AttLabelled</label>
-      </node>
-      <node id="79">
-        <label>AttExtSymNames</label>
+      <node id="15">
+        <label>vrv::VisibilityDrawingInterface</label>
+        <link refid="classvrv_1_1_visibility_drawing_interface"/>
       </node>
     </collaborationgraph>
     <location file="/home/runner/work/verovio/verovio/include/vrv/cursor.h" line="27" column="1" bodyfile="/home/runner/work/verovio/verovio/include/vrv/cursor.h" bodystart="27" bodyend="148"/>
@@ -1809,7 +1871,7 @@
       <member refid="classvrv_1_1_note_1a31a25f79f3854cf1083770fe46718360" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>AlignDotsShift</name></member>
       <member refid="classvrv_1_1_alt_sym_interface_1a845bedb313536e6d19b235330e613860" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>AltSymInterface</name></member>
       <member refid="classvrv_1_1_bounding_box_1ae9a22cf5d306abb22ff5f557e81bd9af" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>ApproximateBezierBoundingBox</name></member>
-      <member refid="classvrv_1_1_bounding_box_1a3901a5e4a728b8f3450cce0e30f4bd29" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>ApproximateBezierExtrema</name></member>
+      <member refid="classvrv_1_1_bounding_box_1a6f4525e256a5bb99c0333c7df24dd541" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>ApproximateBezierExtrema</name></member>
       <member refid="classvrv_1_1_bounding_box_1aa466757865d8f747cbaaf232e3051177" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>ArePointsClose</name></member>
       <member refid="classvrv_1_1_facsimile_interface_1ac8c7d16dc7228cd38a657ceb49af5e3e" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>AttachZone</name></member>
       <member refid="classvrv_1_1_object_1a9d6ab0b2d5e2e811845b0f4fa47f0fa7" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>AttributesToExternal</name></member>
@@ -1824,14 +1886,14 @@
       <member refid="classvrv_1_1_bounding_box_1a8008673c300accccc6dd7f10a2f12d45" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>CalcDistance</name></member>
       <member refid="classvrv_1_1_note_1a19e1747b8c15b47581048795066212aa" prot="protected" virt="virtual"><scope>vrv::Cursor</scope><name>CalcDotLocations</name></member>
       <member refid="classvrv_1_1_position_interface_1ad108f633f9d1d04b255f4c8a40092770" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>CalcDrawingLoc</name></member>
-      <member refid="classvrv_1_1_layer_element_1a55718065d5951c44917fd1072df649df" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>CalcElementHorizontalOverlap</name></member>
+      <member refid="classvrv_1_1_layer_element_1a34faa1bc3581defe2364e18d1b745283" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>CalcElementHorizontalOverlap</name></member>
       <member refid="classvrv_1_1_bounding_box_1af5401bb6040fe859bf6b7dc09c3c35b8" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>CalcLinearInterpolation</name></member>
       <member refid="classvrv_1_1_pitch_interface_1a5e9d080f4132195df6c62c8a92cb7320" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>CalcLoc</name></member>
       <member refid="classvrv_1_1_pitch_interface_1ac6d9b7ec74dba44097241bb60b365284" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>CalcLoc</name></member>
       <member refid="classvrv_1_1_note_1aa267b22e6d10946e4b865ae4819d0f45" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>CalcNoteHeadShiftForSameasNote</name></member>
       <member refid="classvrv_1_1_note_1a82d1612019d3e768f54337c985a82bd9" prot="protected" virt="virtual"><scope>vrv::Cursor</scope><name>CalcNoteLocations</name></member>
       <member refid="classvrv_1_1_layer_element_1a78700de97d76aca246ed070e737f3f20" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>CalcOptimalDotLocations</name></member>
-      <member refid="classvrv_1_1_pitch_interface_1aa3bdd86d93c8924be70235cc43f46e1b" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>CalcPitch</name></member>
+      <member refid="classvrv_1_1_pitch_interface_1a9ebd92ebdd867f2b375eabc04e377c8a" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>CalcPitch</name></member>
       <member refid="classvrv_1_1_bounding_box_1acf2951ebea74c27b024916a4c96480a5" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>CalcPointAtBezier</name></member>
       <member refid="classvrv_1_1_bounding_box_1a80465f84c7190f8cb0a9765693376be2" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>CalcPositionAfterRotation</name></member>
       <member refid="classvrv_1_1_bounding_box_1a98f3d30610a0063965fcac7ec265ef27" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>CalcSlope</name></member>
@@ -1844,7 +1906,7 @@
       <member refid="classvrv_1_1_object_1a0af864d1b64a70d4ec8b62a520114bde" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>ClearChildren</name></member>
       <member refid="classvrv_1_1_cursor_1a205b320858d4d0dcf149fd8d948e7618" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>ClearContainers</name></member>
       <member refid="classvrv_1_1_object_1a667b4432b8f9d9e92bfd34fe5c885099" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>ClearRelinquishedChildren</name></member>
-      <member refid="classvrv_1_1_cursor_1ae5a313004c1e865596d0be702574c478" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>Clone</name></member>
+      <member refid="classvrv_1_1_cursor_1a2dbf223fb2eab487cd01efe397daa1e8" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>Clone</name></member>
       <member refid="classvrv_1_1_cursor_1a4369952ac43cdd562225a3dd3e6e01ac" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>CloneReset</name></member>
       <member refid="classvrv_1_1_cursor_1a9b67ec45c1b2c153801c2e818aef3537aae9b384520e79dcde9b8039e0180de0c" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>COPY</name></member>
       <member refid="classvrv_1_1_object_1a5ded43771526c4de94f02da17c47b3bc" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>CopyAttributesTo</name></member>
@@ -1853,7 +1915,7 @@
       <member refid="classvrv_1_1_duration_interface_1a9cad6401ea6904f121c39ed002ee7751" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>DecreaseCMNDuration</name></member>
       <member refid="classvrv_1_1_object_1aa24fba8bae1f0876567f564f98020966" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>DeleteChild</name></member>
       <member refid="classvrv_1_1_object_1acbb7a83e4ae3f1ba54bcd408dce066ee" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>DeleteChildrenByComparison</name></member>
-      <member refid="classvrv_1_1_object_1ac846569894fc8b08083e5a8526ba5834" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>DetachChild</name></member>
+      <member refid="classvrv_1_1_object_1a38b96b2384046f9398044c39410b34d1" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>DetachChild</name></member>
       <member refid="classvrv_1_1_cursor_1abc7cc48955e49885ee99a90addd19fd8ae8e51af21d357e381914e0975e3813eb" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>DURATION_FIRST</name></member>
       <member refid="classvrv_1_1_duration_interface_1abcb2f792eeb999beb3a5f247c812d274" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>DurationInterface</name></member>
       <member refid="classvrv_1_1_duration_interface_1a9304a4f7d66c3cb9fb44a0c07a17758e" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>DurationWithBrevisEquivalence</name></member>
@@ -1870,74 +1932,74 @@
       <member refid="classvrv_1_1_object_1adedb8c10d4e5f780f48aa1a45cf3d20f" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>FindAllDescendantsByComparison</name></member>
       <member refid="classvrv_1_1_object_1a56b1782e737b97f3e3145cbe08296b19" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>FindAllDescendantsByType</name></member>
       <member refid="classvrv_1_1_object_1a41ee471e72e60d72b177f9f97264fab3" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>FindAllDescendantsByType</name></member>
-      <member refid="classvrv_1_1_object_1a75077fdacaa928e36fe20b90eaca7a7a" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>FindDescendantByComparison</name></member>
-      <member refid="classvrv_1_1_object_1a948e6633d515f523bb38dad79af046b2" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>FindDescendantByComparison</name></member>
-      <member refid="classvrv_1_1_object_1a00d5ad76400a768dd634806998166ab7" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>FindDescendantByID</name></member>
-      <member refid="classvrv_1_1_object_1a71f296d277f77a37c45687f97a73bf83" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>FindDescendantByID</name></member>
-      <member refid="classvrv_1_1_object_1a2c65f3e559db5add1055a45e60d44536" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>FindDescendantByType</name></member>
-      <member refid="classvrv_1_1_object_1a6765a4a8d789472f5c0b1598440d675f" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>FindDescendantByType</name></member>
-      <member refid="classvrv_1_1_object_1a95acdd9f46d55cf067b567ef11526b68" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>FindDescendantExtremeByComparison</name></member>
-      <member refid="classvrv_1_1_object_1af9c8c3326a8eb6745bb1a94da8d76627" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>FindDescendantExtremeByComparison</name></member>
-      <member refid="classvrv_1_1_object_1a5783461a8f5bee6d95391b86e0004ff4" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>FindNextChild</name></member>
-      <member refid="classvrv_1_1_object_1a4750585ae6b8737aba3408fcc863dfeb" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>FindPreviousChild</name></member>
+      <member refid="classvrv_1_1_object_1aaab6cc988750144a218afb5e0c516f91" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>FindDescendantByComparison</name></member>
+      <member refid="classvrv_1_1_object_1a1cb7823fc11913cdeb8599488f5650cb" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>FindDescendantByComparison</name></member>
+      <member refid="classvrv_1_1_object_1a8d1a5339cb9f85eebb08b61f37636a91" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>FindDescendantByID</name></member>
+      <member refid="classvrv_1_1_object_1a20f33c2ed0b41b443bd03d9f2f08fb31" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>FindDescendantByID</name></member>
+      <member refid="classvrv_1_1_object_1af5480d3ba86607c563181b81131c4e00" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>FindDescendantByType</name></member>
+      <member refid="classvrv_1_1_object_1a4416b15134d07f0c8a367792c0d90613" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>FindDescendantByType</name></member>
+      <member refid="classvrv_1_1_object_1a23fb18152186ac2a8788225c24cf3fac" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>FindDescendantExtremeByComparison</name></member>
+      <member refid="classvrv_1_1_object_1a869eba1170cec30d6e904799e9db64b8" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>FindDescendantExtremeByComparison</name></member>
+      <member refid="classvrv_1_1_object_1aea062839f9c23ef9e4296d5de5d46e25" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>FindNextChild</name></member>
+      <member refid="classvrv_1_1_object_1a97b1ffa4325a6411c22eb43b07f676a5" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>FindPreviousChild</name></member>
       <member refid="classvrv_1_1_object_1ab61ec322562aee0247f49e9fb008a448" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GenerateHashID</name></member>
       <member refid="classvrv_1_1_layer_element_1a39adc1a3bb53a8836b1dc8bf375d15a1" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GenerateZoneBounds</name></member>
       <member refid="classvrv_1_1_cursor_1ad9ef7f1756ba0a5e746f50666cb24d29" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetAccid</name></member>
-      <member refid="classvrv_1_1_cursor_1a6e57e4a65a6984233be054d2d02952d8" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetAccidElement</name></member>
-      <member refid="classvrv_1_1_cursor_1a09bd509d6fc1d4eeba890a883820f555" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetAccidValue</name></member>
+      <member refid="classvrv_1_1_cursor_1a9d1635257d178d4db74e6bd2661cbf79" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetAccidElement</name></member>
+      <member refid="classvrv_1_1_cursor_1a7636dea5255862b838da89be56651c2a" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetAccidValue</name></member>
       <member refid="classvrv_1_1_duration_interface_1ae08b71cfec94af5edb02b3372d178d9c" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetActualDur</name></member>
       <member refid="classvrv_1_1_duration_interface_1adf6087baf2b0d95aab8bbe3f5ae8e389" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetActualDurGes</name></member>
-      <member refid="classvrv_1_1_layer_element_1aaf37de33bde75ed90873dead9d515860" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetAlignment</name></member>
-      <member refid="classvrv_1_1_layer_element_1a5d22f797b37bd60c3571dda3b91bebc2" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetAlignment</name></member>
+      <member refid="classvrv_1_1_layer_element_1adc54f22a36ce0cc382b3f918da0dbb86" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetAlignment</name></member>
+      <member refid="classvrv_1_1_layer_element_1a89425ca5d01a8969a78df0467f001365" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetAlignment</name></member>
       <member refid="classvrv_1_1_layer_element_1afb5a9e701dfc1682a4c4cb7f3adeec55" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetAlignmentDuration</name></member>
       <member refid="classvrv_1_1_layer_element_1aed956667c1892e7d006ad447efd78e18" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetAlignmentDuration</name></member>
       <member refid="classvrv_1_1_layer_element_1a2fb9126c18e349cefe4a66479c97f17a" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetAlignmentLayerN</name></member>
-      <member refid="classvrv_1_1_alt_sym_interface_1ab8910be3f566440cde2cf57108248478" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetAltSymbolDef</name></member>
-      <member refid="classvrv_1_1_alt_sym_interface_1ab1e4641a3121765874883831aeb7d9b0" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetAltSymbolDef</name></member>
-      <member refid="classvrv_1_1_note_1a47b791801c871fe4ba009b86284d3c42" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetAltSymInterface</name></member>
-      <member refid="classvrv_1_1_note_1a739674e3f56771df67308995725eaac9" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetAltSymInterface</name></member>
-      <member refid="classvrv_1_1_layer_element_1a817e0da7e6a5f8508fa02b0a39d4f1a5" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetAncestorBeam</name></member>
-      <member refid="classvrv_1_1_layer_element_1affe0a49e0066adfa5699a73b2033d902" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetAncestorBeam</name></member>
-      <member refid="classvrv_1_1_layer_element_1a627fdafe6ad90a68616a82d30b259b5d" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetAncestorFTrem</name></member>
-      <member refid="classvrv_1_1_layer_element_1a7cc013a17eee544d96555422ac06b658" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetAncestorFTrem</name></member>
+      <member refid="classvrv_1_1_alt_sym_interface_1aa783c1ea4078b2a361eb298ee08c317c" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetAltSymbolDef</name></member>
+      <member refid="classvrv_1_1_alt_sym_interface_1a22b19537cf9a2b7380573741386f6fb9" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetAltSymbolDef</name></member>
+      <member refid="classvrv_1_1_note_1ad2b7841ba1a98cdc250b2b0a20478d9d" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetAltSymInterface</name></member>
+      <member refid="classvrv_1_1_note_1ac9fea588ae57cb427e03d670db33fba2" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetAltSymInterface</name></member>
+      <member refid="classvrv_1_1_layer_element_1a287fd018a3c86c8cfb8899fb36cdb676" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetAncestorBeam</name></member>
+      <member refid="classvrv_1_1_layer_element_1a041276c71c461bcaaa8ac07a6add8bd5" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetAncestorBeam</name></member>
+      <member refid="classvrv_1_1_layer_element_1af9f70c52ecfab27e9944ad64b4b4e8ab" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetAncestorFTrem</name></member>
+      <member refid="classvrv_1_1_layer_element_1a97ef0db0a62d4ff8ea5e062ec5c12db8" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetAncestorFTrem</name></member>
       <member refid="classvrv_1_1_object_1a9520082549d438647a7fc8b1126675b4" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetAncestors</name></member>
       <member refid="classvrv_1_1_object_1a323a71a1cb0b2a956e37c4e3da49a0fb" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetAncestors</name></member>
-      <member refid="classvrv_1_1_layer_element_1a40c452b4d86ad373111099cca9a36fba" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetAncestorStaff</name></member>
-      <member refid="classvrv_1_1_layer_element_1ac11fb05cc13263eb4ff2f923b02c3a38" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetAncestorStaff</name></member>
-      <member refid="classvrv_1_1_object_1a6cadd7a0feb1425165258e599090f9f9" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetAreaPosInterface</name></member>
-      <member refid="classvrv_1_1_object_1aa91dde17d5e02f9fb15441d175ec9ab1" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetAreaPosInterface</name></member>
-      <member refid="classvrv_1_1_interface_1aa0b1e2570e8f6c9d0c7f9edd28fc344c" prot="public" virt="non-virtual" ambiguityscope="vrv::"><scope>vrv::Cursor</scope><name>GetAttClasses</name></member>
-      <member refid="classvrv_1_1_interface_1aa0b1e2570e8f6c9d0c7f9edd28fc344c" prot="public" virt="non-virtual" ambiguityscope="vrv::LinkingInterface::"><scope>vrv::Cursor</scope><name>GetAttClasses</name></member>
-      <member refid="classvrv_1_1_interface_1aa0b1e2570e8f6c9d0c7f9edd28fc344c" prot="public" virt="non-virtual" ambiguityscope="vrv::AltSymInterface::"><scope>vrv::Cursor</scope><name>GetAttClasses</name></member>
-      <member refid="classvrv_1_1_interface_1aa0b1e2570e8f6c9d0c7f9edd28fc344c" prot="public" virt="non-virtual" ambiguityscope="vrv::DurationInterface::"><scope>vrv::Cursor</scope><name>GetAttClasses</name></member>
-      <member refid="classvrv_1_1_interface_1aa0b1e2570e8f6c9d0c7f9edd28fc344c" prot="public" virt="non-virtual" ambiguityscope="vrv::OffsetInterface::"><scope>vrv::Cursor</scope><name>GetAttClasses</name></member>
-      <member refid="classvrv_1_1_interface_1aa0b1e2570e8f6c9d0c7f9edd28fc344c" prot="public" virt="non-virtual" ambiguityscope="vrv::PitchInterface::"><scope>vrv::Cursor</scope><name>GetAttClasses</name></member>
-      <member refid="classvrv_1_1_interface_1aa0b1e2570e8f6c9d0c7f9edd28fc344c" prot="public" virt="non-virtual" ambiguityscope="vrv::PositionInterface::"><scope>vrv::Cursor</scope><name>GetAttClasses</name></member>
+      <member refid="classvrv_1_1_layer_element_1aa0e892ac73f45afcd9a78f3fa7df0897" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetAncestorStaff</name></member>
+      <member refid="classvrv_1_1_layer_element_1a0d622c9a9ff5b3c8a827abc65dd448c6" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetAncestorStaff</name></member>
+      <member refid="classvrv_1_1_object_1a26c9a8195c5b8741782460ff852604d8" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetAreaPosInterface</name></member>
+      <member refid="classvrv_1_1_object_1ab6363ebdbb69786879575a72dcdc18a7" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetAreaPosInterface</name></member>
+      <member refid="classvrv_1_1_interface_1a4b2d60e3fcdf743bc801ae29ddcfc0e9" prot="public" virt="non-virtual" ambiguityscope="vrv::"><scope>vrv::Cursor</scope><name>GetAttClasses</name></member>
+      <member refid="classvrv_1_1_interface_1a4b2d60e3fcdf743bc801ae29ddcfc0e9" prot="public" virt="non-virtual" ambiguityscope="vrv::LinkingInterface::"><scope>vrv::Cursor</scope><name>GetAttClasses</name></member>
+      <member refid="classvrv_1_1_interface_1a4b2d60e3fcdf743bc801ae29ddcfc0e9" prot="public" virt="non-virtual" ambiguityscope="vrv::AltSymInterface::"><scope>vrv::Cursor</scope><name>GetAttClasses</name></member>
+      <member refid="classvrv_1_1_interface_1a4b2d60e3fcdf743bc801ae29ddcfc0e9" prot="public" virt="non-virtual" ambiguityscope="vrv::DurationInterface::"><scope>vrv::Cursor</scope><name>GetAttClasses</name></member>
+      <member refid="classvrv_1_1_interface_1a4b2d60e3fcdf743bc801ae29ddcfc0e9" prot="public" virt="non-virtual" ambiguityscope="vrv::OffsetInterface::"><scope>vrv::Cursor</scope><name>GetAttClasses</name></member>
+      <member refid="classvrv_1_1_interface_1a4b2d60e3fcdf743bc801ae29ddcfc0e9" prot="public" virt="non-virtual" ambiguityscope="vrv::PitchInterface::"><scope>vrv::Cursor</scope><name>GetAttClasses</name></member>
+      <member refid="classvrv_1_1_interface_1a4b2d60e3fcdf743bc801ae29ddcfc0e9" prot="public" virt="non-virtual" ambiguityscope="vrv::PositionInterface::"><scope>vrv::Cursor</scope><name>GetAttClasses</name></member>
       <member refid="classvrv_1_1_object_1af985fc595df04b36b8ff3e6b1e38b7c4" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetAttributes</name></member>
-      <member refid="classvrv_1_1_object_1a6d9d3ae387831fac891f903349348310" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetBeamDrawingInterface</name></member>
-      <member refid="classvrv_1_1_object_1ab136df3273e12a93e3699ae62e9d2514" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetBeamDrawingInterface</name></member>
+      <member refid="classvrv_1_1_object_1a5a9d6e51c4615a2b9edc99e0d9bf32a7" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetBeamDrawingInterface</name></member>
+      <member refid="classvrv_1_1_object_1a56aad6bc52cb1fcce2e96d56bc3a8e68" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetBeamDrawingInterface</name></member>
       <member refid="classvrv_1_1_bounding_box_1a3dbe5a481e20ab4d0d9fdd47708d1c2f" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetBezierThicknessCoefficient</name></member>
       <member refid="classvrv_1_1_bounding_box_1a91a7bb36d11f909e84caab997fb49c0c" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetBottomBy</name></member>
       <member refid="classvrv_1_1_bounding_box_1a5a9da745d928e71989c23eca8d4b77d7" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetBoundingBoxGlyph</name></member>
       <member refid="classvrv_1_1_bounding_box_1a2b025880f04cefa1cb37b7e6f8bfb8f1" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetBoundingBoxGlyphFontSize</name></member>
-      <member refid="classvrv_1_1_object_1a41604299ea07255f348600609ef90c8b" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetChild</name></member>
-      <member refid="classvrv_1_1_object_1a63a2dec6cb07702ae147ec3541d44496" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetChild</name></member>
-      <member refid="classvrv_1_1_object_1a889936363e6eb4b03172c86219c275fc" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetChild</name></member>
-      <member refid="classvrv_1_1_object_1ac42744411cd519011fe914f200f6e0f5" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetChild</name></member>
+      <member refid="classvrv_1_1_object_1a965c1781ea40cf1122111e7e16e38b41" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetChild</name></member>
+      <member refid="classvrv_1_1_object_1a496e2019e255f383635146b1c48759cf" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetChild</name></member>
+      <member refid="classvrv_1_1_object_1a660a9e879cc90a67b839745935dc68f2" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetChild</name></member>
+      <member refid="classvrv_1_1_object_1a9337d9d9eae330022d3039656eb5417f" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetChild</name></member>
       <member refid="classvrv_1_1_object_1a96ae60d000961398754d5b22de89cc4e" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetChildCount</name></member>
       <member refid="classvrv_1_1_object_1a21704672a51a54150db818e2e14af2da" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetChildCount</name></member>
       <member refid="classvrv_1_1_object_1a5ebca520373bf015cd3b5667791b8334" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetChildCount</name></member>
       <member refid="classvrv_1_1_object_1a747b062af53580bf736f3c163cb6602a" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetChildIndex</name></member>
       <member refid="classvrv_1_1_object_1a65ebcdfcab707aacab9176303d4d3bf6" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetChildren</name></member>
-      <member refid="classvrv_1_1_object_1a676255bd808b50dc0f18b863c3d37be8" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetChildren</name></member>
-      <member refid="classvrv_1_1_object_1a6613607b9361b6cc4d568ce189ba9c32" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetChildrenForModification</name></member>
+      <member refid="classvrv_1_1_object_1a218dce36dc3ce217ad4fe8bd35e6a6be" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetChildren</name></member>
+      <member refid="classvrv_1_1_object_1acb40aad6361a197cde044104b77df31d" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetChildrenForModification</name></member>
       <member refid="classvrv_1_1_cursor_1a8fb9eb3a22279c1fc2e8d58ee1805b03" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetChordMode</name></member>
       <member refid="classvrv_1_1_object_1aab95929358aad8730f586319a3417264" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetClassId</name></member>
       <member refid="classvrv_1_1_cursor_1a52551ae6e8d3c725589824c444bbbf70" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetClassName</name></member>
       <member refid="classvrv_1_1_object_1a65066ae5b40a4dc3aab9bf76abc57d36" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetClosingComment</name></member>
       <member refid="classvrv_1_1_layer_element_1afb64a340246bd59bd429c6a2b05f5fae" prot="protected" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetCollisionCount</name></member>
       <member refid="classvrv_1_1_object_1aa8a0722010e05e1e2cb04d90a9535cc4" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetComment</name></member>
-      <member refid="classvrv_1_1_cursor_1addf58f3e23db9c056b12574589778a1c" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetContainer</name></member>
+      <member refid="classvrv_1_1_cursor_1a98da07635ad48fd692cdb8b205af5406" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetContainer</name></member>
       <member refid="classvrv_1_1_layer_element_1a136d3092e895b4c161a15a0f3519318d" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetContentAlignmentDuration</name></member>
       <member refid="classvrv_1_1_layer_element_1ad5f41fe682d6ffd35b56673bfc7010b1" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetContentAlignmentDuration</name></member>
       <member refid="classvrv_1_1_bounding_box_1a74fec7caf937bc6892cd0de8c1f29355" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetContentBottom</name></member>
@@ -1948,8 +2010,8 @@
       <member refid="classvrv_1_1_bounding_box_1aca490fbb8d4d5c0179e05f790e0e2951" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetContentX2</name></member>
       <member refid="classvrv_1_1_bounding_box_1afb681918250b5eceeab06a8752c794a0" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetContentY1</name></member>
       <member refid="classvrv_1_1_bounding_box_1a7d8f116f3c72430801e43fc9f1fb1e95" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetContentY2</name></member>
-      <member refid="classvrv_1_1_layer_element_1ae05dbb4b519765c15f859c08fb97de74" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetCrossStaff</name></member>
-      <member refid="classvrv_1_1_layer_element_1a8274fb4c0607766b1179dfc217811cb9" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetCrossStaff</name></member>
+      <member refid="classvrv_1_1_layer_element_1a5eb49c24dc3096743a99a2dac145914e" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetCrossStaff</name></member>
+      <member refid="classvrv_1_1_layer_element_1a9eae2e7364b039129251a8234a451142" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetCrossStaff</name></member>
       <member refid="classvrv_1_1_layer_element_1ab71a22a3ba9cf83fd357b4c8ade4a552" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetCrossStaffRel</name></member>
       <member refid="classvrv_1_1_bounding_box_1a26bfbd087c59e094696d2c0ff1fd89ea" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetCutOutBottom</name></member>
       <member refid="classvrv_1_1_bounding_box_1a341aeebe2fdd010ebf72aaf1c8760df3" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetCutOutLeft</name></member>
@@ -1960,19 +2022,19 @@
       <member refid="classvrv_1_1_object_1a469db24aaa4907f5437576cb989fcdad" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetDescendantCount</name></member>
       <member refid="classvrv_1_1_object_1a6baacbb5e659f71a051d569b2c34ac07" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetDescendantIndex</name></member>
       <member refid="classvrv_1_1_note_1a40bd7cfa491712c99ed6d1bb22fe880f" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetDiatonicPitch</name></member>
-      <member refid="classvrv_1_1_object_1aff440aa5d20256ffb2adf40b11fc53eb" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetDirectChild</name></member>
-      <member refid="classvrv_1_1_object_1a4479cf2a953546ff59428752c479ec31" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetDocResources</name></member>
+      <member refid="classvrv_1_1_object_1a67e9c2983828ba06e10495cba8447486" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetDirectChild</name></member>
+      <member refid="classvrv_1_1_object_1af2953f49b93710417a89fa6c0b9853dc" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetDocResources</name></member>
       <member refid="classvrv_1_1_layer_element_1ae0a0dd99fec2746b5759e15252ab4b4e" prot="protected" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetDotCount</name></member>
-      <member refid="classvrv_1_1_note_1a72a6d0881e4198532f4f6898e9d1b182" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetDrawingAccid</name></member>
-      <member refid="classvrv_1_1_note_1a49e70a4d4699d44ec4199f285b038301" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetDrawingAccid</name></member>
+      <member refid="classvrv_1_1_note_1aaa02357d0bf8bf191d020de7ab5bcad0" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetDrawingAccid</name></member>
+      <member refid="classvrv_1_1_note_1a762749221d5a2d3dc976fdfffe37bc75" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetDrawingAccid</name></member>
       <member refid="classvrv_1_1_layer_element_1ac353cf7648e3213f55748671d344fdb9" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetDrawingBottom</name></member>
       <member refid="classvrv_1_1_layer_element_1ae0892552c2a0397e84024139a0292f6f" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetDrawingCueSize</name></member>
       <member refid="classvrv_1_1_note_1a6149d49bbb5357a7c56a28c2d6b05451" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetDrawingDur</name></member>
       <member refid="classvrv_1_1_position_interface_1a48e070408ebae29ba2e89806fe4b5ff8" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetDrawingLoc</name></member>
       <member refid="classvrv_1_1_layer_element_1af3c196500ca219d904972a85c68b8a40" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetDrawingRadius</name></member>
       <member refid="classvrv_1_1_facsimile_interface_1a2e3d8694d94a66c6784f844c1f883a90" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetDrawingRotate</name></member>
-      <member refid="classvrv_1_1_stemmed_drawing_interface_1a1867d1dfd86c7d0860f2ad616dda1569" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetDrawingStem</name></member>
-      <member refid="classvrv_1_1_stemmed_drawing_interface_1acc5d25d69cbd03b2f18e107c9aa40c4c" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetDrawingStem</name></member>
+      <member refid="classvrv_1_1_stemmed_drawing_interface_1a91bf623d28338f22f0ffca822cc12817" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetDrawingStem</name></member>
+      <member refid="classvrv_1_1_stemmed_drawing_interface_1ad28f67b1939b55919c30439c29111122" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetDrawingStem</name></member>
       <member refid="classvrv_1_1_stemmed_drawing_interface_1adc1a6d0b12c9c93b2664ce797af5d458" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetDrawingStemDir</name></member>
       <member refid="classvrv_1_1_stemmed_drawing_interface_1ab0e135692c3d2e7986aca564c8aa4ab2" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetDrawingStemEnd</name></member>
       <member refid="classvrv_1_1_stemmed_drawing_interface_1a6f1751b26b5e23aeff170b744a20a09e" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetDrawingStemLen</name></member>
@@ -1984,83 +2046,83 @@
       <member refid="classvrv_1_1_layer_element_1a0587b46544f84d658158e7e521e6ae45" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetDrawingXRel</name></member>
       <member refid="classvrv_1_1_layer_element_1a53d35a25d75146e989b232582d752c74" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetDrawingY</name></member>
       <member refid="classvrv_1_1_layer_element_1a4e488b36c98c828a39acab21f28cb5c9" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetDrawingYRel</name></member>
-      <member refid="classvrv_1_1_note_1a5a58cd23ffb4bb37ffe155ef11231c11" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetDurationInterface</name></member>
-      <member refid="classvrv_1_1_note_1a2656616d5f74fc0cbbf6affa4a814cdc" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetDurationInterface</name></member>
+      <member refid="classvrv_1_1_note_1a33ce2cea2c9c35f6acdd61dfbf67d859" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetDurationInterface</name></member>
+      <member refid="classvrv_1_1_note_1a25fc2ca447943243c82f3a4a33bf1890" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetDurationInterface</name></member>
       <member refid="classvrv_1_1_duration_interface_1afd39c3b41049378b5a4baa86faf68cae" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetDurDefault</name></member>
-      <member refid="classvrv_1_1_layer_element_1a998044536a4b57baf739bfbe7db67af8" prot="protected" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetElementsInUnison</name></member>
-      <member refid="classvrv_1_1_layer_element_1a3cdd0f340d30d9a665b7ab21990c0c7d" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetFacsimileInterface</name></member>
-      <member refid="classvrv_1_1_layer_element_1ab5588ba667f86fc861a1758427801553" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetFacsimileInterface</name></member>
-      <member refid="classvrv_1_1_object_1a4f539160a7684d67d0c4e01e5dd06c36" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetFirst</name></member>
-      <member refid="classvrv_1_1_object_1abafdbeb5dae2dc78a285277fbb12006f" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetFirst</name></member>
-      <member refid="classvrv_1_1_object_1a4124844dc62f3a263b5f2480a7c4a105" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetFirstAncestor</name></member>
-      <member refid="classvrv_1_1_object_1a3c2a13430f342970d3a3cf8f029ba7f0" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetFirstAncestor</name></member>
-      <member refid="classvrv_1_1_object_1a5ec4736caa32bf31168fd2ce62f21d0d" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetFirstAncestorInRange</name></member>
-      <member refid="classvrv_1_1_object_1a4e9a608419295411e4f3cf4ea7fbf19f" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetFirstAncestorInRange</name></member>
-      <member refid="classvrv_1_1_object_1a10fe05578ee7f669ca3591c5a2a3a428" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetFirstChildNot</name></member>
-      <member refid="classvrv_1_1_object_1a7cde888c2a3a0af025cd706540d7333a" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetFirstChildNot</name></member>
+      <member refid="classvrv_1_1_layer_element_1aca5e4e48f69e4dbf253539c01e7a84b3" prot="protected" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetElementsInUnison</name></member>
+      <member refid="classvrv_1_1_layer_element_1a938fcf56de598ad60d6e70e55f2e4b43" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetFacsimileInterface</name></member>
+      <member refid="classvrv_1_1_layer_element_1ae27557267bc808cf6f2b95b396eb632e" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetFacsimileInterface</name></member>
+      <member refid="classvrv_1_1_object_1ab095a283156ae944658614d6c4c235a7" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetFirst</name></member>
+      <member refid="classvrv_1_1_object_1aea66d8f8849731c80a88a1b83fc36d1c" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetFirst</name></member>
+      <member refid="classvrv_1_1_object_1a9649a7b25945724cbd4f8a3b29f1b115" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetFirstAncestor</name></member>
+      <member refid="classvrv_1_1_object_1a3683218f1040817844c5f7c323da3e29" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetFirstAncestor</name></member>
+      <member refid="classvrv_1_1_object_1afd1fabfb08fbc4e2eb40ebce5cb6f57b" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetFirstAncestorInRange</name></member>
+      <member refid="classvrv_1_1_object_1a88ffe6bbdd46a1d9d4a1edc54a16ed89" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetFirstAncestorInRange</name></member>
+      <member refid="classvrv_1_1_object_1a25307bd5da1b5b7ff0490da09808bb13" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetFirstChildNot</name></member>
+      <member refid="classvrv_1_1_object_1a96c3a90b04dd262e73856b56f21997c6" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetFirstChildNot</name></member>
       <member refid="classvrv_1_1_note_1a520f34e67cd0e66c90216e942720b646" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetFlippedNotehead</name></member>
-      <member refid="classvrv_1_1_layer_element_1a343fd0fa07a4d90a89791435b9740fa9" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetGraceAlignment</name></member>
-      <member refid="classvrv_1_1_layer_element_1a1692a02f6047545c4584323081c41de4" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetGraceAlignment</name></member>
+      <member refid="classvrv_1_1_layer_element_1ad05eb5b64afe1c0f5135a7dbb1f0d786" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetGraceAlignment</name></member>
+      <member refid="classvrv_1_1_layer_element_1a939a1fe62fc33e8f0edde7d8e7ff559a" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetGraceAlignment</name></member>
       <member refid="classvrv_1_1_facsimile_interface_1aeb56023df1f90d41fb8e5087a580a56f" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetHeight</name></member>
-      <member refid="classvrv_1_1_object_1aef1d784524c2d3c60d0c0142d1a8ab53" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetID</name></member>
+      <member refid="classvrv_1_1_object_1ada736e70aa0e9907f036d141955bdc88" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetID</name></member>
       <member refid="classvrv_1_1_object_1a2bfb8ee92dbd7e805de0aae51d07d534" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetIdx</name></member>
       <member refid="classvrv_1_1_cursor_1a7e6815ec199d43cbc166abda9d53c6df" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetInputMode</name></member>
       <member refid="classvrv_1_1_object_1a2775c11d5b1013116cb8636e8e81f49c" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetInsertOrderFor</name></member>
       <member refid="classvrv_1_1_object_1afeda31a18e057eaa199a5a76d2a8cf78" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetInsertOrderForIn</name></member>
-      <member refid="classvrv_1_1_cursor_1a286399851a39af8fdff868ef31bf16f2" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetInsertTargetObject</name></member>
+      <member refid="classvrv_1_1_cursor_1a1b850005aa01e772720a5bc3686da920" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetInsertTargetObject</name></member>
       <member refid="classvrv_1_1_duration_interface_1a1b27be2ecd1bcd7366219fd1216a7667" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetInterfaceAlignmentDuration</name></member>
       <member refid="classvrv_1_1_duration_interface_1a5b4642cb99c88aee50ffb5415dfe912e" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetInterfaceAlignmentMensuralDuration</name></member>
       <member refid="classvrv_1_1_layer_element_1ae7df1fe63480083682902283dee0a812" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetIsInBeamSpan</name></member>
-      <member refid="classvrv_1_1_object_1aa7382f9b787c517cf76a6ece195f7766" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetLast</name></member>
-      <member refid="classvrv_1_1_object_1a31f762f07969b77792891fdbbc5176e4" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetLast</name></member>
-      <member refid="classvrv_1_1_object_1a908d56fef5a5dd9b9808555ab4ea4daf" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetLastAncestorNot</name></member>
-      <member refid="classvrv_1_1_object_1a7a014abead37ca3e27f827a5c3ae7434" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetLastAncestorNot</name></member>
+      <member refid="classvrv_1_1_object_1a4e9a9d17fa3808372937570b8e2a24f8" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetLast</name></member>
+      <member refid="classvrv_1_1_object_1a0d27d599c42f82d329c7ee6731059eba" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetLast</name></member>
+      <member refid="classvrv_1_1_object_1a67fb7199dd194f2e5011698436d8b19c" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetLastAncestorNot</name></member>
+      <member refid="classvrv_1_1_object_1a7bbb6b096bd82731be9070987f299464" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetLastAncestorNot</name></member>
       <member refid="classvrv_1_1_bounding_box_1af329372204a34520779e6b0d0596e8b9" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetLeftBy</name></member>
-      <member refid="classvrv_1_1_layer_element_1a53c9a4d1ab100c4c18f24b2d8563989c" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetLinkingInterface</name></member>
-      <member refid="classvrv_1_1_layer_element_1addec7dd657de5589a53659aa8d17d3c2" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetLinkingInterface</name></member>
+      <member refid="classvrv_1_1_layer_element_1ac5ba6619e2fca0f0ccbe8327ec3160ce" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetLinkingInterface</name></member>
+      <member refid="classvrv_1_1_layer_element_1a0e12a8ce3c5a86311ccbb7853564a110" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetLinkingInterface</name></member>
       <member refid="classvrv_1_1_note_1aa4c61822c22f9917dfb1324e13ad09f9" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetMensuralNoteheadGlyph</name></member>
       <member refid="classvrv_1_1_note_1a23d4b57a1a6e98cb2805cf8cbeda59d4" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetMIDIPitch</name></member>
-      <member refid="classvrv_1_1_object_1a776dc4f75ec176b5189ce8818a221bcf" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetMilestoneEnd</name></member>
-      <member refid="classvrv_1_1_object_1ab2e351247e616a3f30eaf2e3d125f054" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetNext</name></member>
-      <member refid="classvrv_1_1_object_1a0db530be167ba91d886764f066e63c2b" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetNext</name></member>
-      <member refid="classvrv_1_1_object_1a3fda6549b288e139959f2e50355792e7" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetNext</name></member>
-      <member refid="classvrv_1_1_object_1a8eaec660ff6955684042402e40ea3a99" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetNext</name></member>
-      <member refid="classvrv_1_1_linking_interface_1a4002e13d005d2e6eafb7ec2efef4a080" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetNextLink</name></member>
-      <member refid="classvrv_1_1_linking_interface_1aad381d647fdfb76e556661d255333053" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetNextLink</name></member>
-      <member refid="classvrv_1_1_linking_interface_1adf9d13147005f947251ada4a02c71257" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetNextMeasure</name></member>
-      <member refid="classvrv_1_1_linking_interface_1a70e6577025de19a0020dc4ae3f4dcdbe" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetNextMeasure</name></member>
-      <member refid="classvrv_1_1_note_1a1673470e59a8f93932a49a7c29a2245d" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetNoteGroup</name></member>
+      <member refid="classvrv_1_1_object_1a5e6c9fd8a1db4f633855efd578a04254" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetMilestoneEnd</name></member>
+      <member refid="classvrv_1_1_object_1addaeeafc9e98955d874c829a376bec87" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetNext</name></member>
+      <member refid="classvrv_1_1_object_1a6f0fee33b2f0aa7a1c5f5231c4b08a7b" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetNext</name></member>
+      <member refid="classvrv_1_1_object_1ae7765987661cba643381e9d5749de33b" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetNext</name></member>
+      <member refid="classvrv_1_1_object_1ae0aa11d1c737cd8782e9e0805ef762cb" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetNext</name></member>
+      <member refid="classvrv_1_1_linking_interface_1ad066e9e44c0bee123eb523b32a5087db" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetNextLink</name></member>
+      <member refid="classvrv_1_1_linking_interface_1a171eef06c602856b589b8fd8c177c601" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetNextLink</name></member>
+      <member refid="classvrv_1_1_linking_interface_1a197ce3b86b5a0840c71efcfac8ca2366" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetNextMeasure</name></member>
+      <member refid="classvrv_1_1_linking_interface_1a26a53c1f615db7c7f85ad78f6cea88a8" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetNextMeasure</name></member>
+      <member refid="classvrv_1_1_note_1ab30b22252c32e75cb21ebccc56895b6b" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetNoteGroup</name></member>
       <member refid="classvrv_1_1_note_1a2db6866b410158abf49fa0c94dce8340" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetNoteGroupPosition</name></member>
       <member refid="classvrv_1_1_note_1a4fba3384361effe5ffe4cb8970a78a1e" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetNoteheadGlyph</name></member>
       <member refid="classvrv_1_1_duration_interface_1a7bc0fd1fb0dda4f72ba3f78ef6da128a" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetNoteOrChordDur</name></member>
       <member refid="classvrv_1_1_pitch_interface_1a0707cb9f6a194c84d4e4f395d092c45f" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetOctDefault</name></member>
-      <member refid="classvrv_1_1_note_1a930499b82b2d0ed4a4dbfd9d4d900b96" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetOffsetInterface</name></member>
-      <member refid="classvrv_1_1_note_1a277bf1777e064b439472b8bb9708567d" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetOffsetInterface</name></member>
-      <member refid="classvrv_1_1_object_1adff15f7c9c1e5d6ee5ccab0ca646b671" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetOffsetSpanningInterface</name></member>
-      <member refid="classvrv_1_1_object_1afbf4cd09ab5190e9880a3ac2a0e3a6bd" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetOffsetSpanningInterface</name></member>
+      <member refid="classvrv_1_1_note_1a1b28efe4b02b52055dcde89602719f6e" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetOffsetInterface</name></member>
+      <member refid="classvrv_1_1_note_1a6eb9789f0ec77840fc216992b8a0fbf9" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetOffsetInterface</name></member>
+      <member refid="classvrv_1_1_object_1a2292455799911f15e52409fe0d2ee8b0" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetOffsetSpanningInterface</name></member>
+      <member refid="classvrv_1_1_object_1af626971a0e1b3e33d9a435496ad383bd" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetOffsetSpanningInterface</name></member>
       <member refid="classvrv_1_1_layer_element_1a3825df92ab9215a85ec2e8fbcba6494a" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetOriginalLayerN</name></member>
       <member refid="classvrv_1_1_layer_element_1a9fbc187f793cf5bd7c8c18661d6f2985" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetOverflowStaffAlignments</name></member>
-      <member refid="classvrv_1_1_object_1ad2f81f683e9a94713b451395ff781627" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetParent</name></member>
-      <member refid="classvrv_1_1_object_1a4e4858957b6d48a75bba2130939fe174" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetParent</name></member>
+      <member refid="classvrv_1_1_object_1a3699f7ec56a7dc0023850bf0d9abdaff" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetParent</name></member>
+      <member refid="classvrv_1_1_object_1a4caee462a6188f60165823dd6a1cb222" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetParent</name></member>
       <member refid="classvrv_1_1_note_1a4dd530526f7cbf5f8433976479fbc3ee" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetPitchClass</name></member>
-      <member refid="classvrv_1_1_note_1ab310c26ef7aa9313660a2ad90a930c96" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetPitchInterface</name></member>
-      <member refid="classvrv_1_1_note_1a9041eca0a9cf4aeb6536a96c797a46a3" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetPitchInterface</name></member>
-      <member refid="classvrv_1_1_object_1a32a7bc21b1323f31cb9d9e68686ce345" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetPlistInterface</name></member>
-      <member refid="classvrv_1_1_object_1aa246db2175561352dd71e7d2925697bf" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetPlistInterface</name></member>
-      <member refid="classvrv_1_1_object_1a16ea9165be114a5399cd4a959c037d8b" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetPlistReferences</name></member>
-      <member refid="classvrv_1_1_cursor_1ac4df9995ac2edc6f7858079e9361acdb" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetPosition</name></member>
-      <member refid="classvrv_1_1_note_1a3641b3ece80086ac7dc6cc4324a84337" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetPositionInterface</name></member>
-      <member refid="classvrv_1_1_note_1a04d615c8dc3eb8bcdd6718897f65d6b5" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetPositionInterface</name></member>
-      <member refid="classvrv_1_1_object_1a26a7c60cdf50a4072927aa671112f1f3" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetPrevious</name></member>
-      <member refid="classvrv_1_1_object_1ad3b827c4f53d81386c192ce462f09b3e" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetPrevious</name></member>
+      <member refid="classvrv_1_1_note_1a8a3cdaab3095d7d06f02459da380a772" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetPitchInterface</name></member>
+      <member refid="classvrv_1_1_note_1a2dacb667c2032c9b7e127e9df7d9ad2c" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetPitchInterface</name></member>
+      <member refid="classvrv_1_1_object_1a2351a55404173ea9a5f53c243aec3b4a" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetPlistInterface</name></member>
+      <member refid="classvrv_1_1_object_1a0d9bb895144ee50d3ceb9a2cccbb8d3a" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetPlistInterface</name></member>
+      <member refid="classvrv_1_1_object_1ab359a569c9a65fa8977c0140812e2aa9" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetPlistReferences</name></member>
+      <member refid="classvrv_1_1_cursor_1ab1a32ea0761a9e578f03059ce95f0498" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetPosition</name></member>
+      <member refid="classvrv_1_1_note_1a2bf39ec7e021cfac7ba1bf8864323345" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetPositionInterface</name></member>
+      <member refid="classvrv_1_1_note_1ab82a9877395ed51bb7e0a5854ec35657" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetPositionInterface</name></member>
+      <member refid="classvrv_1_1_object_1a302d88b50b7640a41478d65d9bb4ee34" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetPrevious</name></member>
+      <member refid="classvrv_1_1_object_1a7e156e64cdb345b98157f1acf4223bce" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetPrevious</name></member>
       <member refid="classvrv_1_1_duration_interface_1ae37688db2032d291d2b673343775c8e4" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetRealTimeOffsetMilliseconds</name></member>
       <member refid="classvrv_1_1_duration_interface_1aec4ff1cc30f1f5e7729489f2ed76b12f" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetRealTimeOnsetMilliseconds</name></member>
       <member refid="classvrv_1_1_bounding_box_1a2fe9d4e0cef41c270fe6683e5fbd8223" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetRightBy</name></member>
       <member refid="classvrv_1_1_layer_element_1a5452b530b1549292158f3891c42dcf76" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetSameAsContentAlignmentDuration</name></member>
-      <member refid="classvrv_1_1_linking_interface_1ab531ee1a9df9e2edc5413a967fbce53f" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetSameasLink</name></member>
-      <member refid="classvrv_1_1_linking_interface_1a16e98894fa7294f7d2032466dde3c2ce" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetSameasLink</name></member>
-      <member refid="classvrv_1_1_object_1a36ae3be40fa20c6255a6003e5d56133f" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetScoreDefInterface</name></member>
-      <member refid="classvrv_1_1_object_1af26b539ef3e271bc568bebff37c01a33" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetScoreDefInterface</name></member>
+      <member refid="classvrv_1_1_linking_interface_1a9780c31f8ab52874ec4acc5de8178bdb" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetSameasLink</name></member>
+      <member refid="classvrv_1_1_linking_interface_1a9ef65171231c958d102ca505242266e6" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetSameasLink</name></member>
+      <member refid="classvrv_1_1_object_1ad239d9b59472a46e48a61ac958e3102d" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetScoreDefInterface</name></member>
+      <member refid="classvrv_1_1_object_1afc2902bf9f15b2207e475b2e9cfbf2b6" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetScoreDefInterface</name></member>
       <member refid="classvrv_1_1_layer_element_1abcd8e1cf9412090b3de520f1119b7196" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetScoreDefRole</name></member>
       <member refid="classvrv_1_1_duration_interface_1a6f3df5bb9aea12b9b38c76c4bfbd10c1" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetScoreTimeDuration</name></member>
       <member refid="classvrv_1_1_duration_interface_1a42620eb9ac3e562a08433be50f536984" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetScoreTimeOffset</name></member>
@@ -2075,35 +2137,35 @@
       <member refid="classvrv_1_1_bounding_box_1ad958652328dd6762612727f064f56b3c" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetSelfY1</name></member>
       <member refid="classvrv_1_1_bounding_box_1a7ba0ddf13040f3747a7421232c9bc21d" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetSelfY2</name></member>
       <member refid="classvrv_1_1_note_1ac6e442fe010db664b7fcd4dfd4bc45f2" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetStemDownNW</name></member>
-      <member refid="classvrv_1_1_note_1a93d3f20b63580552e78097143ce5dbe7" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetStemmedDrawingInterface</name></member>
-      <member refid="classvrv_1_1_note_1ad5a3d098ac78d4c81e33f5738a33c26f" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetStemmedDrawingInterface</name></member>
-      <member refid="classvrv_1_1_note_1ab719a0f22e132bce60f2e2dd56ef98f6" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetStemSameasNote</name></member>
-      <member refid="classvrv_1_1_note_1a952fb6619e5775a703c7f76a1b4046c0" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetStemSameasNote</name></member>
+      <member refid="classvrv_1_1_note_1ac2c2a186d298eff5369e4500a271f683" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetStemmedDrawingInterface</name></member>
+      <member refid="classvrv_1_1_note_1a7f13eb12320645333b711200d54c5c24" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetStemmedDrawingInterface</name></member>
+      <member refid="classvrv_1_1_note_1ab45fd290212f8be991d7373a541e3138" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetStemSameasNote</name></member>
+      <member refid="classvrv_1_1_note_1a85956ef6d553458a053a85d1b0b3d5d6" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetStemSameasNote</name></member>
       <member refid="classvrv_1_1_note_1a38d525195436f5a32fe144c9c1cfdfc3" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetStemSameasRole</name></member>
       <member refid="classvrv_1_1_note_1a7e01dacdaeffa510453c93250c59b77b" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetStemUpSE</name></member>
-      <member refid="classvrv_1_1_facsimile_interface_1af4fee51649a606f38afcd97d6d3f319a" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetSurface</name></member>
-      <member refid="classvrv_1_1_facsimile_interface_1a8d74f629ae6f5d87b040f4d522017fd9" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetSurface</name></member>
+      <member refid="classvrv_1_1_facsimile_interface_1aeffb8e05dfa0ce00912449343612620e" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetSurface</name></member>
+      <member refid="classvrv_1_1_facsimile_interface_1a66a35ce2925ade0ac6e5c4ab8f47f275" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetSurface</name></member>
       <member refid="classvrv_1_1_facsimile_interface_1af64a523941de42e832c352d6a50124d5" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetSurfaceY</name></member>
       <member refid="classvrv_1_1_note_1af0a2d92ac85ea6fad61325133739336a" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetTabFretString</name></member>
-      <member refid="classvrv_1_1_object_1ac2308546f247b47d6fdaaf0e90490fa5" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetTextDirInterface</name></member>
-      <member refid="classvrv_1_1_object_1a3524d9d7b5a93fed82ad1a90812cfcdd" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetTextDirInterface</name></member>
+      <member refid="classvrv_1_1_object_1ac8b10697875a92b38635c365b9e191eb" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetTextDirInterface</name></member>
+      <member refid="classvrv_1_1_object_1abf8bdfa9b19a7ec32e36b5dd124e0cf9" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetTextDirInterface</name></member>
       <member refid="classvrv_1_1_cursor_1a3f460801e5f45e93873ca9b1ec5a1fbe" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetTieMode</name></member>
-      <member refid="classvrv_1_1_object_1a738ca662cfaa09bb0122966cb29b43c6" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetTimePointInterface</name></member>
-      <member refid="classvrv_1_1_object_1af721a04d95924b4da05c2285f5b01e33" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetTimePointInterface</name></member>
-      <member refid="classvrv_1_1_object_1a2ac1817c7492a51e6bb550f3002b32de" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetTimeSpanningInterface</name></member>
-      <member refid="classvrv_1_1_object_1a93ba097fdba73b383a5aee0771e484d7" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetTimeSpanningInterface</name></member>
+      <member refid="classvrv_1_1_object_1acea552b05888409f1bbc861caa09fa28" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetTimePointInterface</name></member>
+      <member refid="classvrv_1_1_object_1aebc2d474416314256403dfa40089e69c" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetTimePointInterface</name></member>
+      <member refid="classvrv_1_1_object_1a51898ad53814df0762d3ac9da6363ced" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetTimeSpanningInterface</name></member>
+      <member refid="classvrv_1_1_object_1a9b11bff0b2179047573ba5f89bc32aaf" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetTimeSpanningInterface</name></member>
       <member refid="classvrv_1_1_bounding_box_1a9dae1c4940695c403ba67841512f94f3" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetTopBy</name></member>
       <member refid="classvrv_1_1_note_1a475be4c24b3429a6c797c23f53608a54" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetTransPitch</name></member>
-      <member refid="classvrv_1_1_object_1a4edebc79c5a629520307e3dd5b0caed5" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetVisibilityDrawingInterface</name></member>
-      <member refid="classvrv_1_1_object_1a017bd1fd73bec2b656a1b9bb9e2a4491" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetVisibilityDrawingInterface</name></member>
+      <member refid="classvrv_1_1_object_1a7cdcfff209b2b605cb23a00208104985" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetVisibilityDrawingInterface</name></member>
+      <member refid="classvrv_1_1_object_1ad9674046f3168f90755e727797738a09" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>GetVisibilityDrawingInterface</name></member>
       <member refid="classvrv_1_1_facsimile_interface_1a980c5d6d8bc03897efdd86bdb94fd593" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetWidth</name></member>
       <member refid="classvrv_1_1_bounding_box_1a6f1d1de5ac01ce1fe4cf43ed16b47e11" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetX1By</name></member>
       <member refid="classvrv_1_1_bounding_box_1a3a9666c33d5a4a7d01f4b159c128d6c5" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetX2By</name></member>
       <member refid="classvrv_1_1_bounding_box_1ad906e8632b28b1be81fa374ad2b5292e" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetY1By</name></member>
       <member refid="classvrv_1_1_bounding_box_1a242e2a41a61fb347b526a08fef162cdf" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetY2By</name></member>
       <member refid="classvrv_1_1_cursor_1a3edde978d87abea64d2337872ce17413" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetYRelPitchC</name></member>
-      <member refid="classvrv_1_1_facsimile_interface_1a3ca53c1bfe956ae1bfbb0a77f3c672b0" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetZone</name></member>
-      <member refid="classvrv_1_1_facsimile_interface_1aeb29928fb7cd1c29db2026bfb2b49a24" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetZone</name></member>
+      <member refid="classvrv_1_1_facsimile_interface_1a774a14f58011e698f4f2a7cc7d542ea5" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetZone</name></member>
+      <member refid="classvrv_1_1_facsimile_interface_1ae44365fcc0798e125137a25c395edc9b" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>GetZone</name></member>
       <member refid="classvrv_1_1_note_1a439ad8bb358267fa18e92f60549e03ff" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>HandleLedgerLineStemCollision</name></member>
       <member refid="classvrv_1_1_cursor_1a0255ac3db99862aecc92262738a84f4e" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>HasAccid</name></member>
       <member refid="classvrv_1_1_alt_sym_interface_1a6f055775c7e579f3151ff7d937226412" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>HasAltSymbolDef</name></member>
@@ -2177,8 +2239,8 @@
       <member refid="classvrv_1_1_cursor_1ad5e24f8347b26f2e8a5e978006362fae" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>IsAutoBeam</name></member>
       <member refid="classvrv_1_1_cursor_1a4f7ab8fb381b99cf8e0a501e285943af" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>IsChordEditMode</name></member>
       <member refid="classvrv_1_1_cursor_1abaa4d65766c45354628d1ed277105e50" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>IsChordMode</name></member>
-      <member refid="classvrv_1_1_note_1a8fac70447933b92e2615280b6909e351" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>IsChordTone</name></member>
-      <member refid="classvrv_1_1_note_1a13535f10ae41b7ec3e4f03b987f6b220" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>IsChordTone</name></member>
+      <member refid="classvrv_1_1_note_1a5482f92c427b4ee1d0051654b02977d0" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>IsChordTone</name></member>
+      <member refid="classvrv_1_1_note_1aff1da5503065b75f1cc8d23c29f19fe0" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>IsChordTone</name></member>
       <member refid="classvrv_1_1_object_1aab9a49af1e67891dcfd1b929a6d64aa9" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>IsControlElement</name></member>
       <member refid="classvrv_1_1_object_1ae51c8df30ff296754c7bc3cff998e10b" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>IsControlElement</name></member>
       <member refid="classvrv_1_1_cursor_1a0c8566efc3a1af5e358d06694162ccc6" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>IsCursor</name></member>
@@ -2223,8 +2285,8 @@
       <member refid="classvrv_1_1_note_1a529546e5bbc3107208540b9e2eff082b" prot="public" virt="virtual"><scope>vrv::Cursor</scope><name>IsSupportedChild</name></member>
       <member refid="classvrv_1_1_object_1a334a7956ff32ade0704f4afdd74f37a6" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>IsSystemElement</name></member>
       <member refid="classvrv_1_1_object_1aeb75be5c8a4fba0d1b6d33c1bd18a372" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>IsSystemElement</name></member>
-      <member refid="classvrv_1_1_note_1a33d2ecc1b1027f9f6c4a978b6f268073" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>IsTabGrpNote</name></member>
-      <member refid="classvrv_1_1_note_1ac26e2929345acac8005ff5c3c7117069" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>IsTabGrpNote</name></member>
+      <member refid="classvrv_1_1_note_1a56f59689f4cb7c1bff68ed99fdbf22bd" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>IsTabGrpNote</name></member>
+      <member refid="classvrv_1_1_note_1ac7763c00168ba73ab1cd6d019cc8244d" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>IsTabGrpNote</name></member>
       <member refid="classvrv_1_1_object_1a958bf53eb4117b0438aa5ddb9264c1c8" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>IsTextElement</name></member>
       <member refid="classvrv_1_1_object_1a16d928dbd6cacc910a35934385112f14" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>IsTextElement</name></member>
       <member refid="classvrv_1_1_cursor_1a4e081cb714945a0356770d16a71310c9" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>IsTieMode</name></member>
@@ -2270,7 +2332,7 @@
       <member refid="classvrv_1_1_object_1a8be4ecf7908559751e728551718a8bfc" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>Object</name></member>
       <member refid="classvrv_1_1_offset_interface_1ad0f56743196c4c92bcbc040c5a0b95e4" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>OffsetInterface</name></member>
       <member refid="classvrv_1_1_cursor_1a5dcf6c33119fddfe4a7e3f58ac0a2e25" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>OnSet</name></member>
-      <member refid="classvrv_1_1_object_1a6ad51ecc97faf69c8fa8432a780aed44" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>operator=</name></member>
+      <member refid="classvrv_1_1_object_1af9707d596757f394c876b8e5821379d9" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>operator=</name></member>
       <member refid="classvrv_1_1_cursor_1abc7cc48955e49885ee99a90addd19fd8a8aaaba1e6696b03428e9d416e09ef1fd" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>PITCH_FIRST</name></member>
       <member refid="classvrv_1_1_pitch_interface_1a3f1089bfeddc84c7b3c31e3a239b4a76" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>PitchDifferenceTo</name></member>
       <member refid="classvrv_1_1_pitch_interface_1a4e00c45beb10eba31d98b5325151d8f5" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>PitchInterface</name></member>
@@ -2293,7 +2355,7 @@
       <member refid="classvrv_1_1_interface_1a57c9a4f18b81a07ef0d14dc040f84257" prot="public" virt="non-virtual" ambiguityscope="vrv::OffsetInterface::"><scope>vrv::Cursor</scope><name>RegisterInterfaceAttClass</name></member>
       <member refid="classvrv_1_1_interface_1a57c9a4f18b81a07ef0d14dc040f84257" prot="public" virt="non-virtual" ambiguityscope="vrv::PitchInterface::"><scope>vrv::Cursor</scope><name>RegisterInterfaceAttClass</name></member>
       <member refid="classvrv_1_1_interface_1a57c9a4f18b81a07ef0d14dc040f84257" prot="public" virt="non-virtual" ambiguityscope="vrv::PositionInterface::"><scope>vrv::Cursor</scope><name>RegisterInterfaceAttClass</name></member>
-      <member refid="classvrv_1_1_object_1a48ea7a78dfbdf0195235b56679924c76" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>Relinquish</name></member>
+      <member refid="classvrv_1_1_object_1aa10d2a817b5fbd42e0c1982d4991d12f" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>Relinquish</name></member>
       <member refid="classvrv_1_1_object_1a84d8c0e7b117807cbecca85ca7695ce8" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>ReorderByXPos</name></member>
       <member refid="classvrv_1_1_object_1aba32b01b87b8f31455e68c77a3d8ee40" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>ReplaceChild</name></member>
       <member refid="classvrv_1_1_object_1a0501bfc3dc91f5300df99d4037374085" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>ReplaceWithCopyOf</name></member>
@@ -2356,7 +2418,7 @@
       <member refid="classvrv_1_1_note_1a53bdcb022e7e76cccff5feba98640328" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>SetStemSameasRole</name></member>
       <member refid="classvrv_1_1_cursor_1aab4b41e85846e63a465efc263fde906a" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>SetTieMode</name></member>
       <member refid="classvrv_1_1_cursor_1a48150a2d7efa412a70ee97289224e434" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>SetYRelPitchC</name></member>
-      <member refid="classvrv_1_1_bounding_box_1ab4d1764142c6881678dbfcaee124e38f" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>SolveCubicPolynomial</name></member>
+      <member refid="classvrv_1_1_bounding_box_1a8fb958beeb8907a5e56bb081223cbaef" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>SolveCubicPolynomial</name></member>
       <member refid="classvrv_1_1_object_1a6c529b9574392b6c2baeaf8470e2a989" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>sortByUlx</name></member>
       <member refid="classvrv_1_1_object_1aa8caf0942b1ff1c02f6f8e879397ca21" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>SortChildren</name></member>
       <member refid="classvrv_1_1_object_1ac97807a0dabfdf0d1d483f7f3e9427f9" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>StableSort</name></member>
@@ -2364,8 +2426,8 @@
       <member refid="classvrv_1_1_layer_element_1afa714fc21d6337b9f3144741dd95efef" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>StemModToGlyph</name></member>
       <member refid="classvrv_1_1_object_1a3c91cd86fa79d2b64ae677f2b2a64e9d" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>SwapID</name></member>
       <member refid="classvrv_1_1_object_1aa95ccb7c37643258c833c0da8a41c89a" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>SwapWith</name></member>
-      <member refid="classvrv_1_1_layer_element_1acb9de9e04da28faefe842c4d56e2c1a0" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>ThisOrSameasLink</name></member>
-      <member refid="classvrv_1_1_layer_element_1a95fc27772641b7aa65665ed69369bd9a" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>ThisOrSameasLink</name></member>
+      <member refid="classvrv_1_1_layer_element_1a1fe32aecb40c3f2cc18cfee55edeb2f0" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>ThisOrSameasLink</name></member>
+      <member refid="classvrv_1_1_layer_element_1aa4a374a2f2b25811c6ef650904ece0eb" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>ThisOrSameasLink</name></member>
       <member refid="classvrv_1_1_cursor_1a9b67ec45c1b2c153801c2e818aef3537ac4b378f29f822eaf5c7bd4b8658f1a3e" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>TIE</name></member>
       <member refid="classvrv_1_1_cursor_1a9b67ec45c1b2c153801c2e818aef3537a30ffcab8cd0a147c2bf8e706881b938d" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>TIE_NONE</name></member>
       <member refid="classvrv_1_1_cursor_1a9b67ec45c1b2c153801c2e818aef3537" prot="public" virt="non-virtual"><scope>vrv::Cursor</scope><name>TieMode</name></member>

@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.1" xml:lang="en-US">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
   <compounddef id="classvrv_1_1_const_functor" kind="class" language="C++" prot="public">
     <compoundname>vrv::ConstFunctor</compoundname>
     <basecompoundref refid="classvrv_1_1_functor_base" prot="public" virt="non-virtual">vrv::FunctorBase</basecompoundref>
@@ -28,13 +28,14 @@
     <derivedcompoundref refid="classvrv_1_1_layer_elements_in_time_span_functor" prot="public" virt="non-virtual">vrv::LayerElementsInTimeSpanFunctor</derivedcompoundref>
     <derivedcompoundref refid="classvrv_1_1_layers_in_time_span_functor" prot="public" virt="non-virtual">vrv::LayersInTimeSpanFunctor</derivedcompoundref>
     <includes refid="functor_8h" local="no">functor.h</includes>
-      <sectiondef kind="user-defined">
+    <sectiondef kind="user-defined">
       <header>Constructors, destructors</header>
       <memberdef kind="function" id="classvrv_1_1_const_functor_1aaf04971778c20255ca3f215065ad537d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>vrv::ConstFunctor::ConstFunctor</definition>
         <argsstring>()</argsstring>
         <name>ConstFunctor</name>
+        <qualifiedname>vrv::ConstFunctor::ConstFunctor</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -48,6 +49,7 @@
         <definition>virtual vrv::ConstFunctor::~ConstFunctor</definition>
         <argsstring>()=default</argsstring>
         <name>~ConstFunctor</name>
+        <qualifiedname>vrv::ConstFunctor::~ConstFunctor</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -56,26 +58,22 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/functor.h" line="133" column="13"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>This abstract class is the base class for all const functors. </para>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
-      <node id="2">
-        <label>vrv::FunctorBase</label>
-        <link refid="classvrv_1_1_functor_base"/>
-      </node>
-      <node id="24">
-        <label>vrv::InitProcessingListsFunctor</label>
-        <link refid="classvrv_1_1_init_processing_lists_functor"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
       <node id="4">
         <label>vrv::AddToFlatListFunctor</label>
         <link refid="classvrv_1_1_add_to_flat_list_functor"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>vrv::AdjustTupletNumOverlapFunctor</label>
+        <link refid="classvrv_1_1_adjust_tuplet_num_overlap_functor"/>
         <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
@@ -87,9 +85,13 @@
         <childnode refid="3" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="18">
-        <label>vrv::GenerateFeaturesFunctor</label>
-        <link refid="classvrv_1_1_generate_features_functor"/>
+      <node id="3">
+        <label>vrv::ConstFunctorInterface</label>
+        <link refid="classvrv_1_1_const_functor_interface"/>
+      </node>
+      <node id="6">
+        <label>vrv::DocConstFunctor</label>
+        <link refid="classvrv_1_1_doc_const_functor"/>
         <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
@@ -99,49 +101,9 @@
         <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="17">
-        <label>vrv::FindSpannedLayerElementsFunctor</label>
-        <link refid="classvrv_1_1_find_spanned_layer_elements_functor"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="22">
-        <label>vrv::GetRelativeLayerElementFunctor</label>
-        <link refid="classvrv_1_1_get_relative_layer_element_functor"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="14">
-        <label>vrv::FindExtremeByComparisonFunctor</label>
-        <link refid="classvrv_1_1_find_extreme_by_comparison_functor"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="3">
-        <label>vrv::ConstFunctorInterface</label>
-        <link refid="classvrv_1_1_const_functor_interface"/>
-      </node>
-      <node id="26">
-        <label>vrv::LayersInTimeSpanFunctor</label>
-        <link refid="classvrv_1_1_layers_in_time_span_functor"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
       <node id="8">
         <label>vrv::FindAllConstByComparisonFunctor</label>
         <link refid="classvrv_1_1_find_all_const_by_comparison_functor"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="11">
-        <label>vrv::FindByComparisonFunctor</label>
-        <link refid="classvrv_1_1_find_by_comparison_functor"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="13">
-        <label>vrv::FindElementInLayerStaffDefFunctor</label>
-        <link refid="classvrv_1_1_find_element_in_layer_staff_def_functor"/>
         <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
@@ -151,15 +113,15 @@
         <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="19">
-        <label>vrv::GenerateMIDIFunctor</label>
-        <link refid="classvrv_1_1_generate_m_i_d_i_functor"/>
+      <node id="10">
+        <label>vrv::FindAllReferringObjectsFunctor</label>
+        <link refid="classvrv_1_1_find_all_referring_objects_functor"/>
         <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="6">
-        <label>vrv::DocConstFunctor</label>
-        <link refid="classvrv_1_1_doc_const_functor"/>
+      <node id="11">
+        <label>vrv::FindByComparisonFunctor</label>
+        <link refid="classvrv_1_1_find_by_comparison_functor"/>
         <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
@@ -169,9 +131,15 @@
         <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="5">
-        <label>vrv::AdjustTupletNumOverlapFunctor</label>
-        <link refid="classvrv_1_1_adjust_tuplet_num_overlap_functor"/>
+      <node id="13">
+        <label>vrv::FindElementInLayerStaffDefFunctor</label>
+        <link refid="classvrv_1_1_find_element_in_layer_staff_def_functor"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="14">
+        <label>vrv::FindExtremeByComparisonFunctor</label>
+        <link refid="classvrv_1_1_find_extreme_by_comparison_functor"/>
         <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
@@ -187,15 +155,25 @@
         <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="10">
-        <label>vrv::FindAllReferringObjectsFunctor</label>
-        <link refid="classvrv_1_1_find_all_referring_objects_functor"/>
+      <node id="17">
+        <label>vrv::FindSpannedLayerElementsFunctor</label>
+        <link refid="classvrv_1_1_find_spanned_layer_elements_functor"/>
         <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="23">
-        <label>vrv::InitMIDIFunctor</label>
-        <link refid="classvrv_1_1_init_m_i_d_i_functor"/>
+      <node id="2">
+        <label>vrv::FunctorBase</label>
+        <link refid="classvrv_1_1_functor_base"/>
+      </node>
+      <node id="18">
+        <label>vrv::GenerateFeaturesFunctor</label>
+        <link refid="classvrv_1_1_generate_features_functor"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="19">
+        <label>vrv::GenerateMIDIFunctor</label>
+        <link refid="classvrv_1_1_generate_m_i_d_i_functor"/>
         <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
@@ -211,18 +189,38 @@
         <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
+      <node id="22">
+        <label>vrv::GetRelativeLayerElementFunctor</label>
+        <link refid="classvrv_1_1_get_relative_layer_element_functor"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="23">
+        <label>vrv::InitMIDIFunctor</label>
+        <link refid="classvrv_1_1_init_m_i_d_i_functor"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="24">
+        <label>vrv::InitProcessingListsFunctor</label>
+        <link refid="classvrv_1_1_init_processing_lists_functor"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
       <node id="25">
         <label>vrv::LayerElementsInTimeSpanFunctor</label>
         <link refid="classvrv_1_1_layer_elements_in_time_span_functor"/>
         <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
+      <node id="26">
+        <label>vrv::LayersInTimeSpanFunctor</label>
+        <link refid="classvrv_1_1_layers_in_time_span_functor"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
     </inheritancegraph>
     <collaborationgraph>
-      <node id="2">
-        <label>vrv::FunctorBase</label>
-        <link refid="classvrv_1_1_functor_base"/>
-      </node>
       <node id="1">
         <label>vrv::ConstFunctor</label>
         <link refid="classvrv_1_1_const_functor"/>
@@ -235,6 +233,10 @@
         <label>vrv::ConstFunctorInterface</label>
         <link refid="classvrv_1_1_const_functor_interface"/>
       </node>
+      <node id="2">
+        <label>vrv::FunctorBase</label>
+        <link refid="classvrv_1_1_functor_base"/>
+      </node>
     </collaborationgraph>
     <location file="/home/runner/work/verovio/verovio/include/vrv/functor.h" line="126" column="1" bodyfile="/home/runner/work/verovio/verovio/include/vrv/functor.h" bodystart="126" bodyend="142"/>
     <listofallmembers>
@@ -243,12 +245,12 @@
       <member refid="classvrv_1_1_functor_base_1a45d9ca7642da874e18b1d20a086fa015" prot="public" virt="non-virtual"><scope>vrv::ConstFunctor</scope><name>FunctorBase</name></member>
       <member refid="classvrv_1_1_functor_base_1a7ed4d14dc996ffe7a86231566fd9e06b" prot="public" virt="non-virtual"><scope>vrv::ConstFunctor</scope><name>GetCode</name></member>
       <member refid="classvrv_1_1_functor_base_1a1dc2bd77ebadb86695b34484c72d3d6a" prot="public" virt="non-virtual"><scope>vrv::ConstFunctor</scope><name>GetDirection</name></member>
-      <member refid="classvrv_1_1_functor_base_1abd2a529c6eb36f4fe29ef14792766433" prot="public" virt="non-virtual"><scope>vrv::ConstFunctor</scope><name>GetFilters</name></member>
+      <member refid="classvrv_1_1_functor_base_1a00809a2a64dbe984162ea81b903c3e29" prot="public" virt="non-virtual"><scope>vrv::ConstFunctor</scope><name>GetFilters</name></member>
       <member refid="classvrv_1_1_functor_base_1a0cc9af470047efc125f52ebab16adcac" prot="public" virt="pure-virtual"><scope>vrv::ConstFunctor</scope><name>ImplementsEndInterface</name></member>
       <member refid="classvrv_1_1_functor_base_1a08c690f2a45f5c15e38c86f1d461f02c" prot="public" virt="non-virtual"><scope>vrv::ConstFunctor</scope><name>ResetCode</name></member>
       <member refid="classvrv_1_1_functor_base_1af34204cf6852d525df006eb588cb2111" prot="public" virt="non-virtual"><scope>vrv::ConstFunctor</scope><name>SetCode</name></member>
       <member refid="classvrv_1_1_functor_base_1a1626c36afa525748588b3de2d4312907" prot="public" virt="non-virtual"><scope>vrv::ConstFunctor</scope><name>SetDirection</name></member>
-      <member refid="classvrv_1_1_functor_base_1a459bb10918c10c82573d644054c18d13" prot="public" virt="non-virtual"><scope>vrv::ConstFunctor</scope><name>SetFilters</name></member>
+      <member refid="classvrv_1_1_functor_base_1a6b5f023edfde699ead8ae3f8cc4245ea" prot="public" virt="non-virtual"><scope>vrv::ConstFunctor</scope><name>SetFilters</name></member>
       <member refid="classvrv_1_1_functor_base_1a8ee0a7ab511cfc7e2ea1367212b42617" prot="public" virt="non-virtual"><scope>vrv::ConstFunctor</scope><name>SetVisibleOnly</name></member>
       <member refid="classvrv_1_1_functor_base_1ad3c83180489aa76f1afb5b5e6fa0c52e" prot="public" virt="non-virtual"><scope>vrv::ConstFunctor</scope><name>VisibleOnly</name></member>
       <member refid="classvrv_1_1_const_functor_interface_1ae3067ecfd56c04ea3da593119e8e76d2" prot="public" virt="virtual"><scope>vrv::ConstFunctor</scope><name>VisitAccid</name></member>

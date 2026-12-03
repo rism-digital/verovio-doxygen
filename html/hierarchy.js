@@ -1102,7 +1102,7 @@ var hierarchy =
       ] ]
     ] ],
     [ "vrv::Brush", "classvrv_1_1_brush.html", null ],
-    [ "vrv::ClassRegistrar< T >", "classvrv_1_1_class_registrar.html", null ],
+    [ "vrv::ClassRegistrar&lt; T &gt;", "classvrv_1_1_class_registrar.html", null ],
     [ "vrv::ClosestBB", "structvrv_1_1_closest_b_b.html", null ],
     [ "vrv::ClosestNeume", "structvrv_1_1_closest_neume.html", null ],
     [ "vrv::CollectAndProcess", "classvrv_1_1_collect_and_process.html", [
@@ -1198,6 +1198,9 @@ var hierarchy =
     [ "vrv::FontStore::FontFile", "structvrv_1_1_font_store_1_1_font_file.html", null ],
     [ "vrv::FontInfo", "classvrv_1_1_font_info.html", null ],
     [ "vrv::FontStore", "classvrv_1_1_font_store.html", null ],
+    [ "std::formatter", null, [
+      [ "std::formatter< E >", "structstd_1_1formatter_3_01_e_01_4.html", null ]
+    ] ],
     [ "vrv::Fraction", "classvrv_1_1_fraction.html", null ],
     [ "vrv::FunctorBase", "classvrv_1_1_functor_base.html", [
       [ "vrv::ConstFunctor", "classvrv_1_1_const_functor.html", null ],

@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.1" xml:lang="en-US">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
   <compounddef id="classvrv_1_1_layer_element" kind="class" language="C++" prot="public">
     <compoundname>vrv::LayerElement</compoundname>
     <basecompoundref refid="classvrv_1_1_object" prot="public" virt="non-virtual">vrv::Object</basecompoundref>
@@ -61,7 +61,7 @@
     <derivedcompoundref refid="classvrv_1_1_tuplet_num" prot="public" virt="non-virtual">vrv::TupletNum</derivedcompoundref>
     <derivedcompoundref refid="classvrv_1_1_volta" prot="public" virt="non-virtual">vrv::Volta</derivedcompoundref>
     <includes refid="layerelement_8h" local="no">layerelement.h</includes>
-      <sectiondef kind="user-defined">
+    <sectiondef kind="user-defined">
       <header>Constructors, destructors, reset and class name methods</header>
       <description><para>Reset method resets all attribute classes </para>
 </description>
@@ -70,6 +70,7 @@
         <definition>vrv::LayerElement::LayerElement</definition>
         <argsstring>()</argsstring>
         <name>LayerElement</name>
+        <qualifiedname>vrv::LayerElement::LayerElement</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -83,6 +84,7 @@
         <definition>vrv::LayerElement::LayerElement</definition>
         <argsstring>(ClassId classId)</argsstring>
         <name>LayerElement</name>
+        <qualifiedname>vrv::LayerElement::LayerElement</qualifiedname>
         <param>
           <type>ClassId</type>
           <declname>classId</declname>
@@ -100,6 +102,7 @@
         <definition>virtual vrv::LayerElement::~LayerElement</definition>
         <argsstring>()</argsstring>
         <name>~LayerElement</name>
+        <qualifiedname>vrv::LayerElement::~LayerElement</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -113,7 +116,8 @@
         <definition>void vrv::LayerElement::Reset</definition>
         <argsstring>() override</argsstring>
         <name>Reset</name>
-        <reimplements refid="classvrv_1_1_facsimile_interface_1ae6b60b19f91979b8b98c7855466838e7">Reset</reimplements>
+        <qualifiedname>vrv::LayerElement::Reset</qualifiedname>
+        <reimplements refid="classvrv_1_1_object_1acdbfa3602b2a05ed4c7ba41c77f92b7e">Reset</reimplements>
         <reimplementedby refid="classvrv_1_1_ligature_1a43486ca3783c707d30a22c7403a91d08">Reset</reimplementedby>
         <reimplementedby refid="classvrv_1_1_liquescent_1a7efcf6b1f6aa6516730df361df82cfd6">Reset</reimplementedby>
         <reimplementedby refid="classvrv_1_1_lyric_element_1a3879587ee664e0804ba5d85813b1ab00">Reset</reimplementedby>
@@ -121,8 +125,8 @@
         <reimplementedby refid="classvrv_1_1_meter_sig_1aeb8bbe358329d11186dcfa2458b2b988">Reset</reimplementedby>
         <reimplementedby refid="classvrv_1_1_meter_sig_grp_1a45467b999047fb76dd5f686749c13f5f">Reset</reimplementedby>
         <reimplementedby refid="classvrv_1_1_m_rest_1a0c6e334f7522a021091db8412d0c25c5">Reset</reimplementedby>
-        <reimplementedby refid="classvrv_1_1_m_rpt_1a59b0a0b2c9f5494c59b71a0bace6e15e">Reset</reimplementedby>
         <reimplementedby refid="classvrv_1_1_m_rpt2_1a77f0e95299db88bc96129af9111641b6">Reset</reimplementedby>
+        <reimplementedby refid="classvrv_1_1_m_rpt_1a59b0a0b2c9f5494c59b71a0bace6e15e">Reset</reimplementedby>
         <reimplementedby refid="classvrv_1_1_m_space_1a3762404eabf0b844f5f6bd820eee6870">Reset</reimplementedby>
         <reimplementedby refid="classvrv_1_1_multi_rest_1a9134659bfa9bd5a244a2b39551f3beea">Reset</reimplementedby>
         <reimplementedby refid="classvrv_1_1_multi_rpt_1abcbf50d4b55ae38494d135983d26aba2">Reset</reimplementedby>
@@ -144,27 +148,30 @@
         <reimplementedby refid="classvrv_1_1_tab_grp_1a9b2fd5cbad6e65977c31711ff82c70e0">Reset</reimplementedby>
         <reimplementedby refid="classvrv_1_1_timestamp_attr_1ab45a5b594dc5ba903510f1ddc9b73751">Reset</reimplementedby>
         <reimplementedby refid="classvrv_1_1_tuplet_1aad4c98481dc0f4dc718b9f5ed7bd4b99">Reset</reimplementedby>
+        <reimplementedby refid="classvrv_1_1_tuplet_bracket_1a82b5940e92da188eaa80c7c25f785716">Reset</reimplementedby>
+        <reimplementedby refid="classvrv_1_1_tuplet_num_1a526852a7d5cd75b1ee3993431fbe05d3">Reset</reimplementedby>
         <reimplementedby refid="classvrv_1_1_verse_1a5022420900bb50d029ad1226325b42aa">Reset</reimplementedby>
         <reimplementedby refid="classvrv_1_1_volta_1a3271c7c324fc0b6e9190a93847b98d14">Reset</reimplementedby>
         <briefdescription>
-<para>Virtual reset method. </para>
+<para>Reset the object, that is 1) removing all children and 2) resetting all attributes. </para>
         </briefdescription>
         <detaileddescription>
-<para>Needs to be overridden in child classes. </para>
+<para>The method is virtual, so <emphasis>always</emphasis> call the parent in the method overriding it. </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" line="61" column="10"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
+    </sectiondef>
+    <sectiondef kind="user-defined">
       <header>Getter to interfaces</header>
-      <memberdef kind="function" id="classvrv_1_1_layer_element_1a3cdd0f340d30d9a665b7ab21990c0c7d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="virtual">
-        <type><ref refid="classvrv_1_1_facsimile_interface" kindref="compound">FacsimileInterface</ref> *</type>
-        <definition>FacsimileInterface* vrv::LayerElement::GetFacsimileInterface</definition>
+      <memberdef kind="function" id="classvrv_1_1_layer_element_1a938fcf56de598ad60d6e70e55f2e4b43" prot="public" static="no" const="no" explicit="no" inline="yes" virt="virtual">
+        <type>FacsimileInterface *</type>
+        <definition>FacsimileInterface * vrv::LayerElement::GetFacsimileInterface</definition>
         <argsstring>() override</argsstring>
         <name>GetFacsimileInterface</name>
-        <reimplements refid="classvrv_1_1_object_1a12c0e976636a155de9c58ead6cd743f8">GetFacsimileInterface</reimplements>
+        <qualifiedname>vrv::LayerElement::GetFacsimileInterface</qualifiedname>
+        <reimplements refid="classvrv_1_1_object_1a74158ece5506a0af509da030ba3c84a0">GetFacsimileInterface</reimplements>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -173,12 +180,13 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" line="73" column="24" bodyfile="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" bodystart="73" bodyend="73"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_layer_element_1ab5588ba667f86fc861a1758427801553" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="virtual">
-        <type>const <ref refid="classvrv_1_1_facsimile_interface" kindref="compound">FacsimileInterface</ref> *</type>
-        <definition>const FacsimileInterface* vrv::LayerElement::GetFacsimileInterface</definition>
+      <memberdef kind="function" id="classvrv_1_1_layer_element_1ae27557267bc808cf6f2b95b396eb632e" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="virtual">
+        <type>const FacsimileInterface *</type>
+        <definition>const FacsimileInterface * vrv::LayerElement::GetFacsimileInterface</definition>
         <argsstring>() const override</argsstring>
         <name>GetFacsimileInterface</name>
-        <reimplements refid="classvrv_1_1_object_1ad0ecbf09c07a06496d3c025881ac7898">GetFacsimileInterface</reimplements>
+        <qualifiedname>vrv::LayerElement::GetFacsimileInterface</qualifiedname>
+        <reimplements refid="classvrv_1_1_object_1acf64b92bb1fe80535f7e3364b6a4a214">GetFacsimileInterface</reimplements>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -187,12 +195,13 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" line="74" column="30" bodyfile="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" bodystart="74" bodyend="77"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_layer_element_1a53c9a4d1ab100c4c18f24b2d8563989c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="virtual">
-        <type><ref refid="classvrv_1_1_linking_interface" kindref="compound">LinkingInterface</ref> *</type>
-        <definition>LinkingInterface* vrv::LayerElement::GetLinkingInterface</definition>
+      <memberdef kind="function" id="classvrv_1_1_layer_element_1ac5ba6619e2fca0f0ccbe8327ec3160ce" prot="public" static="no" const="no" explicit="no" inline="yes" virt="virtual">
+        <type>LinkingInterface *</type>
+        <definition>LinkingInterface * vrv::LayerElement::GetLinkingInterface</definition>
         <argsstring>() override</argsstring>
         <name>GetLinkingInterface</name>
-        <reimplements refid="classvrv_1_1_object_1a817a55b73b4356214fecf01d9da87d26">GetLinkingInterface</reimplements>
+        <qualifiedname>vrv::LayerElement::GetLinkingInterface</qualifiedname>
+        <reimplements refid="classvrv_1_1_object_1a909d3771ab0befa706cca695da91f948">GetLinkingInterface</reimplements>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -201,12 +210,13 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" line="78" column="22" bodyfile="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" bodystart="78" bodyend="78"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_layer_element_1addec7dd657de5589a53659aa8d17d3c2" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="virtual">
-        <type>const <ref refid="classvrv_1_1_linking_interface" kindref="compound">LinkingInterface</ref> *</type>
-        <definition>const LinkingInterface* vrv::LayerElement::GetLinkingInterface</definition>
+      <memberdef kind="function" id="classvrv_1_1_layer_element_1a0e12a8ce3c5a86311ccbb7853564a110" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="virtual">
+        <type>const LinkingInterface *</type>
+        <definition>const LinkingInterface * vrv::LayerElement::GetLinkingInterface</definition>
         <argsstring>() const override</argsstring>
         <name>GetLinkingInterface</name>
-        <reimplements refid="classvrv_1_1_object_1a71f584e3103c93a150d3a3f95a8cd6b6">GetLinkingInterface</reimplements>
+        <qualifiedname>vrv::LayerElement::GetLinkingInterface</qualifiedname>
+        <reimplements refid="classvrv_1_1_object_1a348a6c41646713c22752e0634a1915ca">GetLinkingInterface</reimplements>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -215,15 +225,16 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" line="79" column="28" bodyfile="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" bodystart="79" bodyend="79"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
-      <memberdef kind="function" id="classvrv_1_1_layer_element_1acb9de9e04da28faefe842c4d56e2c1a0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type><ref refid="classvrv_1_1_layer_element" kindref="compound">LayerElement</ref> *</type>
-        <definition>LayerElement* vrv::LayerElement::ThisOrSameasLink</definition>
+    </sectiondef>
+    <sectiondef kind="user-defined">
+      <memberdef kind="function" id="classvrv_1_1_layer_element_1a1fe32aecb40c3f2cc18cfee55edeb2f0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>LayerElement *</type>
+        <definition>LayerElement * vrv::LayerElement::ThisOrSameasLink</definition>
         <argsstring>()</argsstring>
         <name>ThisOrSameasLink</name>
+        <qualifiedname>vrv::LayerElement::ThisOrSameasLink</qualifiedname>
         <briefdescription>
-<para>Return itself or the resolved @sameas (if any) </para>
+<para>Return itself or the resolved @sameas (if any). </para>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
@@ -231,11 +242,12 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" line="103" column="18"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_layer_element_1a95fc27772641b7aa65665ed69369bd9a" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
-        <type>const <ref refid="classvrv_1_1_layer_element" kindref="compound">LayerElement</ref> *</type>
-        <definition>const LayerElement* vrv::LayerElement::ThisOrSameasLink</definition>
+      <memberdef kind="function" id="classvrv_1_1_layer_element_1aa4a374a2f2b25811c6ef650904ece0eb" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>const LayerElement *</type>
+        <definition>const LayerElement * vrv::LayerElement::ThisOrSameasLink</definition>
         <argsstring>() const</argsstring>
         <name>ThisOrSameasLink</name>
+        <qualifiedname>vrv::LayerElement::ThisOrSameasLink</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -244,8 +256,8 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" line="104" column="24"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
+    </sectiondef>
+    <sectiondef kind="user-defined">
       <header>Set and get the flag for indication whether it is a ScoreDef or StaffDef attribute.</header>
       <description><para>The value is false by default.</para>
 <para>It is set to true by <ref refid="classvrv_1_1_score_def" kindref="compound">ScoreDef</ref> and <ref refid="classvrv_1_1_staff_def" kindref="compound">StaffDef</ref> and used when drawing the element. NB In the scoreDef or staffDef itself, it can be either an attribute or an element. </para>
@@ -255,6 +267,7 @@
         <definition>ElementScoreDefRole vrv::LayerElement::GetScoreDefRole</definition>
         <argsstring>() const</argsstring>
         <name>GetScoreDefRole</name>
+        <qualifiedname>vrv::LayerElement::GetScoreDefRole</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -268,6 +281,7 @@
         <definition>void vrv::LayerElement::SetScoreDefRole</definition>
         <argsstring>(ElementScoreDefRole scoreDefRole)</argsstring>
         <name>SetScoreDefRole</name>
+        <qualifiedname>vrv::LayerElement::SetScoreDefRole</qualifiedname>
         <param>
           <type>ElementScoreDefRole</type>
           <declname>scoreDefRole</declname>
@@ -280,14 +294,15 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" line="115" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" bodystart="115" bodyend="115"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
+    </sectiondef>
+    <sectiondef kind="user-defined">
       <header>Child type checkers.</header>
       <memberdef kind="function" id="classvrv_1_1_layer_element_1aaa6b5701f29f87fa028d448a7f54409f" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::LayerElement::IsGraceNote</definition>
         <argsstring>() const</argsstring>
         <name>IsGraceNote</name>
+        <qualifiedname>vrv::LayerElement::IsGraceNote</qualifiedname>
         <briefdescription>
 <para>Return true if the element is a grace note. </para>
         </briefdescription>
@@ -302,6 +317,7 @@
         <definition>bool vrv::LayerElement::IsInLigature</definition>
         <argsstring>() const</argsstring>
         <name>IsInLigature</name>
+        <qualifiedname>vrv::LayerElement::IsInLigature</qualifiedname>
         <briefdescription>
 <para>Return true if the element is a note within a ligature. </para>
         </briefdescription>
@@ -311,11 +327,12 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" line="125" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_layer_element_1a627fdafe6ad90a68616a82d30b259b5d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_layer_element_1af9f70c52ecfab27e9944ad64b4b4e8ab" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classvrv_1_1_f_trem" kindref="compound">FTrem</ref> *</type>
-        <definition>FTrem* vrv::LayerElement::GetAncestorFTrem</definition>
+        <definition>FTrem * vrv::LayerElement::GetAncestorFTrem</definition>
         <argsstring>()</argsstring>
         <name>GetAncestorFTrem</name>
+        <qualifiedname>vrv::LayerElement::GetAncestorFTrem</qualifiedname>
         <briefdescription>
 <para>Return the <ref refid="classvrv_1_1_f_trem" kindref="compound">FTrem</ref> parten if the element is a note or a chord within a fTrem. </para>
         </briefdescription>
@@ -325,11 +342,12 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" line="127" column="11"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_layer_element_1a7cc013a17eee544d96555422ac06b658" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_layer_element_1a97ef0db0a62d4ff8ea5e062ec5c12db8" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>const <ref refid="classvrv_1_1_f_trem" kindref="compound">FTrem</ref> *</type>
-        <definition>const FTrem* vrv::LayerElement::GetAncestorFTrem</definition>
+        <definition>const FTrem * vrv::LayerElement::GetAncestorFTrem</definition>
         <argsstring>() const</argsstring>
         <name>GetAncestorFTrem</name>
+        <qualifiedname>vrv::LayerElement::GetAncestorFTrem</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -338,11 +356,12 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" line="128" column="17"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_layer_element_1a817e0da7e6a5f8508fa02b0a39d4f1a5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_layer_element_1a287fd018a3c86c8cfb8899fb36cdb676" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classvrv_1_1_beam" kindref="compound">Beam</ref> *</type>
-        <definition>Beam* vrv::LayerElement::GetAncestorBeam</definition>
+        <definition>Beam * vrv::LayerElement::GetAncestorBeam</definition>
         <argsstring>()</argsstring>
         <name>GetAncestorBeam</name>
+        <qualifiedname>vrv::LayerElement::GetAncestorBeam</qualifiedname>
         <briefdescription>
 <para>Return the beam parent if in beam Look if the note or rest is in a beam. </para>
         </briefdescription>
@@ -353,11 +372,12 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" line="135" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_layer_element_1affe0a49e0066adfa5699a73b2033d902" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_layer_element_1a041276c71c461bcaaa8ac07a6add8bd5" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>const <ref refid="classvrv_1_1_beam" kindref="compound">Beam</ref> *</type>
-        <definition>const Beam* vrv::LayerElement::GetAncestorBeam</definition>
+        <definition>const Beam * vrv::LayerElement::GetAncestorBeam</definition>
         <argsstring>() const</argsstring>
         <name>GetAncestorBeam</name>
+        <qualifiedname>vrv::LayerElement::GetAncestorBeam</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -371,6 +391,7 @@
         <definition>bool vrv::LayerElement::IsInBeam</definition>
         <argsstring>() const</argsstring>
         <name>IsInBeam</name>
+        <qualifiedname>vrv::LayerElement::IsInBeam</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -379,14 +400,15 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" line="137" column="10"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
+    </sectiondef>
+    <sectiondef kind="user-defined">
       <header>Setter and getter for the drawingCueSize flag</header>
       <memberdef kind="function" id="classvrv_1_1_layer_element_1aa7bb2834cef3aae358007de4bd433427" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::LayerElement::SetDrawingCueSize</definition>
         <argsstring>(bool drawingCueSize)</argsstring>
         <name>SetDrawingCueSize</name>
+        <qualifiedname>vrv::LayerElement::SetDrawingCueSize</qualifiedname>
         <param>
           <type>bool</type>
           <declname>drawingCueSize</declname>
@@ -404,6 +426,7 @@
         <definition>bool vrv::LayerElement::GetDrawingCueSize</definition>
         <argsstring>() const</argsstring>
         <name>GetDrawingCueSize</name>
+        <qualifiedname>vrv::LayerElement::GetDrawingCueSize</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -412,14 +435,15 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" line="145" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" bodystart="145" bodyend="145"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
+    </sectiondef>
+    <sectiondef kind="user-defined">
       <header>Setter and getter for isInBeamspan flag</header>
       <memberdef kind="function" id="classvrv_1_1_layer_element_1abde360546ca5471c7e32e57ab228b18b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::LayerElement::SetIsInBeamSpan</definition>
         <argsstring>(bool isInBeamSpan)</argsstring>
         <name>SetIsInBeamSpan</name>
+        <qualifiedname>vrv::LayerElement::SetIsInBeamSpan</qualifiedname>
         <param>
           <type>bool</type>
           <declname>isInBeamSpan</declname>
@@ -437,6 +461,7 @@
         <definition>bool vrv::LayerElement::GetIsInBeamSpan</definition>
         <argsstring>() const</argsstring>
         <name>GetIsInBeamSpan</name>
+        <qualifiedname>vrv::LayerElement::GetIsInBeamSpan</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -445,14 +470,15 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" line="153" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" bodystart="153" bodyend="153"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
+    </sectiondef>
+    <sectiondef kind="user-defined">
       <header>Get and set the layerN drawing value</header>
       <memberdef kind="function" id="classvrv_1_1_layer_element_1a2fb9126c18e349cefe4a66479c97f17a" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>int</type>
         <definition>int vrv::LayerElement::GetAlignmentLayerN</definition>
         <argsstring>() const</argsstring>
         <name>GetAlignmentLayerN</name>
+        <qualifiedname>vrv::LayerElement::GetAlignmentLayerN</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -466,6 +492,7 @@
         <definition>void vrv::LayerElement::SetAlignmentLayerN</definition>
         <argsstring>(int alignmentLayerN)</argsstring>
         <name>SetAlignmentLayerN</name>
+        <qualifiedname>vrv::LayerElement::SetAlignmentLayerN</qualifiedname>
         <param>
           <type>int</type>
           <declname>alignmentLayerN</declname>
@@ -478,15 +505,16 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" line="161" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" bodystart="161" bodyend="161"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
+    </sectiondef>
+    <sectiondef kind="user-defined">
       <header>Get the X and Y drawing position</header>
       <memberdef kind="function" id="classvrv_1_1_layer_element_1a18ae9ace02986235dfe89b03d1e2ebf4" prot="public" static="no" const="yes" explicit="no" inline="no" virt="virtual">
         <type>int</type>
         <definition>int vrv::LayerElement::GetDrawingX</definition>
         <argsstring>() const override</argsstring>
         <name>GetDrawingX</name>
-        <reimplements refid="classvrv_1_1_facsimile_interface_1a3b371e4cbee5acbf94a885a2011a081e">GetDrawingX</reimplements>
+        <qualifiedname>vrv::LayerElement::GetDrawingX</qualifiedname>
+        <reimplements refid="classvrv_1_1_bounding_box_1a97b2b5920eb6e08b8bdf8d791c853dce">GetDrawingX</reimplements>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -500,7 +528,8 @@
         <definition>int vrv::LayerElement::GetDrawingY</definition>
         <argsstring>() const override</argsstring>
         <name>GetDrawingY</name>
-        <reimplements refid="classvrv_1_1_facsimile_interface_1ab83684a3b022a92f51a1aa64b586ebfc">GetDrawingY</reimplements>
+        <qualifiedname>vrv::LayerElement::GetDrawingY</qualifiedname>
+        <reimplements refid="classvrv_1_1_bounding_box_1a94c585ec874e040e3e6e39c5d8dddc5c">GetDrawingY</reimplements>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -509,14 +538,15 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" line="174" column="9"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
+    </sectiondef>
+    <sectiondef kind="user-defined">
       <header>Get and set the X and Y drawing relative positions</header>
       <memberdef kind="function" id="classvrv_1_1_layer_element_1a0587b46544f84d658158e7e521e6ae45" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>int</type>
         <definition>int vrv::LayerElement::GetDrawingXRel</definition>
         <argsstring>() const</argsstring>
         <name>GetDrawingXRel</name>
+        <qualifiedname>vrv::LayerElement::GetDrawingXRel</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -530,6 +560,7 @@
         <definition>virtual void vrv::LayerElement::SetDrawingXRel</definition>
         <argsstring>(int drawingXRel)</argsstring>
         <name>SetDrawingXRel</name>
+        <qualifiedname>vrv::LayerElement::SetDrawingXRel</qualifiedname>
         <param>
           <type>int</type>
           <declname>drawingXRel</declname>
@@ -547,6 +578,7 @@
         <definition>void vrv::LayerElement::CacheXRel</definition>
         <argsstring>(bool restore=false)</argsstring>
         <name>CacheXRel</name>
+        <qualifiedname>vrv::LayerElement::CacheXRel</qualifiedname>
         <param>
           <type>bool</type>
           <declname>restore</declname>
@@ -565,6 +597,7 @@
         <definition>int vrv::LayerElement::GetDrawingYRel</definition>
         <argsstring>() const</argsstring>
         <name>GetDrawingYRel</name>
+        <qualifiedname>vrv::LayerElement::GetDrawingYRel</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -578,6 +611,7 @@
         <definition>virtual void vrv::LayerElement::SetDrawingYRel</definition>
         <argsstring>(int drawingYRel)</argsstring>
         <name>SetDrawingYRel</name>
+        <qualifiedname>vrv::LayerElement::SetDrawingYRel</qualifiedname>
         <param>
           <type>int</type>
           <declname>drawingYRel</declname>
@@ -595,6 +629,7 @@
         <definition>void vrv::LayerElement::CacheYRel</definition>
         <argsstring>(bool restore=false)</argsstring>
         <name>CacheYRel</name>
+        <qualifiedname>vrv::LayerElement::CacheYRel</qualifiedname>
         <param>
           <type>bool</type>
           <declname>restore</declname>
@@ -608,13 +643,14 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" line="186" column="10"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
-      <memberdef kind="function" id="classvrv_1_1_layer_element_1aaf37de33bde75ed90873dead9d515860" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+    </sectiondef>
+    <sectiondef kind="user-defined">
+      <memberdef kind="function" id="classvrv_1_1_layer_element_1adc54f22a36ce0cc382b3f918da0dbb86" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="classvrv_1_1_alignment" kindref="compound">Alignment</ref> *</type>
-        <definition>Alignment* vrv::LayerElement::GetAlignment</definition>
+        <definition>Alignment * vrv::LayerElement::GetAlignment</definition>
         <argsstring>()</argsstring>
         <name>GetAlignment</name>
+        <qualifiedname>vrv::LayerElement::GetAlignment</qualifiedname>
         <briefdescription>
 <para><ref refid="classvrv_1_1_alignment" kindref="compound">Alignment</ref> setter and getter. </para>
         </briefdescription>
@@ -624,11 +660,12 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" line="214" column="15" bodyfile="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" bodystart="214" bodyend="214"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_layer_element_1a5d22f797b37bd60c3571dda3b91bebc2" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_layer_element_1a89425ca5d01a8969a78df0467f001365" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>const <ref refid="classvrv_1_1_alignment" kindref="compound">Alignment</ref> *</type>
-        <definition>const Alignment* vrv::LayerElement::GetAlignment</definition>
+        <definition>const Alignment * vrv::LayerElement::GetAlignment</definition>
         <argsstring>() const</argsstring>
         <name>GetAlignment</name>
+        <qualifiedname>vrv::LayerElement::GetAlignment</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -642,6 +679,7 @@
         <definition>void vrv::LayerElement::ResetAlignment</definition>
         <argsstring>()</argsstring>
         <name>ResetAlignment</name>
+        <qualifiedname>vrv::LayerElement::ResetAlignment</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -655,6 +693,7 @@
         <definition>void vrv::LayerElement::SetAlignment</definition>
         <argsstring>(Alignment *alignment)</argsstring>
         <name>SetAlignment</name>
+        <qualifiedname>vrv::LayerElement::SetAlignment</qualifiedname>
         <param>
           <type><ref refid="classvrv_1_1_alignment" kindref="compound">Alignment</ref> *</type>
           <declname>alignment</declname>
@@ -667,13 +706,14 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" line="217" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" bodystart="217" bodyend="217"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
-      <memberdef kind="function" id="classvrv_1_1_layer_element_1a40c452b4d86ad373111099cca9a36fba" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+    </sectiondef>
+    <sectiondef kind="user-defined">
+      <memberdef kind="function" id="classvrv_1_1_layer_element_1aa0e892ac73f45afcd9a78f3fa7df0897" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classvrv_1_1_staff" kindref="compound">Staff</ref> *</type>
-        <definition>Staff* vrv::LayerElement::GetAncestorStaff</definition>
+        <definition>Staff * vrv::LayerElement::GetAncestorStaff</definition>
         <argsstring>(StaffSearch strategy=ANCESTOR_ONLY, bool assertExistence=true)</argsstring>
         <name>GetAncestorStaff</name>
+        <qualifiedname>vrv::LayerElement::GetAncestorStaff</qualifiedname>
         <param>
           <type>StaffSearch</type>
           <declname>strategy</declname>
@@ -693,11 +733,12 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" line="224" column="11"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_layer_element_1ac11fb05cc13263eb4ff2f923b02c3a38" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_layer_element_1a0d622c9a9ff5b3c8a827abc65dd448c6" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>const <ref refid="classvrv_1_1_staff" kindref="compound">Staff</ref> *</type>
-        <definition>const Staff* vrv::LayerElement::GetAncestorStaff</definition>
+        <definition>const Staff * vrv::LayerElement::GetAncestorStaff</definition>
         <argsstring>(StaffSearch strategy=ANCESTOR_ONLY, bool assertExistence=true) const</argsstring>
         <name>GetAncestorStaff</name>
+        <qualifiedname>vrv::LayerElement::GetAncestorStaff</qualifiedname>
         <param>
           <type>StaffSearch</type>
           <declname>strategy</declname>
@@ -716,13 +757,14 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" line="225" column="17"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
-      <memberdef kind="function" id="classvrv_1_1_layer_element_1ae05dbb4b519765c15f859c08fb97de74" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+    </sectiondef>
+    <sectiondef kind="user-defined">
+      <memberdef kind="function" id="classvrv_1_1_layer_element_1a5eb49c24dc3096743a99a2dac145914e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classvrv_1_1_staff" kindref="compound">Staff</ref> *</type>
-        <definition>Staff* vrv::LayerElement::GetCrossStaff</definition>
+        <definition>Staff * vrv::LayerElement::GetCrossStaff</definition>
         <argsstring>(Layer *&amp;layer)</argsstring>
         <name>GetCrossStaff</name>
+        <qualifiedname>vrv::LayerElement::GetCrossStaff</qualifiedname>
         <param>
           <type><ref refid="classvrv_1_1_layer" kindref="compound">Layer</ref> *&amp;</type>
           <declname>layer</declname>
@@ -737,11 +779,12 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" line="234" column="11"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_layer_element_1a8274fb4c0607766b1179dfc217811cb9" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_layer_element_1a9eae2e7364b039129251a8234a451142" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>const <ref refid="classvrv_1_1_staff" kindref="compound">Staff</ref> *</type>
-        <definition>const Staff* vrv::LayerElement::GetCrossStaff</definition>
+        <definition>const Staff * vrv::LayerElement::GetCrossStaff</definition>
         <argsstring>(const Layer *&amp;layer) const</argsstring>
         <name>GetCrossStaff</name>
+        <qualifiedname>vrv::LayerElement::GetCrossStaff</qualifiedname>
         <param>
           <type>const <ref refid="classvrv_1_1_layer" kindref="compound">Layer</ref> *&amp;</type>
           <declname>layer</declname>
@@ -754,14 +797,15 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" line="235" column="17"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
+    </sectiondef>
+    <sectiondef kind="user-defined">
       <header>Setter and getter for the Alignment the grace note is pointing to (NULL by default)</header>
-      <memberdef kind="function" id="classvrv_1_1_layer_element_1a343fd0fa07a4d90a89791435b9740fa9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_layer_element_1ad05eb5b64afe1c0f5135a7dbb1f0d786" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classvrv_1_1_alignment" kindref="compound">Alignment</ref> *</type>
-        <definition>Alignment* vrv::LayerElement::GetGraceAlignment</definition>
+        <definition>Alignment * vrv::LayerElement::GetGraceAlignment</definition>
         <argsstring>()</argsstring>
         <name>GetGraceAlignment</name>
+        <qualifiedname>vrv::LayerElement::GetGraceAlignment</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -770,11 +814,12 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" line="254" column="15"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_layer_element_1a1692a02f6047545c4584323081c41de4" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_layer_element_1a939a1fe62fc33e8f0edde7d8e7ff559a" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>const <ref refid="classvrv_1_1_alignment" kindref="compound">Alignment</ref> *</type>
-        <definition>const Alignment* vrv::LayerElement::GetGraceAlignment</definition>
+        <definition>const Alignment * vrv::LayerElement::GetGraceAlignment</definition>
         <argsstring>() const</argsstring>
         <name>GetGraceAlignment</name>
+        <qualifiedname>vrv::LayerElement::GetGraceAlignment</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -788,6 +833,7 @@
         <definition>void vrv::LayerElement::ResetGraceAlignment</definition>
         <argsstring>()</argsstring>
         <name>ResetGraceAlignment</name>
+        <qualifiedname>vrv::LayerElement::ResetGraceAlignment</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -801,6 +847,7 @@
         <definition>void vrv::LayerElement::SetGraceAlignment</definition>
         <argsstring>(Alignment *graceAlignment)</argsstring>
         <name>SetGraceAlignment</name>
+        <qualifiedname>vrv::LayerElement::SetGraceAlignment</qualifiedname>
         <param>
           <type><ref refid="classvrv_1_1_alignment" kindref="compound">Alignment</ref> *</type>
           <declname>graceAlignment</declname>
@@ -818,6 +865,7 @@
         <definition>bool vrv::LayerElement::HasGraceAlignment</definition>
         <argsstring>() const</argsstring>
         <name>HasGraceAlignment</name>
+        <qualifiedname>vrv::LayerElement::HasGraceAlignment</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -826,21 +874,22 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" line="258" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" bodystart="258" bodyend="258"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
+    </sectiondef>
+    <sectiondef kind="user-defined">
       <memberdef kind="function" id="classvrv_1_1_layer_element_1a4b50a20c4e6de476f92f2a9265a25e6d" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>FunctorCode</type>
         <definition>FunctorCode vrv::LayerElement::Accept</definition>
         <argsstring>(Functor &amp;functor) override</argsstring>
         <name>Accept</name>
+        <qualifiedname>vrv::LayerElement::Accept</qualifiedname>
         <reimplements refid="classvrv_1_1_object_1a4fe6d153925502ceb462193169a74891">Accept</reimplements>
         <reimplementedby refid="classvrv_1_1_ligature_1ae229b49fbb6acaeea7750347e2e0c78b">Accept</reimplementedby>
         <reimplementedby refid="classvrv_1_1_mensur_1a7d89718c83b76b60445df9e885723572">Accept</reimplementedby>
         <reimplementedby refid="classvrv_1_1_meter_sig_1ace4c91e622c2b101711009ffb6bd6763">Accept</reimplementedby>
         <reimplementedby refid="classvrv_1_1_meter_sig_grp_1ad763670f0e860c41b57c3751d872dd52">Accept</reimplementedby>
         <reimplementedby refid="classvrv_1_1_m_rest_1a1e5e7df5c3ad4635c88e23280740dfc3">Accept</reimplementedby>
-        <reimplementedby refid="classvrv_1_1_m_rpt_1ab68ccc829de2491712098731ee631f1e">Accept</reimplementedby>
         <reimplementedby refid="classvrv_1_1_m_rpt2_1a5302ed27efc3e5d936f489a733366cff">Accept</reimplementedby>
+        <reimplementedby refid="classvrv_1_1_m_rpt_1ab68ccc829de2491712098731ee631f1e">Accept</reimplementedby>
         <reimplementedby refid="classvrv_1_1_m_space_1aba05c8698667f24f9753de29c03c3b4b">Accept</reimplementedby>
         <reimplementedby refid="classvrv_1_1_multi_rest_1ae4d635d9300c1a94669ecef175bbf737">Accept</reimplementedby>
         <reimplementedby refid="classvrv_1_1_multi_rpt_1aefe3647510eaa4eb9336edb852feb380">Accept</reimplementedby>
@@ -859,6 +908,8 @@
         <reimplementedby refid="classvrv_1_1_tab_grp_1af416f246bc763eadba2c8f1049823bd8">Accept</reimplementedby>
         <reimplementedby refid="classvrv_1_1_timestamp_attr_1a81ecec37a7962cb1c28e33b42277bf5d">Accept</reimplementedby>
         <reimplementedby refid="classvrv_1_1_tuplet_1a9e53a0231c7c51d0d698cb5f80d85580">Accept</reimplementedby>
+        <reimplementedby refid="classvrv_1_1_tuplet_bracket_1ab1be1e71ee28b9ce451b4afa2ea6cffd">Accept</reimplementedby>
+        <reimplementedby refid="classvrv_1_1_tuplet_num_1ac00ff3b54aca6367960fac25fe3e47af">Accept</reimplementedby>
         <reimplementedby refid="classvrv_1_1_verse_1a140da90b66e83dab9c0342a9f93de1de">Accept</reimplementedby>
         <reimplementedby refid="classvrv_1_1_volta_1a263bba3b2e7e9bddc228909db76163d8">Accept</reimplementedby>
         <param>
@@ -879,14 +930,15 @@
         <definition>FunctorCode vrv::LayerElement::Accept</definition>
         <argsstring>(ConstFunctor &amp;functor) const override</argsstring>
         <name>Accept</name>
+        <qualifiedname>vrv::LayerElement::Accept</qualifiedname>
         <reimplements refid="classvrv_1_1_object_1a159b4bb92475586050e3ffdb3a7d5459">Accept</reimplements>
         <reimplementedby refid="classvrv_1_1_ligature_1a6410b5e13bb351483d10212f1ead728c">Accept</reimplementedby>
         <reimplementedby refid="classvrv_1_1_mensur_1aee1c8d96793ff96407b40e21c365f74f">Accept</reimplementedby>
         <reimplementedby refid="classvrv_1_1_meter_sig_1a5554b1dc80e15a9f907734425219227e">Accept</reimplementedby>
         <reimplementedby refid="classvrv_1_1_meter_sig_grp_1a6d09093a48949419ae04cfe733f2534f">Accept</reimplementedby>
         <reimplementedby refid="classvrv_1_1_m_rest_1a5d1759a4e1b9d7b8bafaeeefb6ed61e2">Accept</reimplementedby>
-        <reimplementedby refid="classvrv_1_1_m_rpt_1a9f55c1d094595084a13f3e78e2caae60">Accept</reimplementedby>
         <reimplementedby refid="classvrv_1_1_m_rpt2_1a97ebff69546912cd9bb9922c6581986b">Accept</reimplementedby>
+        <reimplementedby refid="classvrv_1_1_m_rpt_1a9f55c1d094595084a13f3e78e2caae60">Accept</reimplementedby>
         <reimplementedby refid="classvrv_1_1_m_space_1a210d22f004b2959439bccc89e77c67dd">Accept</reimplementedby>
         <reimplementedby refid="classvrv_1_1_multi_rest_1aee9f016ee46b4550bc3aabf886d73c7e">Accept</reimplementedby>
         <reimplementedby refid="classvrv_1_1_multi_rpt_1a8b0558408e05d4e73ef248aa596cec74">Accept</reimplementedby>
@@ -905,6 +957,8 @@
         <reimplementedby refid="classvrv_1_1_tab_grp_1a1057a797ec16c46ec1aa0c661b5287ae">Accept</reimplementedby>
         <reimplementedby refid="classvrv_1_1_timestamp_attr_1a9499c3f29d112bf6b458d2f5ace3cb43">Accept</reimplementedby>
         <reimplementedby refid="classvrv_1_1_tuplet_1aafcb5860d3d8c8c8daa6144e2db1798e">Accept</reimplementedby>
+        <reimplementedby refid="classvrv_1_1_tuplet_bracket_1aad3748269eb428f43cf07ff9edd96dda">Accept</reimplementedby>
+        <reimplementedby refid="classvrv_1_1_tuplet_num_1a2918482cbf926ac5514bec64712cdf1a">Accept</reimplementedby>
         <reimplementedby refid="classvrv_1_1_verse_1a2f6365dc4154d10164971d6476d92075">Accept</reimplementedby>
         <reimplementedby refid="classvrv_1_1_volta_1a2a8c58df39928963109895a278624530">Accept</reimplementedby>
         <param>
@@ -924,14 +978,15 @@
         <definition>FunctorCode vrv::LayerElement::AcceptEnd</definition>
         <argsstring>(Functor &amp;functor) override</argsstring>
         <name>AcceptEnd</name>
+        <qualifiedname>vrv::LayerElement::AcceptEnd</qualifiedname>
         <reimplements refid="classvrv_1_1_object_1ad93bf90a3a3a2955970a5b4c05fde748">AcceptEnd</reimplements>
         <reimplementedby refid="classvrv_1_1_ligature_1a04300ccc31d2a7bea00251d674c89f5b">AcceptEnd</reimplementedby>
         <reimplementedby refid="classvrv_1_1_mensur_1ab7cf05a84d7d4f63781a7cc9fa9d1d74">AcceptEnd</reimplementedby>
         <reimplementedby refid="classvrv_1_1_meter_sig_1a7f22cff6921433f03b843507a22229b2">AcceptEnd</reimplementedby>
         <reimplementedby refid="classvrv_1_1_meter_sig_grp_1ae4030214d1a2aff40742c74e573c5038">AcceptEnd</reimplementedby>
         <reimplementedby refid="classvrv_1_1_m_rest_1a7f9d796e6ea727ca5fe4a8e23ee01586">AcceptEnd</reimplementedby>
-        <reimplementedby refid="classvrv_1_1_m_rpt_1a61f2066b78c4b639832d905490a3b5ff">AcceptEnd</reimplementedby>
         <reimplementedby refid="classvrv_1_1_m_rpt2_1a3b63b77c1a1bb09be5fb710740afc906">AcceptEnd</reimplementedby>
+        <reimplementedby refid="classvrv_1_1_m_rpt_1a61f2066b78c4b639832d905490a3b5ff">AcceptEnd</reimplementedby>
         <reimplementedby refid="classvrv_1_1_m_space_1a54527fe630049662b0df6467a582238e">AcceptEnd</reimplementedby>
         <reimplementedby refid="classvrv_1_1_multi_rest_1a57401ce502490b972fa75ec7b0d4b79a">AcceptEnd</reimplementedby>
         <reimplementedby refid="classvrv_1_1_multi_rpt_1a5c8e620e24bebb3a128398f49d292669">AcceptEnd</reimplementedby>
@@ -950,6 +1005,8 @@
         <reimplementedby refid="classvrv_1_1_tab_grp_1a11a40039475c143a5e510907c0b9aa09">AcceptEnd</reimplementedby>
         <reimplementedby refid="classvrv_1_1_timestamp_attr_1ab9646a275933f4e78875d65f03a741bb">AcceptEnd</reimplementedby>
         <reimplementedby refid="classvrv_1_1_tuplet_1a7ef9d88e42db59abffc537e3213709b9">AcceptEnd</reimplementedby>
+        <reimplementedby refid="classvrv_1_1_tuplet_bracket_1a7c82e2c86a1c245d79ba8bf74713b4ed">AcceptEnd</reimplementedby>
+        <reimplementedby refid="classvrv_1_1_tuplet_num_1a017cd7309576dcc6d17376062de4d948">AcceptEnd</reimplementedby>
         <reimplementedby refid="classvrv_1_1_verse_1ae8b57a86bf5f09a45f14dc3cba8b85bd">AcceptEnd</reimplementedby>
         <reimplementedby refid="classvrv_1_1_volta_1afa7a07143d7771d8f7d51110198172a9">AcceptEnd</reimplementedby>
         <param>
@@ -969,14 +1026,15 @@
         <definition>FunctorCode vrv::LayerElement::AcceptEnd</definition>
         <argsstring>(ConstFunctor &amp;functor) const override</argsstring>
         <name>AcceptEnd</name>
+        <qualifiedname>vrv::LayerElement::AcceptEnd</qualifiedname>
         <reimplements refid="classvrv_1_1_object_1a38c9de93620af8ace7f1832e387c22dc">AcceptEnd</reimplements>
         <reimplementedby refid="classvrv_1_1_ligature_1a354b925f48f7a728e1c85a0863990660">AcceptEnd</reimplementedby>
         <reimplementedby refid="classvrv_1_1_mensur_1a84c607a2363459125d8bdf9f6fe25108">AcceptEnd</reimplementedby>
         <reimplementedby refid="classvrv_1_1_meter_sig_1aab27f1226de7beceb71eccbf0aaa5124">AcceptEnd</reimplementedby>
         <reimplementedby refid="classvrv_1_1_meter_sig_grp_1ac44e7cd746b66d5bb01047b290fcc590">AcceptEnd</reimplementedby>
         <reimplementedby refid="classvrv_1_1_m_rest_1a78ba715cbe7b151689887867efd52e86">AcceptEnd</reimplementedby>
-        <reimplementedby refid="classvrv_1_1_m_rpt_1aec2e8ef07c841c5788853d8daa70a526">AcceptEnd</reimplementedby>
         <reimplementedby refid="classvrv_1_1_m_rpt2_1ae0d0f1826a91c3090385ba35d33f3d48">AcceptEnd</reimplementedby>
+        <reimplementedby refid="classvrv_1_1_m_rpt_1aec2e8ef07c841c5788853d8daa70a526">AcceptEnd</reimplementedby>
         <reimplementedby refid="classvrv_1_1_m_space_1ae52f6b82c27553f96703bbb25fc01d98">AcceptEnd</reimplementedby>
         <reimplementedby refid="classvrv_1_1_multi_rest_1a0661a2e197a3062379a726fb05a533a4">AcceptEnd</reimplementedby>
         <reimplementedby refid="classvrv_1_1_multi_rpt_1a53bd87d5762277396bddfd4f7630061a">AcceptEnd</reimplementedby>
@@ -995,6 +1053,8 @@
         <reimplementedby refid="classvrv_1_1_tab_grp_1acd4e6d6ff761f0563d1f352409712ced">AcceptEnd</reimplementedby>
         <reimplementedby refid="classvrv_1_1_timestamp_attr_1a1cb9dad1693fa2ed09835ca065fe5951">AcceptEnd</reimplementedby>
         <reimplementedby refid="classvrv_1_1_tuplet_1adbc9bdf36495b1fa729f45d05f4a2dfa">AcceptEnd</reimplementedby>
+        <reimplementedby refid="classvrv_1_1_tuplet_bracket_1ad1e82997c96d145f57a556fcb412527b">AcceptEnd</reimplementedby>
+        <reimplementedby refid="classvrv_1_1_tuplet_num_1a6ef0ef97218ff9bc897fcdbf2d131e41">AcceptEnd</reimplementedby>
         <reimplementedby refid="classvrv_1_1_verse_1a9cf11a5ef7cb1106a67c9b31ab962dee">AcceptEnd</reimplementedby>
         <reimplementedby refid="classvrv_1_1_volta_1ab31f03f625bc279c32e8cab374f4759d">AcceptEnd</reimplementedby>
         <param>
@@ -1009,13 +1069,14 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" line="338" column="17"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-attrib">
+    </sectiondef>
+    <sectiondef kind="public-attrib">
       <memberdef kind="variable" id="classvrv_1_1_layer_element_1a8826af23d498e796f12c455bb425d487" prot="public" static="no" mutable="no">
         <type>int</type>
         <definition>int vrv::LayerElement::m_drawingFacsX</definition>
         <argsstring></argsstring>
         <name>m_drawingFacsX</name>
+        <qualifiedname>vrv::LayerElement::m_drawingFacsX</qualifiedname>
         <briefdescription>
 <para>Absolute position X. </para>
         </briefdescription>
@@ -1031,6 +1092,7 @@
         <definition>int vrv::LayerElement::m_drawingFacsY</definition>
         <argsstring></argsstring>
         <name>m_drawingFacsY</name>
+        <qualifiedname>vrv::LayerElement::m_drawingFacsY</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1044,6 +1106,7 @@
         <definition>Staff* vrv::LayerElement::m_crossStaff</definition>
         <argsstring></argsstring>
         <name>m_crossStaff</name>
+        <qualifiedname>vrv::LayerElement::m_crossStaff</qualifiedname>
         <briefdescription>
 <para>This stores a pointer to the cross-staff (if any) and the appropriate layer See <ref refid="classvrv_1_1_prepare_cross_staff_functor" kindref="compound">PrepareCrossStaffFunctor</ref>. </para>
         </briefdescription>
@@ -1058,6 +1121,7 @@
         <definition>Layer* vrv::LayerElement::m_crossLayer</definition>
         <argsstring></argsstring>
         <name>m_crossLayer</name>
+        <qualifiedname>vrv::LayerElement::m_crossLayer</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1066,13 +1130,14 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" line="395" column="11" bodyfile="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" bodystart="395" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="protected-attrib">
+    </sectiondef>
+    <sectiondef kind="protected-attrib">
       <memberdef kind="variable" id="classvrv_1_1_layer_element_1aad5569b5dbc43a1fcfba069c58e18ada" prot="protected" static="no" mutable="no">
         <type><ref refid="classvrv_1_1_alignment" kindref="compound">Alignment</ref> *</type>
         <definition>Alignment* vrv::LayerElement::m_alignment</definition>
         <argsstring></argsstring>
         <name>m_alignment</name>
+        <qualifiedname>vrv::LayerElement::m_alignment</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1086,6 +1151,7 @@
         <definition>Alignment* vrv::LayerElement::m_graceAlignment</definition>
         <argsstring></argsstring>
         <name>m_graceAlignment</name>
+        <qualifiedname>vrv::LayerElement::m_graceAlignment</qualifiedname>
         <briefdescription>
 <para>An alignment for grace notes. </para>
         </briefdescription>
@@ -1100,6 +1166,7 @@
         <definition>int vrv::LayerElement::m_drawingYRel</definition>
         <argsstring></argsstring>
         <name>m_drawingYRel</name>
+        <qualifiedname>vrv::LayerElement::m_drawingYRel</qualifiedname>
         <briefdescription>
 <para>The Y drawing relative position of the object. </para>
         </briefdescription>
@@ -1115,6 +1182,7 @@
         <definition>int vrv::LayerElement::m_cachedYRel</definition>
         <argsstring></argsstring>
         <name>m_cachedYRel</name>
+        <qualifiedname>vrv::LayerElement::m_cachedYRel</qualifiedname>
         <briefdescription>
 <para>The cached value for m_drawingYRel for caching horizontal layout. </para>
         </briefdescription>
@@ -1129,6 +1197,7 @@
         <definition>int vrv::LayerElement::m_drawingXRel</definition>
         <argsstring></argsstring>
         <name>m_drawingXRel</name>
+        <qualifiedname>vrv::LayerElement::m_drawingXRel</qualifiedname>
         <briefdescription>
 <para>The X drawing relative position of the object. </para>
         </briefdescription>
@@ -1144,6 +1213,7 @@
         <definition>int vrv::LayerElement::m_cachedXRel</definition>
         <argsstring></argsstring>
         <name>m_cachedXRel</name>
+        <qualifiedname>vrv::LayerElement::m_cachedXRel</qualifiedname>
         <briefdescription>
 <para>The cached value for m_drawingXRel for caching horizontal layout. </para>
         </briefdescription>
@@ -1158,6 +1228,7 @@
         <definition>bool vrv::LayerElement::m_drawingCueSize</definition>
         <argsstring></argsstring>
         <name>m_drawingCueSize</name>
+        <qualifiedname>vrv::LayerElement::m_drawingCueSize</qualifiedname>
         <briefdescription>
 <para>The cached drawing cue size set by <ref refid="classvrv_1_1_prepare_cue_size_functor" kindref="compound">PrepareCueSizeFunctor</ref>. </para>
         </briefdescription>
@@ -1167,13 +1238,14 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" line="430" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" bodystart="430" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-attrib">
+    </sectiondef>
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classvrv_1_1_layer_element_1a07b8fc28436b001ee372fb970829aa06" prot="private" static="no" mutable="no">
         <type>ElementScoreDefRole</type>
         <definition>ElementScoreDefRole vrv::LayerElement::m_scoreDefRole</definition>
         <argsstring></argsstring>
         <name>m_scoreDefRole</name>
+        <qualifiedname>vrv::LayerElement::m_scoreDefRole</qualifiedname>
         <briefdescription>
 <para>Indicates whether it is a <ref refid="classvrv_1_1_score_def" kindref="compound">ScoreDef</ref> or <ref refid="classvrv_1_1_staff_def" kindref="compound">StaffDef</ref> attribute. </para>
         </briefdescription>
@@ -1188,6 +1260,7 @@
         <definition>int vrv::LayerElement::m_alignmentLayerN</definition>
         <argsstring></argsstring>
         <name>m_alignmentLayerN</name>
+        <qualifiedname>vrv::LayerElement::m_alignmentLayerN</qualifiedname>
         <briefdescription>
 <para>The cached alignment layer <linebreak/>
 . </para>
@@ -1204,6 +1277,7 @@
         <definition>bool vrv::LayerElement::m_isInBeamspan</definition>
         <argsstring></argsstring>
         <name>m_isInBeamspan</name>
+        <qualifiedname>vrv::LayerElement::m_isInBeamspan</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1212,13 +1286,14 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" line="445" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" bodystart="445" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classvrv_1_1_layer_element_1a0ed3a40420a298b9cea1d354bbbd1f9d" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::LayerElement::CloneReset</definition>
         <argsstring>() override</argsstring>
         <name>CloneReset</name>
+        <qualifiedname>vrv::LayerElement::CloneReset</qualifiedname>
         <reimplements refid="classvrv_1_1_object_1a2a1c4d0ed1a15f33637b03670c9aa98f">CloneReset</reimplements>
         <reimplementedby refid="classvrv_1_1_note_1a25b60cc49f2f7de9c0e9544fc352a8a3">CloneReset</reimplementedby>
         <briefdescription>
@@ -1235,6 +1310,7 @@
         <definition>virtual bool vrv::LayerElement::HasToBeAligned</definition>
         <argsstring>() const</argsstring>
         <name>HasToBeAligned</name>
+        <qualifiedname>vrv::LayerElement::HasToBeAligned</qualifiedname>
         <reimplementedby refid="classvrv_1_1_accid_1a540367368be706aabb5722e8933e3fdc">HasToBeAligned</reimplementedby>
         <reimplementedby refid="classvrv_1_1_artic_1ad2b79005c4219c56132710a33c63797c">HasToBeAligned</reimplementedby>
         <reimplementedby refid="classvrv_1_1_bar_line_1a2af2b9313add7bd2c7ff82f4a026fcdb">HasToBeAligned</reimplementedby>
@@ -1245,8 +1321,8 @@
         <reimplementedby refid="classvrv_1_1_div_line_1aa2b7fb3fb064b28f009d790230c05e2c">HasToBeAligned</reimplementedby>
         <reimplementedby refid="classvrv_1_1_dot_1aed33dfbb9942927d9e935d656533c88b">HasToBeAligned</reimplementedby>
         <reimplementedby refid="classvrv_1_1_dots_1a7ba067927d52b9f931ff1d9c885f63d2">HasToBeAligned</reimplementedby>
-        <reimplementedby refid="classvrv_1_1_flag_1abe0be0e6bd36433fcb1ff6d29ebbc78f">HasToBeAligned</reimplementedby>
         <reimplementedby refid="classvrv_1_1_episema_1a0b82d3768e5c16de90325fa032c6ebc0">HasToBeAligned</reimplementedby>
+        <reimplementedby refid="classvrv_1_1_flag_1abe0be0e6bd36433fcb1ff6d29ebbc78f">HasToBeAligned</reimplementedby>
         <reimplementedby refid="classvrv_1_1_halfm_rpt_1a0dac55fb1d92bc2628c3a0ac6700aa1d">HasToBeAligned</reimplementedby>
         <reimplementedby refid="classvrv_1_1_key_sig_1aeb3ee65a123ae63db5bf5c92d1ad4d46">HasToBeAligned</reimplementedby>
         <reimplementedby refid="classvrv_1_1_ligature_1a15f9a61e96129d0a6b8009ee9df62bad">HasToBeAligned</reimplementedby>
@@ -1276,6 +1352,7 @@
         <definition>virtual bool vrv::LayerElement::IsScoreDefElement</definition>
         <argsstring>() const</argsstring>
         <name>IsScoreDefElement</name>
+        <qualifiedname>vrv::LayerElement::IsScoreDefElement</qualifiedname>
         <reimplementedby refid="classvrv_1_1_clef_1ac3d9be304c4eaf15f129a55771cbc30f">IsScoreDefElement</reimplementedby>
         <reimplementedby refid="classvrv_1_1_key_sig_1a96e2e5cd2d46c34128359086e75ee16d">IsScoreDefElement</reimplementedby>
         <reimplementedby refid="classvrv_1_1_mensur_1aaece553366c9649d2838bc3e037ef1a8">IsScoreDefElement</reimplementedby>
@@ -1295,6 +1372,7 @@
         <definition>virtual bool vrv::LayerElement::IsRelativeToStaff</definition>
         <argsstring>() const</argsstring>
         <name>IsRelativeToStaff</name>
+        <qualifiedname>vrv::LayerElement::IsRelativeToStaff</qualifiedname>
         <reimplementedby refid="classvrv_1_1_accid_1ae2550b09c4f89c0b902b8e81130a8df0">IsRelativeToStaff</reimplementedby>
         <reimplementedby refid="classvrv_1_1_artic_1a7d98b5d8964b7b768cc3627b0860c276">IsRelativeToStaff</reimplementedby>
         <reimplementedby refid="classvrv_1_1_syl_1a6550dbe83c89d4e5091a99471ded5428">IsRelativeToStaff</reimplementedby>
@@ -1313,6 +1391,7 @@
         <definition>int vrv::LayerElement::GetOriginalLayerN</definition>
         <argsstring>() const</argsstring>
         <name>GetOriginalLayerN</name>
+        <qualifiedname>vrv::LayerElement::GetOriginalLayerN</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1329,6 +1408,7 @@
         <definition>void vrv::LayerElement::CenterDrawingX</definition>
         <argsstring>()</argsstring>
         <name>CenterDrawingX</name>
+        <qualifiedname>vrv::LayerElement::CenterDrawingX</qualifiedname>
         <briefdescription>
 <para>Adjust the m_drawingYRel for the element to be centered on the inner content of the measure. </para>
         </briefdescription>
@@ -1343,6 +1423,7 @@
         <definition>int vrv::LayerElement::GetDrawingTop</definition>
         <argsstring>(const Doc *doc, int staffSize, bool withArtic=true, ArticType articType=ARTIC_INSIDE) const</argsstring>
         <name>GetDrawingTop</name>
+        <qualifiedname>vrv::LayerElement::GetDrawingTop</qualifiedname>
         <param>
           <type>const <ref refid="classvrv_1_1_doc" kindref="compound">Doc</ref> *</type>
           <declname>doc</declname>
@@ -1376,6 +1457,7 @@
         <definition>int vrv::LayerElement::GetDrawingBottom</definition>
         <argsstring>(const Doc *doc, int staffSize, bool withArtic=true, ArticType articType=ARTIC_INSIDE) const</argsstring>
         <name>GetDrawingBottom</name>
+        <qualifiedname>vrv::LayerElement::GetDrawingBottom</qualifiedname>
         <param>
           <type>const <ref refid="classvrv_1_1_doc" kindref="compound">Doc</ref> *</type>
           <declname>doc</declname>
@@ -1407,6 +1489,7 @@
         <definition>int vrv::LayerElement::GetDrawingRadius</definition>
         <argsstring>(const Doc *doc, bool isInLigature=false) const</argsstring>
         <name>GetDrawingRadius</name>
+        <qualifiedname>vrv::LayerElement::GetDrawingRadius</qualifiedname>
         <param>
           <type>const <ref refid="classvrv_1_1_doc" kindref="compound">Doc</ref> *</type>
           <declname>doc</declname>
@@ -1430,6 +1513,7 @@
         <definition>data_STAFFREL_basic vrv::LayerElement::GetCrossStaffRel</definition>
         <argsstring>() const</argsstring>
         <name>GetCrossStaffRel</name>
+        <qualifiedname>vrv::LayerElement::GetCrossStaffRel</qualifiedname>
         <briefdescription>
 <para>Retrieve the direction of a cross-staff situation. </para>
         </briefdescription>
@@ -1444,6 +1528,7 @@
         <definition>void vrv::LayerElement::GetOverflowStaffAlignments</definition>
         <argsstring>(StaffAlignment *&amp;above, StaffAlignment *&amp;below)</argsstring>
         <name>GetOverflowStaffAlignments</name>
+        <qualifiedname>vrv::LayerElement::GetOverflowStaffAlignments</qualifiedname>
         <param>
           <type><ref refid="classvrv_1_1_staff_alignment" kindref="compound">StaffAlignment</ref> *&amp;</type>
           <declname>above</declname>
@@ -1467,6 +1552,7 @@
         <definition>Fraction vrv::LayerElement::GetAlignmentDuration</definition>
         <argsstring>(const AlignMeterParams &amp;params, bool notGraceOnly=true, data_NOTATIONTYPE notationType=NOTATIONTYPE_cmn) const</argsstring>
         <name>GetAlignmentDuration</name>
+        <qualifiedname>vrv::LayerElement::GetAlignmentDuration</qualifiedname>
         <param>
           <type>const <ref refid="structvrv_1_1_align_meter_params" kindref="compound">AlignMeterParams</ref> &amp;</type>
           <declname>params</declname>
@@ -1495,6 +1581,7 @@
         <definition>Fraction vrv::LayerElement::GetAlignmentDuration</definition>
         <argsstring>(bool notGraceOnly=true, data_NOTATIONTYPE notationType=NOTATIONTYPE_cmn) const</argsstring>
         <name>GetAlignmentDuration</name>
+        <qualifiedname>vrv::LayerElement::GetAlignmentDuration</qualifiedname>
         <param>
           <type>bool</type>
           <declname>notGraceOnly</declname>
@@ -1520,6 +1607,7 @@
         <definition>Fraction vrv::LayerElement::GetSameAsContentAlignmentDuration</definition>
         <argsstring>(const AlignMeterParams &amp;params, bool notGraceOnly=true, data_NOTATIONTYPE notationType=NOTATIONTYPE_cmn) const</argsstring>
         <name>GetSameAsContentAlignmentDuration</name>
+        <qualifiedname>vrv::LayerElement::GetSameAsContentAlignmentDuration</qualifiedname>
         <param>
           <type>const <ref refid="structvrv_1_1_align_meter_params" kindref="compound">AlignMeterParams</ref> &amp;</type>
           <declname>params</declname>
@@ -1549,6 +1637,7 @@
         <definition>Fraction vrv::LayerElement::GetContentAlignmentDuration</definition>
         <argsstring>(const AlignMeterParams &amp;params, bool notGraceOnly=true, data_NOTATIONTYPE notationType=NOTATIONTYPE_cmn) const</argsstring>
         <name>GetContentAlignmentDuration</name>
+        <qualifiedname>vrv::LayerElement::GetContentAlignmentDuration</qualifiedname>
         <param>
           <type>const <ref refid="structvrv_1_1_align_meter_params" kindref="compound">AlignMeterParams</ref> &amp;</type>
           <declname>params</declname>
@@ -1576,6 +1665,7 @@
         <definition>Fraction vrv::LayerElement::GetContentAlignmentDuration</definition>
         <argsstring>(bool notGraceOnly=true, data_NOTATIONTYPE notationType=NOTATIONTYPE_cmn) const</argsstring>
         <name>GetContentAlignmentDuration</name>
+        <qualifiedname>vrv::LayerElement::GetContentAlignmentDuration</qualifiedname>
         <param>
           <type>bool</type>
           <declname>notGraceOnly</declname>
@@ -1599,6 +1689,7 @@
         <definition>bool vrv::LayerElement::GenerateZoneBounds</definition>
         <argsstring>(int *ulx, int *uly, int *lrx, int *lry) const</argsstring>
         <name>GenerateZoneBounds</name>
+        <qualifiedname>vrv::LayerElement::GenerateZoneBounds</qualifiedname>
         <param>
           <type>int *</type>
           <declname>ulx</declname>
@@ -1630,13 +1721,14 @@
         <definition>virtual int vrv::LayerElement::AdjustOverlappingLayers</definition>
         <argsstring>(const Doc *doc, const std::vector&lt; LayerElement * &gt; &amp;otherElements, bool areDotsAdjusted, bool &amp;isUnison, bool &amp;stemSameAs)</argsstring>
         <name>AdjustOverlappingLayers</name>
+        <qualifiedname>vrv::LayerElement::AdjustOverlappingLayers</qualifiedname>
         <reimplementedby refid="classvrv_1_1_chord_1acac180ce66c91c94dd417979b36c7cb5">AdjustOverlappingLayers</reimplementedby>
         <param>
           <type>const <ref refid="classvrv_1_1_doc" kindref="compound">Doc</ref> *</type>
           <declname>doc</declname>
         </param>
         <param>
-          <type>const std::vector&lt; <ref refid="classvrv_1_1_layer_element" kindref="compound">LayerElement</ref> * &gt; &amp;</type>
+          <type>const std::vector&lt; LayerElement * &gt; &amp;</type>
           <declname>otherElements</declname>
         </param>
         <param>
@@ -1661,17 +1753,18 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" line="296" column="17"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_layer_element_1a55718065d5951c44917fd1072df649df" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_layer_element_1a34faa1bc3581defe2364e18d1b745283" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>std::pair&lt; int, bool &gt;</type>
-        <definition>std::pair&lt;int, bool&gt; vrv::LayerElement::CalcElementHorizontalOverlap</definition>
+        <definition>std::pair&lt; int, bool &gt; vrv::LayerElement::CalcElementHorizontalOverlap</definition>
         <argsstring>(const Doc *doc, const std::vector&lt; LayerElement * &gt; &amp;otherElements, bool areDotsAdjusted, bool isChordElement, bool isLowerElement=false, bool unison=true)</argsstring>
         <name>CalcElementHorizontalOverlap</name>
+        <qualifiedname>vrv::LayerElement::CalcElementHorizontalOverlap</qualifiedname>
         <param>
           <type>const <ref refid="classvrv_1_1_doc" kindref="compound">Doc</ref> *</type>
           <declname>doc</declname>
         </param>
         <param>
-          <type>const std::vector&lt; <ref refid="classvrv_1_1_layer_element" kindref="compound">LayerElement</ref> * &gt; &amp;</type>
+          <type>const std::vector&lt; LayerElement * &gt; &amp;</type>
           <declname>otherElements</declname>
         </param>
         <param>
@@ -1707,10 +1800,11 @@
         <definition>virtual data_STEMMODIFIER vrv::LayerElement::GetDrawingStemMod</definition>
         <argsstring>() const</argsstring>
         <name>GetDrawingStemMod</name>
+        <qualifiedname>vrv::LayerElement::GetDrawingStemMod</qualifiedname>
         <reimplementedby refid="classvrv_1_1_b_trem_1ad98bfea5ea3ea48ed6172f22a3f60d0d">GetDrawingStemMod</reimplementedby>
         <reimplementedby refid="classvrv_1_1_stem_1aeffd024bc792bb416e6bb0f8d77bb157">GetDrawingStemMod</reimplementedby>
         <briefdescription>
-<para>Get the stem mod for the element (if any) </para>
+<para>Get the stem mod for the element (if any). </para>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
@@ -1723,6 +1817,7 @@
         <definition>virtual bool vrv::LayerElement::HasCrossStaff</definition>
         <argsstring>() const</argsstring>
         <name>HasCrossStaff</name>
+        <qualifiedname>vrv::LayerElement::HasCrossStaff</qualifiedname>
         <reimplementedby refid="classvrv_1_1_chord_1a10b9babfd1099c156e19a49ffc7eaaec">HasCrossStaff</reimplementedby>
         <briefdescription>
 <para>Return true if cross-staff is set. </para>
@@ -1738,6 +1833,7 @@
         <definition>char32_t vrv::LayerElement::StemModToGlyph</definition>
         <argsstring>(data_STEMMODIFIER stemMod) const</argsstring>
         <name>StemModToGlyph</name>
+        <qualifiedname>vrv::LayerElement::StemModToGlyph</qualifiedname>
         <param>
           <type>data_STEMMODIFIER</type>
           <declname>stemMod</declname>
@@ -1756,6 +1852,7 @@
         <definition>MapOfDotLocs vrv::LayerElement::CalcOptimalDotLocations</definition>
         <argsstring>()</argsstring>
         <name>CalcOptimalDotLocations</name>
+        <qualifiedname>vrv::LayerElement::CalcOptimalDotLocations</qualifiedname>
         <briefdescription>
 <para>Calculate the optimal dot location for a note or chord Takes two layers into account in order to avoid collisions of dots between corresponding notes/chords. </para>
         </briefdescription>
@@ -1765,13 +1862,14 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" line="325" column="18"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="protected-func">
-      <memberdef kind="function" id="classvrv_1_1_layer_element_1a998044536a4b57baf739bfbe7db67af8" prot="protected" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+    </sectiondef>
+    <sectiondef kind="protected-func">
+      <memberdef kind="function" id="classvrv_1_1_layer_element_1aca5e4e48f69e4dbf253539c01e7a84b3" prot="protected" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>std::vector&lt; int &gt;</type>
-        <definition>std::vector&lt;int&gt; vrv::LayerElement::GetElementsInUnison</definition>
+        <definition>std::vector&lt; int &gt; vrv::LayerElement::GetElementsInUnison</definition>
         <argsstring>(const std::set&lt; int &gt; &amp;firstChord, const std::set&lt; int &gt; &amp;secondChord, data_STEMDIRECTION stemDirection) const</argsstring>
         <name>GetElementsInUnison</name>
+        <qualifiedname>vrv::LayerElement::GetElementsInUnison</qualifiedname>
         <param>
           <type>const std::set&lt; int &gt; &amp;</type>
           <declname>firstChord</declname>
@@ -1799,6 +1897,7 @@
         <definition>virtual MapOfNoteLocs vrv::LayerElement::CalcNoteLocations</definition>
         <argsstring>(NotePredicate=NULL) const</argsstring>
         <name>CalcNoteLocations</name>
+        <qualifiedname>vrv::LayerElement::CalcNoteLocations</qualifiedname>
         <reimplementedby refid="classvrv_1_1_chord_1a8f1440b120a8392270da3ef687352918">CalcNoteLocations</reimplementedby>
         <reimplementedby refid="classvrv_1_1_note_1a82d1612019d3e768f54337c985a82bd9">CalcNoteLocations</reimplementedby>
         <param>
@@ -1820,6 +1919,7 @@
         <definition>virtual MapOfDotLocs vrv::LayerElement::CalcDotLocations</definition>
         <argsstring>(int, bool) const</argsstring>
         <name>CalcDotLocations</name>
+        <qualifiedname>vrv::LayerElement::CalcDotLocations</qualifiedname>
         <reimplementedby refid="classvrv_1_1_chord_1a10afab13db85219fed35984a84954c3e">CalcDotLocations</reimplementedby>
         <reimplementedby refid="classvrv_1_1_note_1a19e1747b8c15b47581048795066212aa">CalcDotLocations</reimplementedby>
         <param>
@@ -1838,13 +1938,14 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" line="361" column="26" bodyfile="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" bodystart="361" bodyend="361"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="protected-static-func">
+    </sectiondef>
+    <sectiondef kind="protected-static-func">
       <memberdef kind="function" id="classvrv_1_1_layer_element_1ae0a0dd99fec2746b5759e15252ab4b4e" prot="protected" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>int</type>
         <definition>static int vrv::LayerElement::GetDotCount</definition>
         <argsstring>(const MapOfDotLocs &amp;dotLocations)</argsstring>
         <name>GetDotCount</name>
+        <qualifiedname>vrv::LayerElement::GetDotCount</qualifiedname>
         <param>
           <type>const MapOfDotLocs &amp;</type>
           <declname>dotLocations</declname>
@@ -1863,6 +1964,7 @@
         <definition>static int vrv::LayerElement::GetCollisionCount</definition>
         <argsstring>(const MapOfDotLocs &amp;dotLocs1, const MapOfDotLocs &amp;dotLocs2)</argsstring>
         <name>GetCollisionCount</name>
+        <qualifiedname>vrv::LayerElement::GetCollisionCount</qualifiedname>
         <param>
           <type>const MapOfDotLocs &amp;</type>
           <declname>dotLocs1</declname>
@@ -1880,13 +1982,14 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" line="376" column="16"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-func">
+    </sectiondef>
+    <sectiondef kind="private-func">
       <memberdef kind="function" id="classvrv_1_1_layer_element_1acc78e35c1b203852a48876e3fb1996f1" prot="private" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>int</type>
         <definition>int vrv::LayerElement::GetDrawingArticulationTopOrBottom</definition>
         <argsstring>(data_STAFFREL place, ArticType type) const</argsstring>
         <name>GetDrawingArticulationTopOrBottom</name>
+        <qualifiedname>vrv::LayerElement::GetDrawingArticulationTopOrBottom</qualifiedname>
         <param>
           <type>data_STAFFREL</type>
           <declname>place</declname>
@@ -1908,6 +2011,7 @@
         <definition>void vrv::LayerElement::GetChordOverflow</definition>
         <argsstring>(StaffAlignment *&amp;above, StaffAlignment *&amp;below, int staffN)</argsstring>
         <name>GetChordOverflow</name>
+        <qualifiedname>vrv::LayerElement::GetChordOverflow</qualifiedname>
         <param>
           <type><ref refid="classvrv_1_1_staff_alignment" kindref="compound">StaffAlignment</ref> *&amp;</type>
           <declname>above</declname>
@@ -1929,7 +2033,7 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" line="384" column="10"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>This class is a base class for the <ref refid="classvrv_1_1_layer" kindref="compound">Layer</ref> (&lt;layer&gt;) content. </para>
     </briefdescription>
@@ -1937,6 +2041,169 @@
 <para>It is not an abstract class but should not be instantiated directly. </para>
     </detaileddescription>
     <inheritancegraph>
+      <node id="9">
+        <label>AttCoordX1</label>
+      </node>
+      <node id="6">
+        <label>AttFacsimile</label>
+      </node>
+      <node id="10">
+        <label>AttLabelled</label>
+      </node>
+      <node id="8">
+        <label>AttLinking</label>
+      </node>
+      <node id="11">
+        <label>AttTyped</label>
+      </node>
+      <node id="12">
+        <label>vrv::Accid</label>
+        <link refid="classvrv_1_1_accid"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="13">
+        <label>vrv::Artic</label>
+        <link refid="classvrv_1_1_artic"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="14">
+        <label>vrv::BTrem</label>
+        <link refid="classvrv_1_1_b_trem"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="15">
+        <label>vrv::BarLine</label>
+        <link refid="classvrv_1_1_bar_line"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="16">
+        <label>vrv::Beam</label>
+        <link refid="classvrv_1_1_beam"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="17">
+        <label>vrv::BeatRpt</label>
+        <link refid="classvrv_1_1_beat_rpt"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>vrv::BoundingBox</label>
+        <link refid="classvrv_1_1_bounding_box"/>
+      </node>
+      <node id="18">
+        <label>vrv::Chord</label>
+        <link refid="classvrv_1_1_chord"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="19">
+        <label>vrv::Clef</label>
+        <link refid="classvrv_1_1_clef"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="50">
+        <label>vrv::Cursor</label>
+        <link refid="classvrv_1_1_cursor"/>
+        <childnode refid="49" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="20">
+        <label>vrv::Custos</label>
+        <link refid="classvrv_1_1_custos"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="21">
+        <label>vrv::DivLine</label>
+        <link refid="classvrv_1_1_div_line"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="22">
+        <label>vrv::DivLineAttr</label>
+        <link refid="classvrv_1_1_div_line_attr"/>
+        <childnode refid="21" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="23">
+        <label>vrv::Dot</label>
+        <link refid="classvrv_1_1_dot"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="24">
+        <label>vrv::Dots</label>
+        <link refid="classvrv_1_1_dots"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="25">
+        <label>vrv::Episema</label>
+        <link refid="classvrv_1_1_episema"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="26">
+        <label>vrv::FTrem</label>
+        <link refid="classvrv_1_1_f_trem"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>vrv::FacsimileInterface</label>
+        <link refid="classvrv_1_1_facsimile_interface"/>
+        <childnode refid="5" relation="public-inheritance">
+        </childnode>
+        <childnode refid="6" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="27">
+        <label>vrv::Flag</label>
+        <link refid="classvrv_1_1_flag"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="28">
+        <label>vrv::GenericLayerElement</label>
+        <link refid="classvrv_1_1_generic_layer_element"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="29">
+        <label>vrv::GraceGrp</label>
+        <link refid="classvrv_1_1_grace_grp"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="30">
+        <label>vrv::HalfmRpt</label>
+        <link refid="classvrv_1_1_halfm_rpt"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>vrv::Interface</label>
+        <link refid="classvrv_1_1_interface"/>
+      </node>
+      <node id="31">
+        <label>vrv::KeyAccid</label>
+        <link refid="classvrv_1_1_key_accid"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="32">
+        <label>vrv::KeySig</label>
+        <link refid="classvrv_1_1_key_sig"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
       <node id="1">
         <label>vrv::LayerElement</label>
         <link refid="classvrv_1_1_layer_element"/>
@@ -1953,6 +2220,12 @@
         <childnode refid="11" relation="public-inheritance">
         </childnode>
       </node>
+      <node id="33">
+        <label>vrv::Ligature</label>
+        <link refid="classvrv_1_1_ligature"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
       <node id="7">
         <label>vrv::LinkingInterface</label>
         <link refid="classvrv_1_1_linking_interface"/>
@@ -1961,355 +2234,9 @@
         <childnode refid="8" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="52">
-        <label>vrv::Plica</label>
-        <link refid="classvrv_1_1_plica"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="23">
-        <label>vrv::Dot</label>
-        <link refid="classvrv_1_1_dot"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="19">
-        <label>vrv::Clef</label>
-        <link refid="classvrv_1_1_clef"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="27">
-        <label>vrv::Flag</label>
-        <link refid="classvrv_1_1_flag"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="65">
-        <label>vrv::TupletBracket</label>
-        <link refid="classvrv_1_1_tuplet_bracket"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="38">
-        <label>vrv::MRest</label>
-        <link refid="classvrv_1_1_m_rest"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="54">
-        <label>vrv::Quilisma</label>
-        <link refid="classvrv_1_1_quilisma"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="14">
-        <label>vrv::BTrem</label>
-        <link refid="classvrv_1_1_b_trem"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="63">
-        <label>vrv::TimestampAttr</label>
-        <link refid="classvrv_1_1_timestamp_attr"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="20">
-        <label>vrv::Custos</label>
-        <link refid="classvrv_1_1_custos"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="29">
-        <label>vrv::GraceGrp</label>
-        <link refid="classvrv_1_1_grace_grp"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="11">
-        <label>AttTyped</label>
-      </node>
-      <node id="50">
-        <label>vrv::Cursor</label>
-        <link refid="classvrv_1_1_cursor"/>
-        <childnode refid="49" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="3">
-        <label>vrv::BoundingBox</label>
-        <link refid="classvrv_1_1_bounding_box"/>
-      </node>
-      <node id="21">
-        <label>vrv::DivLine</label>
-        <link refid="classvrv_1_1_div_line"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="37">
-        <label>vrv::Verse</label>
-        <link refid="classvrv_1_1_verse"/>
-        <childnode refid="35" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="61">
-        <label>vrv::TabDurSym</label>
-        <link refid="classvrv_1_1_tab_dur_sym"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="32">
-        <label>vrv::KeySig</label>
-        <link refid="classvrv_1_1_key_sig"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="67">
-        <label>vrv::Volta</label>
-        <link refid="classvrv_1_1_volta"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="5">
-        <label>vrv::Interface</label>
-        <link refid="classvrv_1_1_interface"/>
-      </node>
-      <node id="36">
-        <label>vrv::Refrain</label>
-        <link refid="classvrv_1_1_refrain"/>
-        <childnode refid="35" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="43">
-        <label>vrv::MeterSig</label>
-        <link refid="classvrv_1_1_meter_sig"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="51">
-        <label>vrv::Oriscus</label>
-        <link refid="classvrv_1_1_oriscus"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="30">
-        <label>vrv::HalfmRpt</label>
-        <link refid="classvrv_1_1_halfm_rpt"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="56">
-        <label>vrv::Space</label>
-        <link refid="classvrv_1_1_space"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="33">
-        <label>vrv::Ligature</label>
-        <link refid="classvrv_1_1_ligature"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="58">
-        <label>vrv::Strophicus</label>
-        <link refid="classvrv_1_1_strophicus"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="66">
-        <label>vrv::TupletNum</label>
-        <link refid="classvrv_1_1_tuplet_num"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="49">
-        <label>vrv::Note</label>
-        <link refid="classvrv_1_1_note"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="4">
-        <label>vrv::FacsimileInterface</label>
-        <link refid="classvrv_1_1_facsimile_interface"/>
-        <childnode refid="5" relation="public-inheritance">
-        </childnode>
-        <childnode refid="6" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="15">
-        <label>vrv::BarLine</label>
-        <link refid="classvrv_1_1_bar_line"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="53">
-        <label>vrv::Proport</label>
-        <link refid="classvrv_1_1_proport"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="25">
-        <label>vrv::Episema</label>
-        <link refid="classvrv_1_1_episema"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="9">
-        <label>AttCoordX1</label>
-      </node>
-      <node id="55">
-        <label>vrv::Rest</label>
-        <link refid="classvrv_1_1_rest"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="40">
-        <label>vrv::MRpt2</label>
-        <link refid="classvrv_1_1_m_rpt2"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="42">
-        <label>vrv::Mensur</label>
-        <link refid="classvrv_1_1_mensur"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="48">
-        <label>vrv::Neume</label>
-        <link refid="classvrv_1_1_neume"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="44">
-        <label>vrv::MeterSigGrp</label>
-        <link refid="classvrv_1_1_meter_sig_grp"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="28">
-        <label>vrv::GenericLayerElement</label>
-        <link refid="classvrv_1_1_generic_layer_element"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="26">
-        <label>vrv::FTrem</label>
-        <link refid="classvrv_1_1_f_trem"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="47">
-        <label>vrv::Nc</label>
-        <link refid="classvrv_1_1_nc"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="45">
-        <label>vrv::MultiRest</label>
-        <link refid="classvrv_1_1_multi_rest"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="62">
-        <label>vrv::TabGrp</label>
-        <link refid="classvrv_1_1_tab_grp"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="8">
-        <label>AttLinking</label>
-      </node>
-      <node id="6">
-        <label>AttFacsimile</label>
-      </node>
-      <node id="31">
-        <label>vrv::KeyAccid</label>
-        <link refid="classvrv_1_1_key_accid"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="22">
-        <label>vrv::DivLineAttr</label>
-        <link refid="classvrv_1_1_div_line_attr"/>
-        <childnode refid="21" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="60">
-        <label>vrv::Syllable</label>
-        <link refid="classvrv_1_1_syllable"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="59">
-        <label>vrv::Syl</label>
-        <link refid="classvrv_1_1_syl"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
       <node id="34">
         <label>vrv::Liquescent</label>
         <link refid="classvrv_1_1_liquescent"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="41">
-        <label>vrv::MSpace</label>
-        <link refid="classvrv_1_1_m_space"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="39">
-        <label>vrv::MRpt</label>
-        <link refid="classvrv_1_1_m_rpt"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="46">
-        <label>vrv::MultiRpt</label>
-        <link refid="classvrv_1_1_multi_rpt"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="2">
-        <label>vrv::Object</label>
-        <link refid="classvrv_1_1_object"/>
-        <childnode refid="3" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="12">
-        <label>vrv::Accid</label>
-        <link refid="classvrv_1_1_accid"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="13">
-        <label>vrv::Artic</label>
-        <link refid="classvrv_1_1_artic"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="57">
-        <label>vrv::Stem</label>
-        <link refid="classvrv_1_1_stem"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="18">
-        <label>vrv::Chord</label>
-        <link refid="classvrv_1_1_chord"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="64">
-        <label>vrv::Tuplet</label>
-        <link refid="classvrv_1_1_tuplet"/>
-        <childnode refid="1" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="17">
-        <label>vrv::BeatRpt</label>
-        <link refid="classvrv_1_1_beat_rpt"/>
         <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
@@ -2319,23 +2246,337 @@
         <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="16">
-        <label>vrv::Beam</label>
-        <link refid="classvrv_1_1_beam"/>
+      <node id="38">
+        <label>vrv::MRest</label>
+        <link refid="classvrv_1_1_m_rest"/>
         <childnode refid="1" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="24">
-        <label>vrv::Dots</label>
-        <link refid="classvrv_1_1_dots"/>
+      <node id="39">
+        <label>vrv::MRpt</label>
+        <link refid="classvrv_1_1_m_rpt"/>
         <childnode refid="1" relation="public-inheritance">
         </childnode>
+      </node>
+      <node id="40">
+        <label>vrv::MRpt2</label>
+        <link refid="classvrv_1_1_m_rpt2"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="41">
+        <label>vrv::MSpace</label>
+        <link refid="classvrv_1_1_m_space"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="42">
+        <label>vrv::Mensur</label>
+        <link refid="classvrv_1_1_mensur"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="43">
+        <label>vrv::MeterSig</label>
+        <link refid="classvrv_1_1_meter_sig"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="44">
+        <label>vrv::MeterSigGrp</label>
+        <link refid="classvrv_1_1_meter_sig_grp"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="45">
+        <label>vrv::MultiRest</label>
+        <link refid="classvrv_1_1_multi_rest"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="46">
+        <label>vrv::MultiRpt</label>
+        <link refid="classvrv_1_1_multi_rpt"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="47">
+        <label>vrv::Nc</label>
+        <link refid="classvrv_1_1_nc"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="48">
+        <label>vrv::Neume</label>
+        <link refid="classvrv_1_1_neume"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="49">
+        <label>vrv::Note</label>
+        <link refid="classvrv_1_1_note"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>vrv::Object</label>
+        <link refid="classvrv_1_1_object"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="51">
+        <label>vrv::Oriscus</label>
+        <link refid="classvrv_1_1_oriscus"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="52">
+        <label>vrv::Plica</label>
+        <link refid="classvrv_1_1_plica"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="53">
+        <label>vrv::Proport</label>
+        <link refid="classvrv_1_1_proport"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="54">
+        <label>vrv::Quilisma</label>
+        <link refid="classvrv_1_1_quilisma"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="36">
+        <label>vrv::Refrain</label>
+        <link refid="classvrv_1_1_refrain"/>
+        <childnode refid="35" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="55">
+        <label>vrv::Rest</label>
+        <link refid="classvrv_1_1_rest"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="56">
+        <label>vrv::Space</label>
+        <link refid="classvrv_1_1_space"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="57">
+        <label>vrv::Stem</label>
+        <link refid="classvrv_1_1_stem"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="58">
+        <label>vrv::Strophicus</label>
+        <link refid="classvrv_1_1_strophicus"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="59">
+        <label>vrv::Syl</label>
+        <link refid="classvrv_1_1_syl"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="60">
+        <label>vrv::Syllable</label>
+        <link refid="classvrv_1_1_syllable"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="61">
+        <label>vrv::TabDurSym</label>
+        <link refid="classvrv_1_1_tab_dur_sym"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="62">
+        <label>vrv::TabGrp</label>
+        <link refid="classvrv_1_1_tab_grp"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="63">
+        <label>vrv::TimestampAttr</label>
+        <link refid="classvrv_1_1_timestamp_attr"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="64">
+        <label>vrv::Tuplet</label>
+        <link refid="classvrv_1_1_tuplet"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="65">
+        <label>vrv::TupletBracket</label>
+        <link refid="classvrv_1_1_tuplet_bracket"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="66">
+        <label>vrv::TupletNum</label>
+        <link refid="classvrv_1_1_tuplet_num"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="37">
+        <label>vrv::Verse</label>
+        <link refid="classvrv_1_1_verse"/>
+        <childnode refid="35" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="67">
+        <label>vrv::Volta</label>
+        <link refid="classvrv_1_1_volta"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="20">
+        <label>AttBarring</label>
+      </node>
+      <node id="9">
+        <label>AttCoordX1</label>
+      </node>
+      <node id="14">
+        <label>AttCoordY1</label>
+      </node>
+      <node id="47">
+        <label>AttCue</label>
+      </node>
+      <node id="34">
+        <label>AttDistances</label>
+      </node>
+      <node id="21">
+        <label>AttDurationDefault</label>
+      </node>
+      <node id="22">
+        <label>AttDurationRatio</label>
+      </node>
+      <node id="6">
+        <label>AttFacsimile</label>
       </node>
       <node id="10">
         <label>AttLabelled</label>
       </node>
-    </inheritancegraph>
-    <collaborationgraph>
+      <node id="8">
+        <label>AttLinking</label>
+      </node>
+      <node id="23">
+        <label>AttLyricStyle</label>
+      </node>
+      <node id="24">
+        <label>AttMeasureNumbers</label>
+      </node>
+      <node id="25">
+        <label>AttMidiTempo</label>
+      </node>
+      <node id="26">
+        <label>AttMmTempo</label>
+      </node>
+      <node id="27">
+        <label>AttMultinumMeasures</label>
+      </node>
+      <node id="15">
+        <label>AttNInteger</label>
+      </node>
+      <node id="35">
+        <label>AttNotationType</label>
+      </node>
+      <node id="28">
+        <label>AttOctaveDefault</label>
+      </node>
+      <node id="29">
+        <label>AttPianoPedals</label>
+      </node>
+      <node id="36">
+        <label>AttScalable</label>
+      </node>
+      <node id="30">
+        <label>AttSpacing</label>
+      </node>
+      <node id="37">
+        <label>AttStaffDefLog</label>
+      </node>
+      <node id="38">
+        <label>AttStaffDefVis</label>
+      </node>
+      <node id="39">
+        <label>AttStaffDefVisTablature</label>
+      </node>
+      <node id="31">
+        <label>AttSystems</label>
+      </node>
+      <node id="32">
+        <label>AttTextStyle</label>
+      </node>
+      <node id="40">
+        <label>AttTimeBase</label>
+      </node>
+      <node id="41">
+        <label>AttTransposition</label>
+      </node>
+      <node id="43">
+        <label>AttTuningLog</label>
+      </node>
+      <node id="11">
+        <label>AttTyped</label>
+      </node>
+      <node id="16">
+        <label>AttVisibility</label>
+      </node>
+      <node id="48">
+        <label>vrv::Alignment</label>
+        <link refid="classvrv_1_1_alignment"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>vrv::BoundingBox</label>
+        <link refid="classvrv_1_1_bounding_box"/>
+      </node>
+      <node id="45">
+        <label>vrv::DrawingListInterface</label>
+        <link refid="classvrv_1_1_drawing_list_interface"/>
+      </node>
+      <node id="4">
+        <label>vrv::FacsimileInterface</label>
+        <link refid="classvrv_1_1_facsimile_interface"/>
+        <childnode refid="5" relation="public-inheritance">
+        </childnode>
+        <childnode refid="6" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>vrv::Interface</label>
+        <link refid="classvrv_1_1_interface"/>
+      </node>
+      <node id="44">
+        <label>vrv::Layer</label>
+        <link refid="classvrv_1_1_layer"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+        <childnode refid="45" relation="public-inheritance">
+        </childnode>
+        <childnode refid="46" relation="public-inheritance">
+        </childnode>
+        <childnode refid="47" relation="public-inheritance">
+        </childnode>
+        <childnode refid="15" relation="public-inheritance">
+        </childnode>
+        <childnode refid="11" relation="public-inheritance">
+        </childnode>
+        <childnode refid="16" relation="public-inheritance">
+        </childnode>
+      </node>
       <node id="1">
         <label>vrv::LayerElement</label>
         <link refid="classvrv_1_1_layer_element"/>
@@ -2352,10 +2593,10 @@
         <childnode refid="11" relation="public-inheritance">
         </childnode>
         <childnode refid="12" relation="usage">
-          <edgelabel>m_crossLayer</edgelabel>
-        </childnode>
-        <childnode refid="18" relation="usage">
           <edgelabel>m_crossStaff</edgelabel>
+        </childnode>
+        <childnode refid="44" relation="usage">
+          <edgelabel>m_crossLayer</edgelabel>
         </childnode>
         <childnode refid="48" relation="usage">
           <edgelabel>m_alignment</edgelabel>
@@ -2370,70 +2611,42 @@
         <childnode refid="8" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="33">
-        <label>AttMultinumMeasures</label>
+      <node id="2">
+        <label>vrv::Object</label>
+        <link refid="classvrv_1_1_object"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
       </node>
-      <node id="24">
+      <node id="46">
+        <label>vrv::ObjectListInterface</label>
+        <link refid="classvrv_1_1_object_list_interface"/>
+      </node>
+      <node id="18">
         <label>vrv::ScoreDefElement</label>
         <link refid="classvrv_1_1_score_def_element"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
-        <childnode refid="25" relation="public-inheritance">
+        <childnode refid="19" relation="public-inheritance">
         </childnode>
         <childnode refid="11" relation="public-inheritance">
         </childnode>
       </node>
       <node id="19">
-        <label>vrv::VisibilityDrawingInterface</label>
-        <link refid="classvrv_1_1_visibility_drawing_interface"/>
-      </node>
-      <node id="28">
-        <label>AttDurationRatio</label>
-      </node>
-      <node id="37">
-        <label>AttSystems</label>
-      </node>
-      <node id="18">
-        <label>vrv::Staff</label>
-        <link refid="classvrv_1_1_staff"/>
-        <childnode refid="2" relation="public-inheritance">
-        </childnode>
-        <childnode refid="19" relation="public-inheritance">
-        </childnode>
-        <childnode refid="4" relation="public-inheritance">
-        </childnode>
-        <childnode refid="20" relation="public-inheritance">
-        </childnode>
-        <childnode refid="16" relation="public-inheritance">
-        </childnode>
-        <childnode refid="11" relation="public-inheritance">
-        </childnode>
-        <childnode refid="17" relation="public-inheritance">
-        </childnode>
-        <childnode refid="21" relation="usage">
-          <edgelabel>m_drawingTuning</edgelabel>
-        </childnode>
-        <childnode refid="23" relation="usage">
-          <edgelabel>m_drawingStaffDef</edgelabel>
-        </childnode>
-      </node>
-      <node id="26">
-        <label>AttBarring</label>
-      </node>
-      <node id="40">
-        <label>AttDistances</label>
-      </node>
-      <node id="11">
-        <label>AttTyped</label>
-      </node>
-      <node id="3">
-        <label>vrv::BoundingBox</label>
-        <link refid="classvrv_1_1_bounding_box"/>
-      </node>
-      <node id="25">
         <label>vrv::ScoreDefInterface</label>
         <link refid="classvrv_1_1_score_def_interface"/>
         <childnode refid="5" relation="public-inheritance">
+        </childnode>
+        <childnode refid="20" relation="public-inheritance">
+        </childnode>
+        <childnode refid="21" relation="public-inheritance">
+        </childnode>
+        <childnode refid="22" relation="public-inheritance">
+        </childnode>
+        <childnode refid="23" relation="public-inheritance">
+        </childnode>
+        <childnode refid="24" relation="public-inheritance">
+        </childnode>
+        <childnode refid="25" relation="public-inheritance">
         </childnode>
         <childnode refid="26" relation="public-inheritance">
         </childnode>
@@ -2449,9 +2662,43 @@
         </childnode>
         <childnode refid="32" relation="public-inheritance">
         </childnode>
+      </node>
+      <node id="12">
+        <label>vrv::Staff</label>
+        <link refid="classvrv_1_1_staff"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+        <childnode refid="13" relation="public-inheritance">
+        </childnode>
+        <childnode refid="4" relation="public-inheritance">
+        </childnode>
+        <childnode refid="14" relation="public-inheritance">
+        </childnode>
+        <childnode refid="15" relation="public-inheritance">
+        </childnode>
+        <childnode refid="11" relation="public-inheritance">
+        </childnode>
+        <childnode refid="16" relation="public-inheritance">
+        </childnode>
+        <childnode refid="17" relation="usage">
+          <edgelabel>m_drawingStaffDef</edgelabel>
+        </childnode>
+        <childnode refid="42" relation="usage">
+          <edgelabel>m_drawingTuning</edgelabel>
+        </childnode>
+      </node>
+      <node id="17">
+        <label>vrv::StaffDef</label>
+        <link refid="classvrv_1_1_staff_def"/>
+        <childnode refid="18" relation="public-inheritance">
+        </childnode>
         <childnode refid="33" relation="public-inheritance">
         </childnode>
         <childnode refid="34" relation="public-inheritance">
+        </childnode>
+        <childnode refid="10" relation="public-inheritance">
+        </childnode>
+        <childnode refid="15" relation="public-inheritance">
         </childnode>
         <childnode refid="35" relation="public-inheritance">
         </childnode>
@@ -2461,171 +2708,28 @@
         </childnode>
         <childnode refid="38" relation="public-inheritance">
         </childnode>
-      </node>
-      <node id="5">
-        <label>vrv::Interface</label>
-        <link refid="classvrv_1_1_interface"/>
-      </node>
-      <node id="38">
-        <label>AttTextStyle</label>
-      </node>
-      <node id="32">
-        <label>AttMmTempo</label>
-      </node>
-      <node id="31">
-        <label>AttMidiTempo</label>
-      </node>
-      <node id="17">
-        <label>AttVisibility</label>
-      </node>
-      <node id="44">
-        <label>AttStaffDefVis</label>
-      </node>
-      <node id="16">
-        <label>AttNInteger</label>
-      </node>
-      <node id="12">
-        <label>vrv::Layer</label>
-        <link refid="classvrv_1_1_layer"/>
-        <childnode refid="2" relation="public-inheritance">
-        </childnode>
-        <childnode refid="13" relation="public-inheritance">
-        </childnode>
-        <childnode refid="14" relation="public-inheritance">
-        </childnode>
-        <childnode refid="15" relation="public-inheritance">
-        </childnode>
-        <childnode refid="16" relation="public-inheritance">
-        </childnode>
-        <childnode refid="11" relation="public-inheritance">
-        </childnode>
-        <childnode refid="17" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="36">
-        <label>AttSpacing</label>
-      </node>
-      <node id="4">
-        <label>vrv::FacsimileInterface</label>
-        <link refid="classvrv_1_1_facsimile_interface"/>
-        <childnode refid="5" relation="public-inheritance">
-        </childnode>
-        <childnode refid="6" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="41">
-        <label>AttNotationType</label>
-      </node>
-      <node id="34">
-        <label>AttOctaveDefault</label>
-      </node>
-      <node id="9">
-        <label>AttCoordX1</label>
-      </node>
-      <node id="13">
-        <label>vrv::DrawingListInterface</label>
-        <link refid="classvrv_1_1_drawing_list_interface"/>
-      </node>
-      <node id="20">
-        <label>AttCoordY1</label>
-      </node>
-      <node id="21">
-        <label>vrv::Tuning</label>
-        <link refid="classvrv_1_1_tuning"/>
-        <childnode refid="2" relation="public-inheritance">
-        </childnode>
-        <childnode refid="22" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="39">
-        <label>vrv::StaffDefDrawingInterface</label>
-        <link refid="classvrv_1_1_staff_def_drawing_interface"/>
-      </node>
-      <node id="23">
-        <label>vrv::StaffDef</label>
-        <link refid="classvrv_1_1_staff_def"/>
-        <childnode refid="24" relation="public-inheritance">
-        </childnode>
         <childnode refid="39" relation="public-inheritance">
         </childnode>
         <childnode refid="40" relation="public-inheritance">
         </childnode>
-        <childnode refid="10" relation="public-inheritance">
-        </childnode>
-        <childnode refid="16" relation="public-inheritance">
-        </childnode>
         <childnode refid="41" relation="public-inheritance">
         </childnode>
-        <childnode refid="42" relation="public-inheritance">
+      </node>
+      <node id="33">
+        <label>vrv::StaffDefDrawingInterface</label>
+        <link refid="classvrv_1_1_staff_def_drawing_interface"/>
+      </node>
+      <node id="42">
+        <label>vrv::Tuning</label>
+        <link refid="classvrv_1_1_tuning"/>
+        <childnode refid="2" relation="public-inheritance">
         </childnode>
         <childnode refid="43" relation="public-inheritance">
         </childnode>
-        <childnode refid="44" relation="public-inheritance">
-        </childnode>
-        <childnode refid="45" relation="public-inheritance">
-        </childnode>
-        <childnode refid="46" relation="public-inheritance">
-        </childnode>
-        <childnode refid="47" relation="public-inheritance">
-        </childnode>
       </node>
-      <node id="8">
-        <label>AttLinking</label>
-      </node>
-      <node id="29">
-        <label>AttLyricStyle</label>
-      </node>
-      <node id="6">
-        <label>AttFacsimile</label>
-      </node>
-      <node id="47">
-        <label>AttTransposition</label>
-      </node>
-      <node id="27">
-        <label>AttDurationDefault</label>
-      </node>
-      <node id="15">
-        <label>AttCue</label>
-      </node>
-      <node id="45">
-        <label>AttStaffDefVisTablature</label>
-      </node>
-      <node id="48">
-        <label>vrv::Alignment</label>
-        <link refid="classvrv_1_1_alignment"/>
-        <childnode refid="2" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="35">
-        <label>AttPianoPedals</label>
-      </node>
-      <node id="43">
-        <label>AttStaffDefLog</label>
-      </node>
-      <node id="2">
-        <label>vrv::Object</label>
-        <link refid="classvrv_1_1_object"/>
-        <childnode refid="3" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="30">
-        <label>AttMeasureNumbers</label>
-      </node>
-      <node id="42">
-        <label>AttScalable</label>
-      </node>
-      <node id="14">
-        <label>vrv::ObjectListInterface</label>
-        <link refid="classvrv_1_1_object_list_interface"/>
-      </node>
-      <node id="22">
-        <label>AttTuningLog</label>
-      </node>
-      <node id="46">
-        <label>AttTimeBase</label>
-      </node>
-      <node id="10">
-        <label>AttLabelled</label>
+      <node id="13">
+        <label>vrv::VisibilityDrawingInterface</label>
+        <link refid="classvrv_1_1_visibility_drawing_interface"/>
       </node>
     </collaborationgraph>
     <location file="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" line="46" column="1" bodyfile="/home/runner/work/verovio/verovio/include/vrv/layerelement.h" bodystart="51" bodyend="446"/>
@@ -2640,7 +2744,7 @@
       <member refid="classvrv_1_1_object_1a9bb3c177dca69d225baecea71a5fb4be" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>AddPlistReference</name></member>
       <member refid="classvrv_1_1_layer_element_1ae4f035f3818e7a9ec44e80e5c7097e81" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>AdjustOverlappingLayers</name></member>
       <member refid="classvrv_1_1_bounding_box_1ae9a22cf5d306abb22ff5f557e81bd9af" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>ApproximateBezierBoundingBox</name></member>
-      <member refid="classvrv_1_1_bounding_box_1a3901a5e4a728b8f3450cce0e30f4bd29" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>ApproximateBezierExtrema</name></member>
+      <member refid="classvrv_1_1_bounding_box_1a6f4525e256a5bb99c0333c7df24dd541" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>ApproximateBezierExtrema</name></member>
       <member refid="classvrv_1_1_bounding_box_1aa466757865d8f747cbaaf232e3051177" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>ArePointsClose</name></member>
       <member refid="classvrv_1_1_facsimile_interface_1ac8c7d16dc7228cd38a657ceb49af5e3e" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>AttachZone</name></member>
       <member refid="classvrv_1_1_object_1a9d6ab0b2d5e2e811845b0f4fa47f0fa7" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>AttributesToExternal</name></member>
@@ -2654,7 +2758,7 @@
       <member refid="classvrv_1_1_bounding_box_1ac09f7239af89a7e19ca235761589e150" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>CalcDeCasteljau</name></member>
       <member refid="classvrv_1_1_bounding_box_1a8008673c300accccc6dd7f10a2f12d45" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>CalcDistance</name></member>
       <member refid="classvrv_1_1_layer_element_1aed81c21ad4886294d0fb1f30a72de5ae" prot="protected" virt="virtual"><scope>vrv::LayerElement</scope><name>CalcDotLocations</name></member>
-      <member refid="classvrv_1_1_layer_element_1a55718065d5951c44917fd1072df649df" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>CalcElementHorizontalOverlap</name></member>
+      <member refid="classvrv_1_1_layer_element_1a34faa1bc3581defe2364e18d1b745283" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>CalcElementHorizontalOverlap</name></member>
       <member refid="classvrv_1_1_bounding_box_1af5401bb6040fe859bf6b7dc09c3c35b8" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>CalcLinearInterpolation</name></member>
       <member refid="classvrv_1_1_layer_element_1ad1fb278aec47c20ee861c83927c1c1b0" prot="protected" virt="virtual"><scope>vrv::LayerElement</scope><name>CalcNoteLocations</name></member>
       <member refid="classvrv_1_1_layer_element_1a78700de97d76aca246ed070e737f3f20" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>CalcOptimalDotLocations</name></member>
@@ -2665,13 +2769,13 @@
       <member refid="classvrv_1_1_layer_element_1a9119ab77c4eb82a8ad74cb8a20f7784d" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>CenterDrawingX</name></member>
       <member refid="classvrv_1_1_object_1a0af864d1b64a70d4ec8b62a520114bde" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>ClearChildren</name></member>
       <member refid="classvrv_1_1_object_1a667b4432b8f9d9e92bfd34fe5c885099" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>ClearRelinquishedChildren</name></member>
-      <member refid="classvrv_1_1_object_1ab2d363effa62d58a65f8aba1330c1379" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>Clone</name></member>
+      <member refid="classvrv_1_1_object_1a8ece425b84547c0ad6e46a830bd6640e" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>Clone</name></member>
       <member refid="classvrv_1_1_layer_element_1a0ed3a40420a298b9cea1d354bbbd1f9d" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>CloneReset</name></member>
       <member refid="classvrv_1_1_object_1a5ded43771526c4de94f02da17c47b3bc" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>CopyAttributesTo</name></member>
       <member refid="classvrv_1_1_object_1a4bf38f527d70161c92062a2347b7c11e" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>CopyChildren</name></member>
       <member refid="classvrv_1_1_object_1aa24fba8bae1f0876567f564f98020966" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>DeleteChild</name></member>
       <member refid="classvrv_1_1_object_1acbb7a83e4ae3f1ba54bcd408dce066ee" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>DeleteChildrenByComparison</name></member>
-      <member refid="classvrv_1_1_object_1ac846569894fc8b08083e5a8526ba5834" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>DetachChild</name></member>
+      <member refid="classvrv_1_1_object_1a38b96b2384046f9398044c39410b34d1" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>DetachChild</name></member>
       <member refid="classvrv_1_1_bounding_box_1a52ac837dc797c5f292c98ddb3f43a098" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>Encloses</name></member>
       <member refid="classvrv_1_1_facsimile_interface_1ae681c0fa1158e116060f15c9796c782c" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>FacsimileInterface</name></member>
       <member refid="classvrv_1_1_object_1a24dd9389c537dda7046c097132ae9a9a" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>FillFlatList</name></member>
@@ -2681,55 +2785,55 @@
       <member refid="classvrv_1_1_object_1adedb8c10d4e5f780f48aa1a45cf3d20f" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>FindAllDescendantsByComparison</name></member>
       <member refid="classvrv_1_1_object_1a56b1782e737b97f3e3145cbe08296b19" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>FindAllDescendantsByType</name></member>
       <member refid="classvrv_1_1_object_1a41ee471e72e60d72b177f9f97264fab3" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>FindAllDescendantsByType</name></member>
-      <member refid="classvrv_1_1_object_1a75077fdacaa928e36fe20b90eaca7a7a" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>FindDescendantByComparison</name></member>
-      <member refid="classvrv_1_1_object_1a948e6633d515f523bb38dad79af046b2" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>FindDescendantByComparison</name></member>
-      <member refid="classvrv_1_1_object_1a00d5ad76400a768dd634806998166ab7" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>FindDescendantByID</name></member>
-      <member refid="classvrv_1_1_object_1a71f296d277f77a37c45687f97a73bf83" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>FindDescendantByID</name></member>
-      <member refid="classvrv_1_1_object_1a2c65f3e559db5add1055a45e60d44536" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>FindDescendantByType</name></member>
-      <member refid="classvrv_1_1_object_1a6765a4a8d789472f5c0b1598440d675f" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>FindDescendantByType</name></member>
-      <member refid="classvrv_1_1_object_1a95acdd9f46d55cf067b567ef11526b68" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>FindDescendantExtremeByComparison</name></member>
-      <member refid="classvrv_1_1_object_1af9c8c3326a8eb6745bb1a94da8d76627" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>FindDescendantExtremeByComparison</name></member>
-      <member refid="classvrv_1_1_object_1a5783461a8f5bee6d95391b86e0004ff4" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>FindNextChild</name></member>
-      <member refid="classvrv_1_1_object_1a4750585ae6b8737aba3408fcc863dfeb" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>FindPreviousChild</name></member>
+      <member refid="classvrv_1_1_object_1aaab6cc988750144a218afb5e0c516f91" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>FindDescendantByComparison</name></member>
+      <member refid="classvrv_1_1_object_1a1cb7823fc11913cdeb8599488f5650cb" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>FindDescendantByComparison</name></member>
+      <member refid="classvrv_1_1_object_1a8d1a5339cb9f85eebb08b61f37636a91" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>FindDescendantByID</name></member>
+      <member refid="classvrv_1_1_object_1a20f33c2ed0b41b443bd03d9f2f08fb31" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>FindDescendantByID</name></member>
+      <member refid="classvrv_1_1_object_1af5480d3ba86607c563181b81131c4e00" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>FindDescendantByType</name></member>
+      <member refid="classvrv_1_1_object_1a4416b15134d07f0c8a367792c0d90613" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>FindDescendantByType</name></member>
+      <member refid="classvrv_1_1_object_1a23fb18152186ac2a8788225c24cf3fac" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>FindDescendantExtremeByComparison</name></member>
+      <member refid="classvrv_1_1_object_1a869eba1170cec30d6e904799e9db64b8" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>FindDescendantExtremeByComparison</name></member>
+      <member refid="classvrv_1_1_object_1aea062839f9c23ef9e4296d5de5d46e25" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>FindNextChild</name></member>
+      <member refid="classvrv_1_1_object_1a97b1ffa4325a6411c22eb43b07f676a5" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>FindPreviousChild</name></member>
       <member refid="classvrv_1_1_object_1ab61ec322562aee0247f49e9fb008a448" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GenerateHashID</name></member>
       <member refid="classvrv_1_1_layer_element_1a39adc1a3bb53a8836b1dc8bf375d15a1" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GenerateZoneBounds</name></member>
-      <member refid="classvrv_1_1_layer_element_1aaf37de33bde75ed90873dead9d515860" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetAlignment</name></member>
-      <member refid="classvrv_1_1_layer_element_1a5d22f797b37bd60c3571dda3b91bebc2" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetAlignment</name></member>
+      <member refid="classvrv_1_1_layer_element_1adc54f22a36ce0cc382b3f918da0dbb86" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetAlignment</name></member>
+      <member refid="classvrv_1_1_layer_element_1a89425ca5d01a8969a78df0467f001365" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetAlignment</name></member>
       <member refid="classvrv_1_1_layer_element_1afb5a9e701dfc1682a4c4cb7f3adeec55" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetAlignmentDuration</name></member>
       <member refid="classvrv_1_1_layer_element_1aed956667c1892e7d006ad447efd78e18" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetAlignmentDuration</name></member>
       <member refid="classvrv_1_1_layer_element_1a2fb9126c18e349cefe4a66479c97f17a" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetAlignmentLayerN</name></member>
-      <member refid="classvrv_1_1_object_1a802e613f29ccc215de5768b4e6d0b9d0" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetAltSymInterface</name></member>
-      <member refid="classvrv_1_1_object_1ac3fdcc01a8048f6758fd787d33ddef8a" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetAltSymInterface</name></member>
-      <member refid="classvrv_1_1_layer_element_1a817e0da7e6a5f8508fa02b0a39d4f1a5" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetAncestorBeam</name></member>
-      <member refid="classvrv_1_1_layer_element_1affe0a49e0066adfa5699a73b2033d902" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetAncestorBeam</name></member>
-      <member refid="classvrv_1_1_layer_element_1a627fdafe6ad90a68616a82d30b259b5d" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetAncestorFTrem</name></member>
-      <member refid="classvrv_1_1_layer_element_1a7cc013a17eee544d96555422ac06b658" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetAncestorFTrem</name></member>
+      <member refid="classvrv_1_1_object_1ab5432b42f5bcdad2bd3f788adaa8444e" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetAltSymInterface</name></member>
+      <member refid="classvrv_1_1_object_1a58d228e81dc71985ff042d90e8b25d00" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetAltSymInterface</name></member>
+      <member refid="classvrv_1_1_layer_element_1a287fd018a3c86c8cfb8899fb36cdb676" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetAncestorBeam</name></member>
+      <member refid="classvrv_1_1_layer_element_1a041276c71c461bcaaa8ac07a6add8bd5" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetAncestorBeam</name></member>
+      <member refid="classvrv_1_1_layer_element_1af9f70c52ecfab27e9944ad64b4b4e8ab" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetAncestorFTrem</name></member>
+      <member refid="classvrv_1_1_layer_element_1a97ef0db0a62d4ff8ea5e062ec5c12db8" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetAncestorFTrem</name></member>
       <member refid="classvrv_1_1_object_1a9520082549d438647a7fc8b1126675b4" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetAncestors</name></member>
       <member refid="classvrv_1_1_object_1a323a71a1cb0b2a956e37c4e3da49a0fb" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetAncestors</name></member>
-      <member refid="classvrv_1_1_layer_element_1a40c452b4d86ad373111099cca9a36fba" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetAncestorStaff</name></member>
-      <member refid="classvrv_1_1_layer_element_1ac11fb05cc13263eb4ff2f923b02c3a38" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetAncestorStaff</name></member>
-      <member refid="classvrv_1_1_object_1a6cadd7a0feb1425165258e599090f9f9" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetAreaPosInterface</name></member>
-      <member refid="classvrv_1_1_object_1aa91dde17d5e02f9fb15441d175ec9ab1" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetAreaPosInterface</name></member>
-      <member refid="classvrv_1_1_interface_1aa0b1e2570e8f6c9d0c7f9edd28fc344c" prot="public" virt="non-virtual" ambiguityscope="vrv::"><scope>vrv::LayerElement</scope><name>GetAttClasses</name></member>
-      <member refid="classvrv_1_1_interface_1aa0b1e2570e8f6c9d0c7f9edd28fc344c" prot="public" virt="non-virtual" ambiguityscope="vrv::LinkingInterface::"><scope>vrv::LayerElement</scope><name>GetAttClasses</name></member>
+      <member refid="classvrv_1_1_layer_element_1aa0e892ac73f45afcd9a78f3fa7df0897" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetAncestorStaff</name></member>
+      <member refid="classvrv_1_1_layer_element_1a0d622c9a9ff5b3c8a827abc65dd448c6" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetAncestorStaff</name></member>
+      <member refid="classvrv_1_1_object_1a26c9a8195c5b8741782460ff852604d8" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetAreaPosInterface</name></member>
+      <member refid="classvrv_1_1_object_1ab6363ebdbb69786879575a72dcdc18a7" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetAreaPosInterface</name></member>
+      <member refid="classvrv_1_1_interface_1a4b2d60e3fcdf743bc801ae29ddcfc0e9" prot="public" virt="non-virtual" ambiguityscope="vrv::"><scope>vrv::LayerElement</scope><name>GetAttClasses</name></member>
+      <member refid="classvrv_1_1_interface_1a4b2d60e3fcdf743bc801ae29ddcfc0e9" prot="public" virt="non-virtual" ambiguityscope="vrv::LinkingInterface::"><scope>vrv::LayerElement</scope><name>GetAttClasses</name></member>
       <member refid="classvrv_1_1_object_1af985fc595df04b36b8ff3e6b1e38b7c4" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetAttributes</name></member>
-      <member refid="classvrv_1_1_object_1a6d9d3ae387831fac891f903349348310" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetBeamDrawingInterface</name></member>
-      <member refid="classvrv_1_1_object_1ab136df3273e12a93e3699ae62e9d2514" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetBeamDrawingInterface</name></member>
+      <member refid="classvrv_1_1_object_1a5a9d6e51c4615a2b9edc99e0d9bf32a7" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetBeamDrawingInterface</name></member>
+      <member refid="classvrv_1_1_object_1a56aad6bc52cb1fcce2e96d56bc3a8e68" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetBeamDrawingInterface</name></member>
       <member refid="classvrv_1_1_bounding_box_1a3dbe5a481e20ab4d0d9fdd47708d1c2f" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetBezierThicknessCoefficient</name></member>
       <member refid="classvrv_1_1_bounding_box_1a91a7bb36d11f909e84caab997fb49c0c" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetBottomBy</name></member>
       <member refid="classvrv_1_1_bounding_box_1a5a9da745d928e71989c23eca8d4b77d7" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetBoundingBoxGlyph</name></member>
       <member refid="classvrv_1_1_bounding_box_1a2b025880f04cefa1cb37b7e6f8bfb8f1" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetBoundingBoxGlyphFontSize</name></member>
-      <member refid="classvrv_1_1_object_1a41604299ea07255f348600609ef90c8b" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetChild</name></member>
-      <member refid="classvrv_1_1_object_1a63a2dec6cb07702ae147ec3541d44496" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetChild</name></member>
-      <member refid="classvrv_1_1_object_1a889936363e6eb4b03172c86219c275fc" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetChild</name></member>
-      <member refid="classvrv_1_1_object_1ac42744411cd519011fe914f200f6e0f5" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetChild</name></member>
+      <member refid="classvrv_1_1_object_1a965c1781ea40cf1122111e7e16e38b41" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetChild</name></member>
+      <member refid="classvrv_1_1_object_1a496e2019e255f383635146b1c48759cf" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetChild</name></member>
+      <member refid="classvrv_1_1_object_1a660a9e879cc90a67b839745935dc68f2" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetChild</name></member>
+      <member refid="classvrv_1_1_object_1a9337d9d9eae330022d3039656eb5417f" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetChild</name></member>
       <member refid="classvrv_1_1_object_1a96ae60d000961398754d5b22de89cc4e" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetChildCount</name></member>
       <member refid="classvrv_1_1_object_1a21704672a51a54150db818e2e14af2da" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetChildCount</name></member>
       <member refid="classvrv_1_1_object_1a5ebca520373bf015cd3b5667791b8334" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetChildCount</name></member>
       <member refid="classvrv_1_1_object_1a747b062af53580bf736f3c163cb6602a" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetChildIndex</name></member>
       <member refid="classvrv_1_1_object_1a65ebcdfcab707aacab9176303d4d3bf6" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetChildren</name></member>
-      <member refid="classvrv_1_1_object_1a676255bd808b50dc0f18b863c3d37be8" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetChildren</name></member>
-      <member refid="classvrv_1_1_object_1a6613607b9361b6cc4d568ce189ba9c32" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetChildrenForModification</name></member>
+      <member refid="classvrv_1_1_object_1a218dce36dc3ce217ad4fe8bd35e6a6be" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetChildren</name></member>
+      <member refid="classvrv_1_1_object_1acb40aad6361a197cde044104b77df31d" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetChildrenForModification</name></member>
       <member refid="classvrv_1_1_layer_element_1a985a0cc98d36f8a7522fb255e6413bab" prot="private" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetChordOverflow</name></member>
       <member refid="classvrv_1_1_object_1aab95929358aad8730f586319a3417264" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetClassId</name></member>
       <member refid="classvrv_1_1_object_1a85f5f4c2c61b31f3e0cfafccf6893dd3" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetClassName</name></member>
@@ -2746,8 +2850,8 @@
       <member refid="classvrv_1_1_bounding_box_1aca490fbb8d4d5c0179e05f790e0e2951" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetContentX2</name></member>
       <member refid="classvrv_1_1_bounding_box_1afb681918250b5eceeab06a8752c794a0" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetContentY1</name></member>
       <member refid="classvrv_1_1_bounding_box_1a7d8f116f3c72430801e43fc9f1fb1e95" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetContentY2</name></member>
-      <member refid="classvrv_1_1_layer_element_1ae05dbb4b519765c15f859c08fb97de74" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetCrossStaff</name></member>
-      <member refid="classvrv_1_1_layer_element_1a8274fb4c0607766b1179dfc217811cb9" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetCrossStaff</name></member>
+      <member refid="classvrv_1_1_layer_element_1a5eb49c24dc3096743a99a2dac145914e" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetCrossStaff</name></member>
+      <member refid="classvrv_1_1_layer_element_1a9eae2e7364b039129251a8234a451142" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetCrossStaff</name></member>
       <member refid="classvrv_1_1_layer_element_1ab71a22a3ba9cf83fd357b4c8ade4a552" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetCrossStaffRel</name></member>
       <member refid="classvrv_1_1_bounding_box_1a26bfbd087c59e094696d2c0ff1fd89ea" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetCutOutBottom</name></member>
       <member refid="classvrv_1_1_bounding_box_1a341aeebe2fdd010ebf72aaf1c8760df3" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetCutOutLeft</name></member>
@@ -2757,8 +2861,8 @@
       <member refid="classvrv_1_1_bounding_box_1a81256810cab77e0d9fedf64fa858690f" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetCutOutTop</name></member>
       <member refid="classvrv_1_1_object_1a469db24aaa4907f5437576cb989fcdad" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetDescendantCount</name></member>
       <member refid="classvrv_1_1_object_1a6baacbb5e659f71a051d569b2c34ac07" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetDescendantIndex</name></member>
-      <member refid="classvrv_1_1_object_1aff440aa5d20256ffb2adf40b11fc53eb" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetDirectChild</name></member>
-      <member refid="classvrv_1_1_object_1a4479cf2a953546ff59428752c479ec31" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetDocResources</name></member>
+      <member refid="classvrv_1_1_object_1a67e9c2983828ba06e10495cba8447486" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetDirectChild</name></member>
+      <member refid="classvrv_1_1_object_1af2953f49b93710417a89fa6c0b9853dc" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetDocResources</name></member>
       <member refid="classvrv_1_1_layer_element_1ae0a0dd99fec2746b5759e15252ab4b4e" prot="protected" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetDotCount</name></member>
       <member refid="classvrv_1_1_layer_element_1acc78e35c1b203852a48876e3fb1996f1" prot="private" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetDrawingArticulationTopOrBottom</name></member>
       <member refid="classvrv_1_1_layer_element_1ac353cf7648e3213f55748671d344fdb9" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetDrawingBottom</name></member>
@@ -2771,66 +2875,66 @@
       <member refid="classvrv_1_1_layer_element_1a0587b46544f84d658158e7e521e6ae45" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetDrawingXRel</name></member>
       <member refid="classvrv_1_1_layer_element_1a53d35a25d75146e989b232582d752c74" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetDrawingY</name></member>
       <member refid="classvrv_1_1_layer_element_1a4e488b36c98c828a39acab21f28cb5c9" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetDrawingYRel</name></member>
-      <member refid="classvrv_1_1_object_1a60120fd33bf1f7227c4dc2f6a9b265c7" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetDurationInterface</name></member>
-      <member refid="classvrv_1_1_object_1ae6f71e6b9dc583db08e6d90edbfc8f48" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetDurationInterface</name></member>
-      <member refid="classvrv_1_1_layer_element_1a998044536a4b57baf739bfbe7db67af8" prot="protected" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetElementsInUnison</name></member>
-      <member refid="classvrv_1_1_layer_element_1a3cdd0f340d30d9a665b7ab21990c0c7d" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetFacsimileInterface</name></member>
-      <member refid="classvrv_1_1_layer_element_1ab5588ba667f86fc861a1758427801553" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetFacsimileInterface</name></member>
-      <member refid="classvrv_1_1_object_1a4f539160a7684d67d0c4e01e5dd06c36" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetFirst</name></member>
-      <member refid="classvrv_1_1_object_1abafdbeb5dae2dc78a285277fbb12006f" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetFirst</name></member>
-      <member refid="classvrv_1_1_object_1a4124844dc62f3a263b5f2480a7c4a105" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetFirstAncestor</name></member>
-      <member refid="classvrv_1_1_object_1a3c2a13430f342970d3a3cf8f029ba7f0" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetFirstAncestor</name></member>
-      <member refid="classvrv_1_1_object_1a5ec4736caa32bf31168fd2ce62f21d0d" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetFirstAncestorInRange</name></member>
-      <member refid="classvrv_1_1_object_1a4e9a608419295411e4f3cf4ea7fbf19f" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetFirstAncestorInRange</name></member>
-      <member refid="classvrv_1_1_object_1a10fe05578ee7f669ca3591c5a2a3a428" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetFirstChildNot</name></member>
-      <member refid="classvrv_1_1_object_1a7cde888c2a3a0af025cd706540d7333a" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetFirstChildNot</name></member>
-      <member refid="classvrv_1_1_layer_element_1a343fd0fa07a4d90a89791435b9740fa9" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetGraceAlignment</name></member>
-      <member refid="classvrv_1_1_layer_element_1a1692a02f6047545c4584323081c41de4" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetGraceAlignment</name></member>
+      <member refid="classvrv_1_1_object_1a9cc432aa0d331cdcea282786ec6074dd" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetDurationInterface</name></member>
+      <member refid="classvrv_1_1_object_1a6bcedcb8ba6c2a310e7060609dad959d" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetDurationInterface</name></member>
+      <member refid="classvrv_1_1_layer_element_1aca5e4e48f69e4dbf253539c01e7a84b3" prot="protected" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetElementsInUnison</name></member>
+      <member refid="classvrv_1_1_layer_element_1a938fcf56de598ad60d6e70e55f2e4b43" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetFacsimileInterface</name></member>
+      <member refid="classvrv_1_1_layer_element_1ae27557267bc808cf6f2b95b396eb632e" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetFacsimileInterface</name></member>
+      <member refid="classvrv_1_1_object_1ab095a283156ae944658614d6c4c235a7" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetFirst</name></member>
+      <member refid="classvrv_1_1_object_1aea66d8f8849731c80a88a1b83fc36d1c" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetFirst</name></member>
+      <member refid="classvrv_1_1_object_1a9649a7b25945724cbd4f8a3b29f1b115" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetFirstAncestor</name></member>
+      <member refid="classvrv_1_1_object_1a3683218f1040817844c5f7c323da3e29" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetFirstAncestor</name></member>
+      <member refid="classvrv_1_1_object_1afd1fabfb08fbc4e2eb40ebce5cb6f57b" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetFirstAncestorInRange</name></member>
+      <member refid="classvrv_1_1_object_1a88ffe6bbdd46a1d9d4a1edc54a16ed89" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetFirstAncestorInRange</name></member>
+      <member refid="classvrv_1_1_object_1a25307bd5da1b5b7ff0490da09808bb13" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetFirstChildNot</name></member>
+      <member refid="classvrv_1_1_object_1a96c3a90b04dd262e73856b56f21997c6" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetFirstChildNot</name></member>
+      <member refid="classvrv_1_1_layer_element_1ad05eb5b64afe1c0f5135a7dbb1f0d786" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetGraceAlignment</name></member>
+      <member refid="classvrv_1_1_layer_element_1a939a1fe62fc33e8f0edde7d8e7ff559a" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetGraceAlignment</name></member>
       <member refid="classvrv_1_1_facsimile_interface_1aeb56023df1f90d41fb8e5087a580a56f" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetHeight</name></member>
-      <member refid="classvrv_1_1_object_1aef1d784524c2d3c60d0c0142d1a8ab53" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetID</name></member>
+      <member refid="classvrv_1_1_object_1ada736e70aa0e9907f036d141955bdc88" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetID</name></member>
       <member refid="classvrv_1_1_object_1a2bfb8ee92dbd7e805de0aae51d07d534" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetIdx</name></member>
       <member refid="classvrv_1_1_object_1a2775c11d5b1013116cb8636e8e81f49c" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetInsertOrderFor</name></member>
       <member refid="classvrv_1_1_object_1afeda31a18e057eaa199a5a76d2a8cf78" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetInsertOrderForIn</name></member>
       <member refid="classvrv_1_1_layer_element_1ae7df1fe63480083682902283dee0a812" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetIsInBeamSpan</name></member>
-      <member refid="classvrv_1_1_object_1aa7382f9b787c517cf76a6ece195f7766" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetLast</name></member>
-      <member refid="classvrv_1_1_object_1a31f762f07969b77792891fdbbc5176e4" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetLast</name></member>
-      <member refid="classvrv_1_1_object_1a908d56fef5a5dd9b9808555ab4ea4daf" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetLastAncestorNot</name></member>
-      <member refid="classvrv_1_1_object_1a7a014abead37ca3e27f827a5c3ae7434" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetLastAncestorNot</name></member>
+      <member refid="classvrv_1_1_object_1a4e9a9d17fa3808372937570b8e2a24f8" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetLast</name></member>
+      <member refid="classvrv_1_1_object_1a0d27d599c42f82d329c7ee6731059eba" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetLast</name></member>
+      <member refid="classvrv_1_1_object_1a67fb7199dd194f2e5011698436d8b19c" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetLastAncestorNot</name></member>
+      <member refid="classvrv_1_1_object_1a7bbb6b096bd82731be9070987f299464" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetLastAncestorNot</name></member>
       <member refid="classvrv_1_1_bounding_box_1af329372204a34520779e6b0d0596e8b9" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetLeftBy</name></member>
-      <member refid="classvrv_1_1_layer_element_1a53c9a4d1ab100c4c18f24b2d8563989c" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetLinkingInterface</name></member>
-      <member refid="classvrv_1_1_layer_element_1addec7dd657de5589a53659aa8d17d3c2" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetLinkingInterface</name></member>
-      <member refid="classvrv_1_1_object_1a776dc4f75ec176b5189ce8818a221bcf" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetMilestoneEnd</name></member>
-      <member refid="classvrv_1_1_object_1ab2e351247e616a3f30eaf2e3d125f054" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetNext</name></member>
-      <member refid="classvrv_1_1_object_1a0db530be167ba91d886764f066e63c2b" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetNext</name></member>
-      <member refid="classvrv_1_1_object_1a3fda6549b288e139959f2e50355792e7" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetNext</name></member>
-      <member refid="classvrv_1_1_object_1a8eaec660ff6955684042402e40ea3a99" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetNext</name></member>
-      <member refid="classvrv_1_1_linking_interface_1a4002e13d005d2e6eafb7ec2efef4a080" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetNextLink</name></member>
-      <member refid="classvrv_1_1_linking_interface_1aad381d647fdfb76e556661d255333053" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetNextLink</name></member>
-      <member refid="classvrv_1_1_linking_interface_1adf9d13147005f947251ada4a02c71257" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetNextMeasure</name></member>
-      <member refid="classvrv_1_1_linking_interface_1a70e6577025de19a0020dc4ae3f4dcdbe" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetNextMeasure</name></member>
-      <member refid="classvrv_1_1_object_1abfb295c72c2a3fdee1b61024456fd689" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetOffsetInterface</name></member>
-      <member refid="classvrv_1_1_object_1acde4150cc805fc5942947b4a83bb2a35" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetOffsetInterface</name></member>
-      <member refid="classvrv_1_1_object_1adff15f7c9c1e5d6ee5ccab0ca646b671" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetOffsetSpanningInterface</name></member>
-      <member refid="classvrv_1_1_object_1afbf4cd09ab5190e9880a3ac2a0e3a6bd" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetOffsetSpanningInterface</name></member>
+      <member refid="classvrv_1_1_layer_element_1ac5ba6619e2fca0f0ccbe8327ec3160ce" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetLinkingInterface</name></member>
+      <member refid="classvrv_1_1_layer_element_1a0e12a8ce3c5a86311ccbb7853564a110" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetLinkingInterface</name></member>
+      <member refid="classvrv_1_1_object_1a5e6c9fd8a1db4f633855efd578a04254" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetMilestoneEnd</name></member>
+      <member refid="classvrv_1_1_object_1addaeeafc9e98955d874c829a376bec87" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetNext</name></member>
+      <member refid="classvrv_1_1_object_1a6f0fee33b2f0aa7a1c5f5231c4b08a7b" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetNext</name></member>
+      <member refid="classvrv_1_1_object_1ae7765987661cba643381e9d5749de33b" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetNext</name></member>
+      <member refid="classvrv_1_1_object_1ae0aa11d1c737cd8782e9e0805ef762cb" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetNext</name></member>
+      <member refid="classvrv_1_1_linking_interface_1ad066e9e44c0bee123eb523b32a5087db" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetNextLink</name></member>
+      <member refid="classvrv_1_1_linking_interface_1a171eef06c602856b589b8fd8c177c601" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetNextLink</name></member>
+      <member refid="classvrv_1_1_linking_interface_1a197ce3b86b5a0840c71efcfac8ca2366" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetNextMeasure</name></member>
+      <member refid="classvrv_1_1_linking_interface_1a26a53c1f615db7c7f85ad78f6cea88a8" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetNextMeasure</name></member>
+      <member refid="classvrv_1_1_object_1a64a13ce45de5523058330c2aa0e0a546" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetOffsetInterface</name></member>
+      <member refid="classvrv_1_1_object_1abeacd390b71c2dbb0c0f4f1fbebddca7" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetOffsetInterface</name></member>
+      <member refid="classvrv_1_1_object_1a2292455799911f15e52409fe0d2ee8b0" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetOffsetSpanningInterface</name></member>
+      <member refid="classvrv_1_1_object_1af626971a0e1b3e33d9a435496ad383bd" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetOffsetSpanningInterface</name></member>
       <member refid="classvrv_1_1_layer_element_1a3825df92ab9215a85ec2e8fbcba6494a" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetOriginalLayerN</name></member>
       <member refid="classvrv_1_1_layer_element_1a9fbc187f793cf5bd7c8c18661d6f2985" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetOverflowStaffAlignments</name></member>
-      <member refid="classvrv_1_1_object_1ad2f81f683e9a94713b451395ff781627" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetParent</name></member>
-      <member refid="classvrv_1_1_object_1a4e4858957b6d48a75bba2130939fe174" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetParent</name></member>
-      <member refid="classvrv_1_1_object_1aace2a15227fa3db1f20b5acbb7f2b4d2" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetPitchInterface</name></member>
-      <member refid="classvrv_1_1_object_1abe3b4b7b0763dc04d1c85fdb1d9a81e8" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetPitchInterface</name></member>
-      <member refid="classvrv_1_1_object_1a32a7bc21b1323f31cb9d9e68686ce345" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetPlistInterface</name></member>
-      <member refid="classvrv_1_1_object_1aa246db2175561352dd71e7d2925697bf" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetPlistInterface</name></member>
-      <member refid="classvrv_1_1_object_1a16ea9165be114a5399cd4a959c037d8b" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetPlistReferences</name></member>
-      <member refid="classvrv_1_1_object_1a68eb08599ac194e3dfc2c149e96db67a" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetPositionInterface</name></member>
-      <member refid="classvrv_1_1_object_1a1125eeb9dfc51655c68758107cd616fe" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetPositionInterface</name></member>
-      <member refid="classvrv_1_1_object_1a26a7c60cdf50a4072927aa671112f1f3" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetPrevious</name></member>
-      <member refid="classvrv_1_1_object_1ad3b827c4f53d81386c192ce462f09b3e" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetPrevious</name></member>
+      <member refid="classvrv_1_1_object_1a3699f7ec56a7dc0023850bf0d9abdaff" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetParent</name></member>
+      <member refid="classvrv_1_1_object_1a4caee462a6188f60165823dd6a1cb222" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetParent</name></member>
+      <member refid="classvrv_1_1_object_1ac3684d02347c5874d27b0850e3385ba5" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetPitchInterface</name></member>
+      <member refid="classvrv_1_1_object_1a5ebdfeaf776ccd3058155c776238c5e1" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetPitchInterface</name></member>
+      <member refid="classvrv_1_1_object_1a2351a55404173ea9a5f53c243aec3b4a" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetPlistInterface</name></member>
+      <member refid="classvrv_1_1_object_1a0d9bb895144ee50d3ceb9a2cccbb8d3a" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetPlistInterface</name></member>
+      <member refid="classvrv_1_1_object_1ab359a569c9a65fa8977c0140812e2aa9" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetPlistReferences</name></member>
+      <member refid="classvrv_1_1_object_1a071901384e1d3b34f12f8ca565428351" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetPositionInterface</name></member>
+      <member refid="classvrv_1_1_object_1afe033eeb4debed1eca82380eb0c55da2" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetPositionInterface</name></member>
+      <member refid="classvrv_1_1_object_1a302d88b50b7640a41478d65d9bb4ee34" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetPrevious</name></member>
+      <member refid="classvrv_1_1_object_1a7e156e64cdb345b98157f1acf4223bce" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetPrevious</name></member>
       <member refid="classvrv_1_1_bounding_box_1a2fe9d4e0cef41c270fe6683e5fbd8223" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetRightBy</name></member>
       <member refid="classvrv_1_1_layer_element_1a5452b530b1549292158f3891c42dcf76" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetSameAsContentAlignmentDuration</name></member>
-      <member refid="classvrv_1_1_linking_interface_1ab531ee1a9df9e2edc5413a967fbce53f" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetSameasLink</name></member>
-      <member refid="classvrv_1_1_linking_interface_1a16e98894fa7294f7d2032466dde3c2ce" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetSameasLink</name></member>
-      <member refid="classvrv_1_1_object_1a36ae3be40fa20c6255a6003e5d56133f" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetScoreDefInterface</name></member>
-      <member refid="classvrv_1_1_object_1af26b539ef3e271bc568bebff37c01a33" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetScoreDefInterface</name></member>
+      <member refid="classvrv_1_1_linking_interface_1a9780c31f8ab52874ec4acc5de8178bdb" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetSameasLink</name></member>
+      <member refid="classvrv_1_1_linking_interface_1a9ef65171231c958d102ca505242266e6" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetSameasLink</name></member>
+      <member refid="classvrv_1_1_object_1ad239d9b59472a46e48a61ac958e3102d" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetScoreDefInterface</name></member>
+      <member refid="classvrv_1_1_object_1afc2902bf9f15b2207e475b2e9cfbf2b6" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetScoreDefInterface</name></member>
       <member refid="classvrv_1_1_layer_element_1abcd8e1cf9412090b3de520f1119b7196" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetScoreDefRole</name></member>
       <member refid="classvrv_1_1_bounding_box_1a7e55bc05f8dc9b3ff7768fe48c791d83" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetSelfBottom</name></member>
       <member refid="classvrv_1_1_bounding_box_1a2fb7e4b83e390c3cd436e3a73ddfa269" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetSelfLeft</name></member>
@@ -2840,27 +2944,27 @@
       <member refid="classvrv_1_1_bounding_box_1a025b101dd81de0a3802ba5ac2a86f9c5" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetSelfX2</name></member>
       <member refid="classvrv_1_1_bounding_box_1ad958652328dd6762612727f064f56b3c" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetSelfY1</name></member>
       <member refid="classvrv_1_1_bounding_box_1a7ba0ddf13040f3747a7421232c9bc21d" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetSelfY2</name></member>
-      <member refid="classvrv_1_1_object_1a8f790811faa78e214ba76d2a728fa8e5" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetStemmedDrawingInterface</name></member>
-      <member refid="classvrv_1_1_object_1ab7545a6790428020dc60d6f65f50edb0" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetStemmedDrawingInterface</name></member>
-      <member refid="classvrv_1_1_facsimile_interface_1af4fee51649a606f38afcd97d6d3f319a" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetSurface</name></member>
-      <member refid="classvrv_1_1_facsimile_interface_1a8d74f629ae6f5d87b040f4d522017fd9" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetSurface</name></member>
+      <member refid="classvrv_1_1_object_1ab754a532c2145650b9403f8680c952a4" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetStemmedDrawingInterface</name></member>
+      <member refid="classvrv_1_1_object_1a3b10a6562f789d1e15e971a82ac4b793" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetStemmedDrawingInterface</name></member>
+      <member refid="classvrv_1_1_facsimile_interface_1aeffb8e05dfa0ce00912449343612620e" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetSurface</name></member>
+      <member refid="classvrv_1_1_facsimile_interface_1a66a35ce2925ade0ac6e5c4ab8f47f275" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetSurface</name></member>
       <member refid="classvrv_1_1_facsimile_interface_1af64a523941de42e832c352d6a50124d5" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetSurfaceY</name></member>
-      <member refid="classvrv_1_1_object_1ac2308546f247b47d6fdaaf0e90490fa5" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetTextDirInterface</name></member>
-      <member refid="classvrv_1_1_object_1a3524d9d7b5a93fed82ad1a90812cfcdd" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetTextDirInterface</name></member>
-      <member refid="classvrv_1_1_object_1a738ca662cfaa09bb0122966cb29b43c6" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetTimePointInterface</name></member>
-      <member refid="classvrv_1_1_object_1af721a04d95924b4da05c2285f5b01e33" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetTimePointInterface</name></member>
-      <member refid="classvrv_1_1_object_1a2ac1817c7492a51e6bb550f3002b32de" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetTimeSpanningInterface</name></member>
-      <member refid="classvrv_1_1_object_1a93ba097fdba73b383a5aee0771e484d7" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetTimeSpanningInterface</name></member>
+      <member refid="classvrv_1_1_object_1ac8b10697875a92b38635c365b9e191eb" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetTextDirInterface</name></member>
+      <member refid="classvrv_1_1_object_1abf8bdfa9b19a7ec32e36b5dd124e0cf9" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetTextDirInterface</name></member>
+      <member refid="classvrv_1_1_object_1acea552b05888409f1bbc861caa09fa28" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetTimePointInterface</name></member>
+      <member refid="classvrv_1_1_object_1aebc2d474416314256403dfa40089e69c" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetTimePointInterface</name></member>
+      <member refid="classvrv_1_1_object_1a51898ad53814df0762d3ac9da6363ced" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetTimeSpanningInterface</name></member>
+      <member refid="classvrv_1_1_object_1a9b11bff0b2179047573ba5f89bc32aaf" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetTimeSpanningInterface</name></member>
       <member refid="classvrv_1_1_bounding_box_1a9dae1c4940695c403ba67841512f94f3" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetTopBy</name></member>
-      <member refid="classvrv_1_1_object_1a4edebc79c5a629520307e3dd5b0caed5" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetVisibilityDrawingInterface</name></member>
-      <member refid="classvrv_1_1_object_1a017bd1fd73bec2b656a1b9bb9e2a4491" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetVisibilityDrawingInterface</name></member>
+      <member refid="classvrv_1_1_object_1a7cdcfff209b2b605cb23a00208104985" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetVisibilityDrawingInterface</name></member>
+      <member refid="classvrv_1_1_object_1ad9674046f3168f90755e727797738a09" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>GetVisibilityDrawingInterface</name></member>
       <member refid="classvrv_1_1_facsimile_interface_1a980c5d6d8bc03897efdd86bdb94fd593" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetWidth</name></member>
       <member refid="classvrv_1_1_bounding_box_1a6f1d1de5ac01ce1fe4cf43ed16b47e11" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetX1By</name></member>
       <member refid="classvrv_1_1_bounding_box_1a3a9666c33d5a4a7d01f4b159c128d6c5" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetX2By</name></member>
       <member refid="classvrv_1_1_bounding_box_1ad906e8632b28b1be81fa374ad2b5292e" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetY1By</name></member>
       <member refid="classvrv_1_1_bounding_box_1a242e2a41a61fb347b526a08fef162cdf" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetY2By</name></member>
-      <member refid="classvrv_1_1_facsimile_interface_1a3ca53c1bfe956ae1bfbb0a77f3c672b0" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetZone</name></member>
-      <member refid="classvrv_1_1_facsimile_interface_1aeb29928fb7cd1c29db2026bfb2b49a24" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetZone</name></member>
+      <member refid="classvrv_1_1_facsimile_interface_1a774a14f58011e698f4f2a7cc7d542ea5" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetZone</name></member>
+      <member refid="classvrv_1_1_facsimile_interface_1ae44365fcc0798e125137a25c395edc9b" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>GetZone</name></member>
       <member refid="classvrv_1_1_object_1a9020ecbd4da7cb50ed8ffa686eeae8e5" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>HasAttClass</name></member>
       <member refid="classvrv_1_1_object_1a07880f4ad709e37ca6b5483110905383" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>HasAttribute</name></member>
       <member refid="classvrv_1_1_object_1ab49442d7fde160052a5cfafd24f4ce6f" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>HasClosingComment</name></member>
@@ -2967,7 +3071,7 @@
       <member refid="classvrv_1_1_object_1ae10fe4f6d8a8b450b680f10cfe39a9cc" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>Object</name></member>
       <member refid="classvrv_1_1_object_1a98c0701bde5924c064607250d567883a" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>Object</name></member>
       <member refid="classvrv_1_1_object_1a8be4ecf7908559751e728551718a8bfc" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>Object</name></member>
-      <member refid="classvrv_1_1_object_1a6ad51ecc97faf69c8fa8432a780aed44" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>operator=</name></member>
+      <member refid="classvrv_1_1_object_1af9707d596757f394c876b8e5821379d9" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>operator=</name></member>
       <member refid="classvrv_1_1_object_1ab1b4dbc50eb6f628feea75d202a22e18" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>Process</name></member>
       <member refid="classvrv_1_1_object_1ac83fb39df04943815cd3a275d2924e16" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>Process</name></member>
       <member refid="classvrv_1_1_bounding_box_1a74c28d831f2e14aec44a848a961f8b42" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>RectBottomOverlap</name></member>
@@ -2978,7 +3082,7 @@
       <member refid="classvrv_1_1_object_1a172109ee605efdf2c2b23440adef333c" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>RegisterInterface</name></member>
       <member refid="classvrv_1_1_interface_1a57c9a4f18b81a07ef0d14dc040f84257" prot="public" virt="non-virtual" ambiguityscope="vrv::"><scope>vrv::LayerElement</scope><name>RegisterInterfaceAttClass</name></member>
       <member refid="classvrv_1_1_interface_1a57c9a4f18b81a07ef0d14dc040f84257" prot="public" virt="non-virtual" ambiguityscope="vrv::LinkingInterface::"><scope>vrv::LayerElement</scope><name>RegisterInterfaceAttClass</name></member>
-      <member refid="classvrv_1_1_object_1a48ea7a78dfbdf0195235b56679924c76" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>Relinquish</name></member>
+      <member refid="classvrv_1_1_object_1aa10d2a817b5fbd42e0c1982d4991d12f" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>Relinquish</name></member>
       <member refid="classvrv_1_1_object_1a84d8c0e7b117807cbecca85ca7695ce8" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>ReorderByXPos</name></member>
       <member refid="classvrv_1_1_object_1aba32b01b87b8f31455e68c77a3d8ee40" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>ReplaceChild</name></member>
       <member refid="classvrv_1_1_object_1a0501bfc3dc91f5300df99d4037374085" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>ReplaceWithCopyOf</name></member>
@@ -3012,15 +3116,15 @@
       <member refid="classvrv_1_1_object_1a9f30aa6a8185b260943003a08980d376" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>SetParent</name></member>
       <member refid="classvrv_1_1_linking_interface_1a3670fb648c0d3c6958544c5cfc6f6868" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>SetSameasLink</name></member>
       <member refid="classvrv_1_1_layer_element_1a4595a64d4bc651cc59928d15bc8c0ff2" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>SetScoreDefRole</name></member>
-      <member refid="classvrv_1_1_bounding_box_1ab4d1764142c6881678dbfcaee124e38f" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>SolveCubicPolynomial</name></member>
+      <member refid="classvrv_1_1_bounding_box_1a8fb958beeb8907a5e56bb081223cbaef" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>SolveCubicPolynomial</name></member>
       <member refid="classvrv_1_1_object_1a6c529b9574392b6c2baeaf8470e2a989" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>sortByUlx</name></member>
       <member refid="classvrv_1_1_object_1aa8caf0942b1ff1c02f6f8e879397ca21" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>SortChildren</name></member>
       <member refid="classvrv_1_1_object_1ac97807a0dabfdf0d1d483f7f3e9427f9" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>StableSort</name></member>
       <member refid="classvrv_1_1_layer_element_1afa714fc21d6337b9f3144741dd95efef" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>StemModToGlyph</name></member>
       <member refid="classvrv_1_1_object_1a3c91cd86fa79d2b64ae677f2b2a64e9d" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>SwapID</name></member>
       <member refid="classvrv_1_1_object_1aa95ccb7c37643258c833c0da8a41c89a" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>SwapWith</name></member>
-      <member refid="classvrv_1_1_layer_element_1acb9de9e04da28faefe842c4d56e2c1a0" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>ThisOrSameasLink</name></member>
-      <member refid="classvrv_1_1_layer_element_1a95fc27772641b7aa65665ed69369bd9a" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>ThisOrSameasLink</name></member>
+      <member refid="classvrv_1_1_layer_element_1a1fe32aecb40c3f2cc18cfee55edeb2f0" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>ThisOrSameasLink</name></member>
+      <member refid="classvrv_1_1_layer_element_1aa4a374a2f2b25811c6ef650904ece0eb" prot="public" virt="non-virtual"><scope>vrv::LayerElement</scope><name>ThisOrSameasLink</name></member>
       <member refid="classvrv_1_1_bounding_box_1a8cc083afb0d6f3a68d60fae9569645b8" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>UpdateContentBBoxX</name></member>
       <member refid="classvrv_1_1_bounding_box_1af90ec4f1a3393d9c89473f5a2b146b5b" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>UpdateContentBBoxY</name></member>
       <member refid="classvrv_1_1_bounding_box_1a5b5db30b70a0c954d37ae58e523dbead" prot="public" virt="virtual"><scope>vrv::LayerElement</scope><name>UpdateSelfBBoxX</name></member>

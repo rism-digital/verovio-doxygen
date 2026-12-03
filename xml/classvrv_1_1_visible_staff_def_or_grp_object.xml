@@ -1,15 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.1" xml:lang="en-US">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
   <compounddef id="classvrv_1_1_visible_staff_def_or_grp_object" kind="class" language="C++" prot="public">
     <compoundname>vrv::VisibleStaffDefOrGrpObject</compoundname>
     <basecompoundref refid="classvrv_1_1_class_ids_comparison" prot="public" virt="non-virtual">vrv::ClassIdsComparison</basecompoundref>
     <includes refid="comparison_8h" local="no">comparison.h</includes>
-      <sectiondef kind="protected-attrib">
+    <sectiondef kind="protected-attrib">
       <memberdef kind="variable" id="classvrv_1_1_visible_staff_def_or_grp_object_1a0e870e8c4ec1595d9ca5a12d591d3c0e" prot="protected" static="no" mutable="no">
         <type>const <ref refid="classvrv_1_1_object" kindref="compound">Object</ref> *</type>
         <definition>const Object* vrv::VisibleStaffDefOrGrpObject::m_objectToExclude</definition>
         <argsstring></argsstring>
         <name>m_objectToExclude</name>
+        <qualifiedname>vrv::VisibleStaffDefOrGrpObject::m_objectToExclude</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -18,13 +19,14 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/comparison.h" line="603" column="18" bodyfile="/home/runner/work/verovio/verovio/include/vrv/comparison.h" bodystart="603" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classvrv_1_1_visible_staff_def_or_grp_object_1a4261a207ab393148c618b231f80b053d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
         <definition>vrv::VisibleStaffDefOrGrpObject::VisibleStaffDefOrGrpObject</definition>
         <argsstring>()</argsstring>
         <name>VisibleStaffDefOrGrpObject</name>
+        <qualifiedname>vrv::VisibleStaffDefOrGrpObject::VisibleStaffDefOrGrpObject</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -38,6 +40,7 @@
         <definition>void vrv::VisibleStaffDefOrGrpObject::Skip</definition>
         <argsstring>(const Object *objectToExclude)</argsstring>
         <name>Skip</name>
+        <qualifiedname>vrv::VisibleStaffDefOrGrpObject::Skip</qualifiedname>
         <param>
           <type>const <ref refid="classvrv_1_1_object" kindref="compound">Object</ref> *</type>
           <declname>objectToExclude</declname>
@@ -55,6 +58,7 @@
         <definition>bool vrv::VisibleStaffDefOrGrpObject::operator()</definition>
         <argsstring>(const Object *object) override</argsstring>
         <name>operator()</name>
+        <qualifiedname>vrv::VisibleStaffDefOrGrpObject::operator()</qualifiedname>
         <reimplements refid="classvrv_1_1_class_ids_comparison_1ab8a58f6c2697f5a43f635563648012e9">operator()</reimplements>
         <param>
           <type>const <ref refid="classvrv_1_1_object" kindref="compound">Object</ref> *</type>
@@ -68,7 +72,7 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/comparison.h" line="589" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/comparison.h" bodystart="589" bodyend="600"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>This class evaluates if the object is a visible <ref refid="classvrv_1_1_staff_def" kindref="compound">StaffDef</ref> or <ref refid="classvrv_1_1_staff_grp" kindref="compound">StaffGrp</ref>. </para>
     </briefdescription>
@@ -94,19 +98,25 @@
       </node>
     </inheritancegraph>
     <collaborationgraph>
+      <node id="5">
+        <label>vrv::BoundingBox</label>
+        <link refid="classvrv_1_1_bounding_box"/>
+      </node>
       <node id="2">
         <label>vrv::ClassIdsComparison</label>
         <link refid="classvrv_1_1_class_ids_comparison"/>
         <childnode refid="3" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="5">
-        <label>vrv::BoundingBox</label>
-        <link refid="classvrv_1_1_bounding_box"/>
-      </node>
       <node id="3">
         <label>vrv::Comparison</label>
         <link refid="classvrv_1_1_comparison"/>
+      </node>
+      <node id="4">
+        <label>vrv::Object</label>
+        <link refid="classvrv_1_1_object"/>
+        <childnode refid="5" relation="public-inheritance">
+        </childnode>
       </node>
       <node id="1">
         <label>vrv::VisibleStaffDefOrGrpObject</label>
@@ -115,12 +125,6 @@
         </childnode>
         <childnode refid="4" relation="usage">
           <edgelabel>m_objectToExclude</edgelabel>
-        </childnode>
-      </node>
-      <node id="4">
-        <label>vrv::Object</label>
-        <link refid="classvrv_1_1_object"/>
-        <childnode refid="5" relation="public-inheritance">
         </childnode>
       </node>
     </collaborationgraph>
