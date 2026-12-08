@@ -8,7 +8,6 @@ var classvrv_1_1_view =
     [ "GetSlurHandling", "classvrv_1_1_view.html#ab488f428b7b24eb44a121308ba628efb", null ],
     [ "SetDoc", "classvrv_1_1_view.html#a851d75c2d465a1c90b7d97082b961a1b", null ],
     [ "SetPage", "classvrv_1_1_view.html#a277589b2b42f16e8125846dbb37efad4", null ],
-    [ "SetScoreDefDrawingWidth", "classvrv_1_1_view.html#a303f43f2ba8d9098e6391efc79711fbf", null ],
     [ "m_currentColor", "classvrv_1_1_view.html#a5f1597c4415673c261d4616b505be7fd", null ],
     [ "m_doc", "classvrv_1_1_view.html#a922bb7e5bab67bd8e28206bd6e4f8c8e", null ],
     [ "m_drawingScoreDef", "classvrv_1_1_view.html#ab16976e8a08645f3fdb70a658ede2c15", null ],

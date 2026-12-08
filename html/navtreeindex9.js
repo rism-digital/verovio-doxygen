@@ -1,6 +1,7 @@
 var NAVTREEINDEX9 =
 {
-"classvrv_1_1_view.html#af1ad1da56835eef701839b9f04a8cd36":[1,0,1,462,13],
+"classvrv_1_1_view.html#ae71d5dd5d3791d6ffb25dfde2b37a26f":[1,0,1,462,4],
+"classvrv_1_1_view.html#af1ad1da56835eef701839b9f04a8cd36":[1,0,1,462,12],
 "classvrv_1_1_view.html#afe6147dc2aa9a756204fbc2a180ec24c":[1,0,1,462,3],
 "classvrv_1_1_visibility_drawing_interface.html":[1,0,1,146],
 "classvrv_1_1_visible_staff_def_or_grp_object.html":[1,0,1,109],
@@ -248,6 +249,5 @@ var NAVTREEINDEX9 =
 "section_8h_source.html":[2,0,0,0,220],
 "setscoredeffunctor_8h_source.html":[2,0,0,0,221],
 "sic_8h_source.html":[2,0,0,0,222],
-"slur_8h_source.html":[2,0,0,0,223],
-"smufl_8h_source.html":[2,0,0,0,224]
+"slur_8h_source.html":[2,0,0,0,223]
 };

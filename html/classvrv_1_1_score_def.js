@@ -3,6 +3,7 @@ var classvrv_1_1_score_def =
     [ "Accept", "classvrv_1_1_score_def.html#a2859849067cce560af998bbca64dbb24", null ],
     [ "AddChildAdditionalCheck", "classvrv_1_1_score_def.html#ac9226c0457ad25f54c5782d7bd65d1b0", null ],
     [ "AddOssias", "classvrv_1_1_score_def.html#a75744912d9fc51cc30c7e37e493f0b7a", null ],
+    [ "CalcDrawingWidth", "classvrv_1_1_score_def.html#a579864f5e82f54d38b2a26337075ceb3", null ],
     [ "Clone", "classvrv_1_1_score_def.html#a3edeb3444d60896516be9a6c231b0e06", null ],
     [ "CloneReset", "classvrv_1_1_score_def.html#ac4149e6904af420a7a2198ac937d1e34", null ],
     [ "FilterList", "classvrv_1_1_score_def.html#a85ad8d7d1c133cbab2d7d5b02b6cc21c", null ],

@@ -12,6 +12,7 @@ var classvrv_1_1_system =
     [ "HasMixedDrawingStemDir", "classvrv_1_1_system.html#ac859406d686fedbf63ea12690af4a120", null ],
     [ "IsSupportedChild", "classvrv_1_1_system.html#a4f0822bdcb3331f6066895e87edb2cfd", null ],
     [ "Reset", "classvrv_1_1_system.html#a4288aadcbfa97fa58417834d35ad8170", null ],
+    [ "m_castOffScoreDefWidth", "classvrv_1_1_system.html#aa318d74fb676df060b2c60e2db08d75c", null ],
     [ "m_drawingAbbrLabelsWidth", "classvrv_1_1_system.html#a7b772466b57f56986b857cac4c08a018", null ],
     [ "m_drawingFacsX", "classvrv_1_1_system.html#adabe245f4c276316e22316d6cd2cc75a", null ],
     [ "m_drawingFacsY", "classvrv_1_1_system.html#aae39dcbd3c43127af9dae3b712d3500e", null ],
