@@ -133,19 +133,26 @@ Additional Inherited Members</h2></td></tr>
 <tr class="inherit_header pro_types_classvrv_1_1_editor_toolkit_shared"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pro_types_classvrv_1_1_editor_toolkit_shared')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Protected Types inherited from <a class="el" href="classvrv_1_1_editor_toolkit_shared.html">vrv::EditorToolkitShared</a></td></tr>
 <tr class="memitem:af2e2b4564e3132fefd84f8c0d747d5ff inherit pro_types_classvrv_1_1_editor_toolkit_shared" id="r_af2e2b4564e3132fefd84f8c0d747d5ff"><td class="memItemLeft" align="right" valign="top"><a id="af2e2b4564e3132fefd84f8c0d747d5ff" name="af2e2b4564e3132fefd84f8c0d747d5ff"></a>enum &#160;</td><td class="memItemRight" valign="bottom"><b>SelectCustom</b> : int8_t { <b>SELECT_NONE</b> = 0
 , <b>SELECT_NOTE</b>
+, <b>SELECT_STAFF</b>
 , <b>SELECT_TEXT_PARENT</b>
  }</td></tr>
 <tr class="memitem:a8059c2964760e0cee36669e0eafd7c4b inherit pro_types_classvrv_1_1_editor_toolkit_shared" id="r_a8059c2964760e0cee36669e0eafd7c4b"><td class="memItemLeft" align="right" valign="top"><a id="a8059c2964760e0cee36669e0eafd7c4b" name="a8059c2964760e0cee36669e0eafd7c4b"></a>enum &#160;</td><td class="memItemRight" valign="bottom"><b>DeleteNavigation</b> : int8_t { <b>DELETE_NO_NAVIGATON</b> = 0
 , <b>DELETE_BACKSPACE</b>
 , <b>DELETE_FORWARD</b>
  }</td></tr>
+<tr class="memitem:a8f329b5354979861ac032d3636d28b99 inherit pro_types_classvrv_1_1_editor_toolkit_shared" id="r_a8f329b5354979861ac032d3636d28b99"><td class="memItemLeft" align="right" valign="top"><a id="a8f329b5354979861ac032d3636d28b99" name="a8f329b5354979861ac032d3636d28b99"></a>enum &#160;</td><td class="memItemRight" valign="bottom"><b>DragPhase</b> : int8_t { <b>DRAG_START</b> = 0
+, <b>DRAG_MOVE</b>
+, <b>DRAG_END</b>
+ }</td></tr>
 <tr class="memitem:aa75c082ac81fb59aa557cd22b5d2a283 inherit pro_types_classvrv_1_1_editor_toolkit_shared" id="r_aa75c082ac81fb59aa557cd22b5d2a283"><td class="memItemLeft" align="right" valign="top"><a id="aa75c082ac81fb59aa557cd22b5d2a283" name="aa75c082ac81fb59aa557cd22b5d2a283"></a>enum &#160;</td><td class="memItemRight" valign="bottom"><b>ScoreDefUpdate</b> : int8_t { <br />
 &#160;&#160;<b>INSERT_ABOVE</b> = 0
 , <b>INSERT_BELOW</b>
+, <b>INSERT_LAYER</b>
 , <b>MOVE_UP</b>
-, <b>MOVE_DOWN</b>
 , <br />
-&#160;&#160;<b>DELETE_STAFF</b>
+&#160;&#160;<b>MOVE_DOWN</b>
+, <b>DELETE_STAFF</b>
+, <b>DELETE_LAYER</b>
 <br />
  }</td></tr>
 <tr class="inherit_header pro_methods_classvrv_1_1_editor_toolkit_shared"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pro_methods_classvrv_1_1_editor_toolkit_shared')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Protected Member Functions inherited from <a class="el" href="classvrv_1_1_editor_toolkit_shared.html">vrv::EditorToolkitShared</a></td></tr>
@@ -153,6 +160,10 @@ Additional Inherited Members</h2></td></tr>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>SetEditStatus</b> ()</td></tr>
 <tr class="memitem:a53b6055249f59bb94c2fb1e8348f6b08 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a53b6055249f59bb94c2fb1e8348f6b08"><td class="memItemLeft" align="right" valign="top">
 void&#160;</td><td class="memItemRight" valign="bottom"><b>ReloadEditStatus</b> (const std::string &amp;statusStr, bool insertMode)</td></tr>
+<tr class="memitem:a9392db7e88667defbabef1445f3b59db inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a9392db7e88667defbabef1445f3b59db"><td class="memItemLeft" align="right" valign="top">
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ResetSelect</b> ()</td></tr>
+<tr class="memitem:ac50245aedba578b93e64d2c6db2ede81 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_ac50245aedba578b93e64d2c6db2ede81"><td class="memItemLeft" align="right" valign="top">
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ResetDragOrigin</b> ()</td></tr>
 <tr class="memitem:aa5027775443992dbaa0142b983ed61ad inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_aa5027775443992dbaa0142b983ed61ad"><td class="memItemLeft" align="right" valign="top">
 void&#160;</td><td class="memItemRight" valign="bottom"><b>PrepareUndo</b> (bool ignoreInsertMode=false)</td></tr>
 <tr class="memitem:ae5ca3ac9288161f5190d3bbff1593001 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_ae5ca3ac9288161f5190d3bbff1593001"><td class="memItemLeft" align="right" valign="top">
@@ -165,6 +176,10 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>TrimUndoMemory</b> ()
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>CanUndo</b> () const</td></tr>
 <tr class="memitem:a06884136b6e244d19d5e38616d5b8558 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a06884136b6e244d19d5e38616d5b8558"><td class="memItemLeft" align="right" valign="top">
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>CanRedo</b> () const</td></tr>
+<tr class="memitem:a44917cf3ccd6df62757737daf57ec828 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a44917cf3ccd6df62757737daf57ec828"><td class="memItemLeft" align="right" valign="top">
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>CanCopyOrCut</b> () const</td></tr>
+<tr class="memitem:a4a0754ca38c9d5b8a23c7fd82eba9594 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a4a0754ca38c9d5b8a23c7fd82eba9594"><td class="memItemLeft" align="right" valign="top">
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>CanPaste</b> () const</td></tr>
 <tr class="memitem:aa2f47c50c7fc00ba2e2ab76e554d6bd5 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_aa2f47c50c7fc00ba2e2ab76e554d6bd5"><td class="memItemLeft" align="right" valign="top">
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>Undo</b> ()</td></tr>
 <tr class="memitem:ac8042cc8c64e719ec3bc2fec4bd1d4f1 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_ac8042cc8c64e719ec3bc2fec4bd1d4f1"><td class="memItemLeft" align="right" valign="top">
@@ -177,30 +192,30 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>ContextForElement</b>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>ContextForScores</b> (bool updateResponse)</td></tr>
 <tr class="memitem:a4083aa6ca2133737e4180aa85ff6e424 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a4083aa6ca2133737e4180aa85ff6e424"><td class="memItemLeft" align="right" valign="top">
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>ContextForSections</b> (bool updateResponse)</td></tr>
-<tr class="memitem:a0580e51688af59a800dfc52a59f0738b inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a0580e51688af59a800dfc52a59f0738b"><td class="memItemLeft" align="right" valign="top">
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>GetScoreDef</b> ()</td></tr>
-<tr class="memitem:a2a70fb63e39b007c45769aa107c3fb90 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a2a70fb63e39b007c45769aa107c3fb90"><td class="memItemLeft" align="right" valign="top">
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>GetScoreDefKeySig</b> (bool selected)</td></tr>
-<tr class="memitem:a43e6b7fd8a7b789d3a2416bbc1cc3f23 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a43e6b7fd8a7b789d3a2416bbc1cc3f23"><td class="memItemLeft" align="right" valign="top">
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>GetScoreDefMeterSig</b> (bool selected)</td></tr>
-<tr class="memitem:ada642eda604cef6952fc820b7af989b7 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_ada642eda604cef6952fc820b7af989b7"><td class="memItemLeft" align="right" valign="top">
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>GetScoreDefStaffDef</b> ()</td></tr>
-<tr class="memitem:ad6320a3f1afafce9482da5906661863c inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_ad6320a3f1afafce9482da5906661863c"><td class="memItemLeft" align="right" valign="top">
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>GetScoreDefStaffGrp</b> (bool selected)</td></tr>
-<tr class="memitem:a88834e7af5be94964899fbeb5f5a9e0e inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a88834e7af5be94964899fbeb5f5a9e0e"><td class="memItemLeft" align="right" valign="top">
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>SetScoreDef</b> (const jsonxx::Object &amp;subTree)</td></tr>
-<tr class="memitem:a1a67fa4792b40c5f4fc7df83adb720e2 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a1a67fa4792b40c5f4fc7df83adb720e2"><td class="memItemLeft" align="right" valign="top">
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>SetScoreDefKeySig</b> (bool selected, const jsonxx::Object &amp;subTree)</td></tr>
-<tr class="memitem:a0404aef8a6f5bb3aefb45761abb5b0fe inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a0404aef8a6f5bb3aefb45761abb5b0fe"><td class="memItemLeft" align="right" valign="top">
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>SetScoreDefMeterSig</b> (bool selected, const jsonxx::Object &amp;subTree)</td></tr>
-<tr class="memitem:a187a82a7c4c4dc70561d451a22af5b2e inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a187a82a7c4c4dc70561d451a22af5b2e"><td class="memItemLeft" align="right" valign="top">
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>SetScoreDefStaffDef</b> (const jsonxx::Object &amp;subTree)</td></tr>
-<tr class="memitem:a9f835bdf2359b05dc36ca22c10edd53c inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a9f835bdf2359b05dc36ca22c10edd53c"><td class="memItemLeft" align="right" valign="top">
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>SetScoreDefStaffGrp</b> (bool selected, const jsonxx::Object &amp;subTree)</td></tr>
+<tr class="memitem:adad54be1e748c226c2f5539ce2bbc260 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_adad54be1e748c226c2f5539ce2bbc260"><td class="memItemLeft" align="right" valign="top">
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>GetScoreDef</b> (std::string &amp;scoreDefId)</td></tr>
+<tr class="memitem:a8a4c7a6affe8fe33412dd8aa663d2673 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a8a4c7a6affe8fe33412dd8aa663d2673"><td class="memItemLeft" align="right" valign="top">
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>GetScoreDefKeySig</b> (std::string &amp;scoreDefId)</td></tr>
+<tr class="memitem:aa5b9e3d5ae5bf09e6557d9f7d51aa2b8 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_aa5b9e3d5ae5bf09e6557d9f7d51aa2b8"><td class="memItemLeft" align="right" valign="top">
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>GetScoreDefMeterSig</b> (std::string &amp;scoreDefId)</td></tr>
+<tr class="memitem:abb3347f2540fa5fe2b2c9fa63d344d5e inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_abb3347f2540fa5fe2b2c9fa63d344d5e"><td class="memItemLeft" align="right" valign="top">
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>GetScoreDefStaffDef</b> (std::string &amp;scoreDefId, int staffN)</td></tr>
+<tr class="memitem:a21e14cfa8c3f4c1790e3e6e68684ecb3 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a21e14cfa8c3f4c1790e3e6e68684ecb3"><td class="memItemLeft" align="right" valign="top">
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>GetScoreDefStaffGrp</b> (std::string &amp;scoreDefId)</td></tr>
+<tr class="memitem:aa1616b2452b75d1bcd1c3a8f7de2c9d8 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_aa1616b2452b75d1bcd1c3a8f7de2c9d8"><td class="memItemLeft" align="right" valign="top">
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>SetScoreDef</b> (std::string &amp;scoreDefId, const jsonxx::Object &amp;subTree)</td></tr>
+<tr class="memitem:a85c782d32b1f840ac111ff9f698af545 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a85c782d32b1f840ac111ff9f698af545"><td class="memItemLeft" align="right" valign="top">
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>SetScoreDefKeySig</b> (std::string &amp;scoreDefId, const jsonxx::Object &amp;subTree)</td></tr>
+<tr class="memitem:ae424b331f1cd50cf0b15b9be666168a0 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_ae424b331f1cd50cf0b15b9be666168a0"><td class="memItemLeft" align="right" valign="top">
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>SetScoreDefMeterSig</b> (std::string &amp;scoreDefId, const jsonxx::Object &amp;subTree)</td></tr>
+<tr class="memitem:acd2ac9177c23fe6b797d8093c5276cb9 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_acd2ac9177c23fe6b797d8093c5276cb9"><td class="memItemLeft" align="right" valign="top">
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>SetScoreDefStaffDef</b> (std::string &amp;scoreDefId, int staffN, const jsonxx::Object &amp;subTree)</td></tr>
+<tr class="memitem:a692cc9efe0cd4b297374d567e3b358ed inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a692cc9efe0cd4b297374d567e3b358ed"><td class="memItemLeft" align="right" valign="top">
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>SetScoreDefStaffGrp</b> (std::string &amp;scoreDefId, const jsonxx::Object &amp;subTree)</td></tr>
 <tr class="memitem:ae19f37b37604b4471b2aea882822b9cc inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_ae19f37b37604b4471b2aea882822b9cc"><td class="memItemLeft" align="right" valign="top">
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>UpdateScoreDef</b> (ScoreDefUpdate update)</td></tr>
-<tr class="memitem:a23ecc61f3036b393e88b4cbc699b7d91 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a23ecc61f3036b393e88b4cbc699b7d91"><td class="memItemLeft" align="right" valign="top">
-<a class="el" href="classvrv_1_1_score_def.html">ScoreDef</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>ResolveScoreDef</b> (bool selected)</td></tr>
+<tr class="memitem:a64e6c81107f44c928ad90a6b76eba358 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a64e6c81107f44c928ad90a6b76eba358"><td class="memItemLeft" align="right" valign="top">
+<a class="el" href="classvrv_1_1_score_def.html">ScoreDef</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>ResolveScoreDef</b> (std::string elementId)</td></tr>
 <tr class="memitem:ab61854da28d62119622aa607e5dc518f inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_ab61854da28d62119622aa607e5dc518f"><td class="memItemLeft" align="right" valign="top">
 <a class="el" href="classvrv_1_1_staff.html">Staff</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>ResolveScoreDefStaff</b> ()</td></tr>
 <tr class="memitem:a50f9187a6cb92a6d18428085cf514066 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a50f9187a6cb92a6d18428085cf514066"><td class="memItemLeft" align="right" valign="top">
@@ -211,6 +226,8 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>ContextForObject</b> 
 void&#160;</td><td class="memItemRight" valign="bottom"><b>ContextForObjects</b> (const ArrayOfConstObjects &amp;objects, jsonxx::Array &amp;siblings)</td></tr>
 <tr class="memitem:a8837d0a75098c21dd9f9b6ab1e7d2b2f inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a8837d0a75098c21dd9f9b6ab1e7d2b2f"><td class="memItemLeft" align="right" valign="top">
 void&#160;</td><td class="memItemRight" valign="bottom"><b>ContextForReferences</b> (const ListOfObjectAttNamePairs &amp;objects, jsonxx::Array &amp;links)</td></tr>
+<tr class="memitem:ada56a7df09a23d1c6b806948d293b7be inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_ada56a7df09a23d1c6b806948d293b7be"><td class="memItemLeft" align="right" valign="top">
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>ContextForMainScoreDef</b> (<a class="el" href="classvrv_1_1_object.html">Object</a> *scoreDef)</td></tr>
 <tr class="memitem:a3a4fe0b894efc16d6536e07116fca74c inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a3a4fe0b894efc16d6536e07116fca74c"><td class="memItemLeft" align="right" valign="top">
 ArrayOfConstObjects&#160;</td><td class="memItemRight" valign="bottom"><b>GetScoreBasedChildrenFor</b> (const <a class="el" href="classvrv_1_1_object.html">Object</a> *object)</td></tr>
 <tr class="memitem:a1ff02a238e1cfebfab7a5d9484a0b52a inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a1ff02a238e1cfebfab7a5d9484a0b52a"><td class="memItemLeft" align="right" valign="top">
@@ -240,12 +257,16 @@ const <a class="el" href="classvrv_1_1_layer.html">Layer</a> *&#160;</td><td cla
 <tr class="memitem:a741fc9065477c0c55833e884798f084a inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a741fc9065477c0c55833e884798f084a"><td class="memItemLeft" align="right" valign="top">
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>Chain</b> (const jsonxx::Array &amp;actions)</td></tr>
 <tr class="memdesc:a741fc9065477c0c55833e884798f084a inherit pro_methods_classvrv_1_1_editor_toolkit_shared"><td class="mdescLeft">&#160;</td><td class="mdescRight">Parse JSON instructions for experimental editor functions. <br /></td></tr>
+<tr class="memitem:a4e0f4e503956ba26161af1b656b66a61 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a4e0f4e503956ba26161af1b656b66a61"><td class="memItemLeft" align="right" valign="top">
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>ParseCopyAction</b> (const jsonxx::Object &amp;param, std::string &amp;elementId)</td></tr>
 <tr class="memitem:ab55a8c526e00244d7bc94e2bfab281e5 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_ab55a8c526e00244d7bc94e2bfab281e5"><td class="memItemLeft" align="right" valign="top">
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>ParseContextAction</b> (const jsonxx::Object &amp;param, std::string &amp;elementId, bool &amp;scores, bool &amp;sections)</td></tr>
+<tr class="memitem:a8e6487ee762c02cf1b6a1ffef5b57152 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a8e6487ee762c02cf1b6a1ffef5b57152"><td class="memItemLeft" align="right" valign="top">
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>ParseCutAction</b> (const jsonxx::Object &amp;param, std::string &amp;elementId)</td></tr>
 <tr class="memitem:a87a233ce4514a41fa4694b0ae8d1ef32 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a87a233ce4514a41fa4694b0ae8d1ef32"><td class="memItemLeft" align="right" valign="top">
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>ParseDeleteAction</b> (const jsonxx::Object &amp;param, std::string &amp;elementId, DeleteNavigation &amp;navigation)</td></tr>
-<tr class="memitem:ad1c1b85adba6703bb24e4546b268c69a inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_ad1c1b85adba6703bb24e4546b268c69a"><td class="memItemLeft" align="right" valign="top">
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>ParseDragAction</b> (const jsonxx::Object &amp;param, std::string &amp;elementId, int &amp;x, int &amp;y)</td></tr>
+<tr class="memitem:a30dfb234ec17a7ada4dc348f48ee0b07 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a30dfb234ec17a7ada4dc348f48ee0b07"><td class="memItemLeft" align="right" valign="top">
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>ParseDragAction</b> (const jsonxx::Object &amp;param, DragPhase &amp;phase, int &amp;startX, int &amp;startY, int &amp;dx, int &amp;dy)</td></tr>
 <tr class="memitem:a6eaf591a28bd627390c5435810c4a00e inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a6eaf591a28bd627390c5435810c4a00e"><td class="memItemLeft" align="right" valign="top">
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>ParseKeyDownAction</b> (const jsonxx::Object &amp;param, std::string &amp;elementid, int &amp;key, bool &amp;shiftKey, bool &amp;ctrlKey)</td></tr>
 <tr class="memitem:a4b80ed0b4c6b93c74cb9326ee1c9fb2d inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a4b80ed0b4c6b93c74cb9326ee1c9fb2d"><td class="memItemLeft" align="right" valign="top">
@@ -254,16 +275,18 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>ParseInsertAction</b>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>ParseInsertControlAction</b> (const jsonxx::Object &amp;param, std::string &amp;elementName, std::string &amp;startId, std::string &amp;endId)</td></tr>
 <tr class="memitem:a6a92c54df5d3508623505358bda24d0e inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a6a92c54df5d3508623505358bda24d0e"><td class="memItemLeft" align="right" valign="top">
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>ParseNavigate</b> (const jsonxx::Object &amp;param, std::string &amp;elementId, int &amp;direction)</td></tr>
-<tr class="memitem:a617e12990a4148440f6e3e2a9d91bc3c inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a617e12990a4148440f6e3e2a9d91bc3c"><td class="memItemLeft" align="right" valign="top">
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>ParseGetScoreDefAction</b> (const jsonxx::Object &amp;param)</td></tr>
-<tr class="memitem:a333de586cdcc74157c6c93f2ef3e76a2 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a333de586cdcc74157c6c93f2ef3e76a2"><td class="memItemLeft" align="right" valign="top">
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>ParseGetScoreDefKeySigAction</b> (const jsonxx::Object &amp;param, bool &amp;selected)</td></tr>
-<tr class="memitem:a587f330cf48d9407914a99253c6d27c7 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a587f330cf48d9407914a99253c6d27c7"><td class="memItemLeft" align="right" valign="top">
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>ParseGetScoreDefMeterSigAction</b> (const jsonxx::Object &amp;param, bool &amp;selected)</td></tr>
-<tr class="memitem:a21ff8f009a4c77e66470c21a6a5ce8c6 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a21ff8f009a4c77e66470c21a6a5ce8c6"><td class="memItemLeft" align="right" valign="top">
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>ParseGetScoreDefStaffDefAction</b> (const jsonxx::Object &amp;param)</td></tr>
-<tr class="memitem:a84c01e146a056ae8f084b53b79c8caa9 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a84c01e146a056ae8f084b53b79c8caa9"><td class="memItemLeft" align="right" valign="top">
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>ParseGetScoreDefStaffGrpAction</b> (const jsonxx::Object &amp;param, bool &amp;selected)</td></tr>
+<tr class="memitem:a94e865af84b7099a3edea25f88daa773 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a94e865af84b7099a3edea25f88daa773"><td class="memItemLeft" align="right" valign="top">
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>ParsePasteAction</b> (const jsonxx::Object &amp;param, std::string &amp;elementId)</td></tr>
+<tr class="memitem:af853ca1728c6be8ed9b950ead410e187 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_af853ca1728c6be8ed9b950ead410e187"><td class="memItemLeft" align="right" valign="top">
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>ParseGetScoreDefAction</b> (const jsonxx::Object &amp;param, std::string &amp;scoreDefId)</td></tr>
+<tr class="memitem:a52089f8d73d72a4b3a49609bc276d96e inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a52089f8d73d72a4b3a49609bc276d96e"><td class="memItemLeft" align="right" valign="top">
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>ParseGetScoreDefKeySigAction</b> (const jsonxx::Object &amp;param, std::string &amp;scoreDefId)</td></tr>
+<tr class="memitem:a28852c8891a6190727d02efb28a25bf7 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a28852c8891a6190727d02efb28a25bf7"><td class="memItemLeft" align="right" valign="top">
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>ParseGetScoreDefMeterSigAction</b> (const jsonxx::Object &amp;param, std::string &amp;scoreDefId)</td></tr>
+<tr class="memitem:ac9d3afefcc7d33e7d79e3a477d49d074 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_ac9d3afefcc7d33e7d79e3a477d49d074"><td class="memItemLeft" align="right" valign="top">
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>ParseGetScoreDefStaffDefAction</b> (const jsonxx::Object &amp;param, std::string &amp;scoreDefId, int &amp;staffN)</td></tr>
+<tr class="memitem:a610b1f25d6ac98ff92f0a6bb8ccd01f8 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a610b1f25d6ac98ff92f0a6bb8ccd01f8"><td class="memItemLeft" align="right" valign="top">
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>ParseGetScoreDefStaffGrpAction</b> (const jsonxx::Object &amp;param, std::string &amp;scoreDefId)</td></tr>
 <tr class="memitem:a48640618e3128645c5b27269186ecb77 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a48640618e3128645c5b27269186ecb77"><td class="memItemLeft" align="right" valign="top">
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>ParseResetCursorAction</b> (const jsonxx::Object &amp;param, bool &amp;maintainChordMode)</td></tr>
 <tr class="memitem:a222da42ab6c3ed9a4d1044d9473f5c66 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a222da42ab6c3ed9a4d1044d9473f5c66"><td class="memItemLeft" align="right" valign="top">
@@ -276,16 +299,16 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>ParseSetCursorAction<
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>ParseUpdateCursorAction</b> (const jsonxx::Object &amp;param, bool &amp;restMode, bool &amp;chordMode, Cursor::TieMode &amp;tieMode, bool &amp;autoBeam)</td></tr>
 <tr class="memitem:a92a828ec7b4d75811a0f820ae5daa6a7 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a92a828ec7b4d75811a0f820ae5daa6a7"><td class="memItemLeft" align="right" valign="top">
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>ParseUpdatePitchAction</b> (const jsonxx::Object &amp;param, std::string &amp;elementId, data_PITCHNAME &amp;pname, int &amp;oct, data_ACCIDENTAL_WRITTEN &amp;accid, int &amp;midi)</td></tr>
-<tr class="memitem:a917e5e2576414098f7d3704f92c094d3 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a917e5e2576414098f7d3704f92c094d3"><td class="memItemLeft" align="right" valign="top">
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>ParseSetScoreDefAction</b> (const jsonxx::Object &amp;param, jsonxx::Object &amp;subTree)</td></tr>
-<tr class="memitem:ac6bb5c23f9db6548166880b7aa954779 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_ac6bb5c23f9db6548166880b7aa954779"><td class="memItemLeft" align="right" valign="top">
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>ParseSetScoreDefKeySigAction</b> (const jsonxx::Object &amp;param, bool &amp;selected, jsonxx::Object &amp;subTree)</td></tr>
-<tr class="memitem:aae1d5bd2e3b1ff7dcdf69facb072b015 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_aae1d5bd2e3b1ff7dcdf69facb072b015"><td class="memItemLeft" align="right" valign="top">
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>ParseSetScoreDefMeterSigAction</b> (const jsonxx::Object &amp;param, bool &amp;selected, jsonxx::Object &amp;subTree)</td></tr>
-<tr class="memitem:a79ff218e4c88e4089697d90357caec97 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a79ff218e4c88e4089697d90357caec97"><td class="memItemLeft" align="right" valign="top">
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>ParseSetScoreDefStaffDefAction</b> (const jsonxx::Object &amp;param, jsonxx::Object &amp;subTree)</td></tr>
-<tr class="memitem:aab7a64628f1c456b01e575e52c800e18 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_aab7a64628f1c456b01e575e52c800e18"><td class="memItemLeft" align="right" valign="top">
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>ParseSetScoreDefStaffGrpAction</b> (const jsonxx::Object &amp;param, bool &amp;selected, jsonxx::Object &amp;subTree)</td></tr>
+<tr class="memitem:a028b194712cecd7772622476a5067738 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a028b194712cecd7772622476a5067738"><td class="memItemLeft" align="right" valign="top">
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>ParseSetScoreDefAction</b> (const jsonxx::Object &amp;param, std::string &amp;scoreDefId, jsonxx::Object &amp;subTree)</td></tr>
+<tr class="memitem:a83bec8f1806de01f96a7b89ef4fa3040 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a83bec8f1806de01f96a7b89ef4fa3040"><td class="memItemLeft" align="right" valign="top">
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>ParseSetScoreDefKeySigAction</b> (const jsonxx::Object &amp;param, std::string &amp;scoreDefId, jsonxx::Object &amp;subTree)</td></tr>
+<tr class="memitem:aeca06f5ae76fb62fdea4ecbafcaf1f26 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_aeca06f5ae76fb62fdea4ecbafcaf1f26"><td class="memItemLeft" align="right" valign="top">
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>ParseSetScoreDefMeterSigAction</b> (const jsonxx::Object &amp;param, std::string &amp;scoreDefId, jsonxx::Object &amp;subTree)</td></tr>
+<tr class="memitem:a335edc5e52eac3b3a445610910f589ff inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a335edc5e52eac3b3a445610910f589ff"><td class="memItemLeft" align="right" valign="top">
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>ParseSetScoreDefStaffDefAction</b> (const jsonxx::Object &amp;param, std::string &amp;scoreDefId, int &amp;staffN, jsonxx::Object &amp;subTree)</td></tr>
+<tr class="memitem:ae1945297478000ee787ad38003cf41f7 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_ae1945297478000ee787ad38003cf41f7"><td class="memItemLeft" align="right" valign="top">
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>ParseSetScoreDefStaffGrpAction</b> (const jsonxx::Object &amp;param, std::string &amp;scoreDefId, jsonxx::Object &amp;subTree)</td></tr>
 <tr class="memitem:a35f838fa6cdce2b5a7b9a47582b58425 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a35f838fa6cdce2b5a7b9a47582b58425"><td class="memItemLeft" align="right" valign="top">
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>ParseUpdateScoreDefAction</b> (const jsonxx::Object &amp;param, ScoreDefUpdate &amp;update)</td></tr>
 <tr class="memitem:ad9ef660aefe7bad790e9177ab2bd3855 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_ad9ef660aefe7bad790e9177ab2bd3855"><td class="memItemLeft" align="right" valign="top">
@@ -295,16 +318,22 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>SetCursor</b> (std::s
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>UpdateCursor</b> (bool restMode, bool chordMode, Cursor::TieMode tieMode, bool autoBeam)</td></tr>
 <tr class="memitem:a72e6f7c8dce97dc18e4f9bf56829ac04 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a72e6f7c8dce97dc18e4f9bf56829ac04"><td class="memItemLeft" align="right" valign="top">
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>ResetCursor</b> (bool maintainChordMode)</td></tr>
+<tr class="memitem:ab7d0002f509d96683e53de67e68b4d6f inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_ab7d0002f509d96683e53de67e68b4d6f"><td class="memItemLeft" align="right" valign="top">
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>Copy</b> (std::string &amp;elementId)</td></tr>
+<tr class="memitem:ad9eae567f53d24cbfd9031b36b02ecff inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_ad9eae567f53d24cbfd9031b36b02ecff"><td class="memItemLeft" align="right" valign="top">
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>Cut</b> (std::string &amp;elementId)</td></tr>
 <tr class="memitem:a30bbc7fbf7652073ecdb3930dbc5cdf2 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a30bbc7fbf7652073ecdb3930dbc5cdf2"><td class="memItemLeft" align="right" valign="top">
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>Delete</b> (std::string &amp;elementId, DeleteNavigation navigation)</td></tr>
-<tr class="memitem:a9728896e7abd3d2097c6e1cf25a40dd4 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a9728896e7abd3d2097c6e1cf25a40dd4"><td class="memItemLeft" align="right" valign="top">
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>Drag</b> (std::string &amp;elementId, int x, int y)</td></tr>
+<tr class="memitem:a46a280e945af1cbbd16609b94d95b30c inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a46a280e945af1cbbd16609b94d95b30c"><td class="memItemLeft" align="right" valign="top">
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>Drag</b> (DragPhase phase, int startX, int startY, int dx, int dy)</td></tr>
 <tr class="memitem:aa773a87c41921dcae2f6ed6dbf3a4e14 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_aa773a87c41921dcae2f6ed6dbf3a4e14"><td class="memItemLeft" align="right" valign="top">
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>InsertControl</b> (std::string &amp;elementName, std::string &amp;startId, std::string &amp;endId)</td></tr>
 <tr class="memitem:aaf696f24502ea43820495da69c907cf5 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_aaf696f24502ea43820495da69c907cf5"><td class="memItemLeft" align="right" valign="top">
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>KeyDown</b> (std::string &amp;elementId, int key, bool shiftKey, bool ctrlKey)</td></tr>
 <tr class="memitem:a20fd0a7e2857f9835e7e438d3aa8a855 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a20fd0a7e2857f9835e7e438d3aa8a855"><td class="memItemLeft" align="right" valign="top">
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>Navigate</b> (std::string &amp;elementId, const int &amp;direction)</td></tr>
+<tr class="memitem:a9aeea9cf6635c929cb79e0770387a846 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a9aeea9cf6635c929cb79e0770387a846"><td class="memItemLeft" align="right" valign="top">
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>Paste</b> (std::string &amp;elementId)</td></tr>
 <tr class="memitem:ae83b19912f0abf192d63cf57e63d61ed inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_ae83b19912f0abf192d63cf57e63d61ed"><td class="memItemLeft" align="right" valign="top">
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>Select</b> (std::string &amp;elementId, bool secondary, SelectCustom custom)</td></tr>
 <tr class="memitem:a88576c0607ed729a764e094a65f392a3 inherit pro_methods_classvrv_1_1_editor_toolkit_shared" id="r_a88576c0607ed729a764e094a65f392a3"><td class="memItemLeft" align="right" valign="top">
@@ -320,8 +349,8 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>AppendChild</b> (std:
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>InsertBefore</b> (std::string &amp;elementId, const std::string &amp;elementName)</td></tr>
 <tr class="memitem:ad1511dd6a2504934e3a7a312c55b9956 inherit pro_methods_classvrv_1_1_editor_toolkit" id="r_ad1511dd6a2504934e3a7a312c55b9956"><td class="memItemLeft" align="right" valign="top">
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>InsertAfter</b> (std::string &amp;elementId, const std::string &amp;elementName)</td></tr>
-<tr class="memitem:afe5f301f298d18e40eac1104e0cc5812 inherit pro_methods_classvrv_1_1_editor_toolkit" id="r_afe5f301f298d18e40eac1104e0cc5812"><td class="memItemLeft" align="right" valign="top">
-<a class="el" href="classvrv_1_1_object.html">Object</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetElement</b> (const std::string &amp;elementId)</td></tr>
+<tr class="memitem:aec9d83b4eacc9e5f777c1d03e85d5e3c inherit pro_methods_classvrv_1_1_editor_toolkit" id="r_aec9d83b4eacc9e5f777c1d03e85d5e3c"><td class="memItemLeft" align="right" valign="top">
+<a class="el" href="classvrv_1_1_object.html">Object</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetElement</b> (const std::string &amp;elementId, bool logError=true)</td></tr>
 <tr class="memitem:a3b2fc23681facf3a6da569906e91e395 inherit pro_methods_classvrv_1_1_editor_toolkit" id="r_a3b2fc23681facf3a6da569906e91e395"><td class="memItemLeft" align="right" valign="top">
 <a class="el" href="classvrv_1_1_object.html">Object</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>PrepareInsertion</b> (<a class="el" href="classvrv_1_1_object.html">Object</a> *parent, const std::string &amp;elementName)</td></tr>
 <tr class="memitem:a8210054a7b244fd137fad3c4c732aed4 inherit pro_methods_classvrv_1_1_editor_toolkit" id="r_a8210054a7b244fd137fad3c4c732aed4"><td class="memItemLeft" align="right" valign="top">
@@ -343,6 +372,14 @@ size_t&#160;</td><td class="memItemRight" valign="bottom"><b>m_undoMemoryUsage</
 <a class="el" href="classvrv_1_1_editor_tree_object.html">EditorTreeObject</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>m_sectionContext</b></td></tr>
 <tr class="memitem:af8bf81e83f26514448c3633a1d1048a1 inherit pro_attribs_classvrv_1_1_editor_toolkit_shared" id="r_af8bf81e83f26514448c3633a1d1048a1"><td class="memItemLeft" align="right" valign="top">
 <a class="el" href="classvrv_1_1_editor_tree_object.html">EditorTreeObject</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>m_currentContext</b></td></tr>
+<tr class="memitem:a3e282e2dcbb9cdea55b3bcc5bdb8e263 inherit pro_attribs_classvrv_1_1_editor_toolkit_shared" id="r_a3e282e2dcbb9cdea55b3bcc5bdb8e263"><td class="memItemLeft" align="right" valign="top">
+int&#160;</td><td class="memItemRight" valign="bottom"><b>m_dragXOrigin</b></td></tr>
+<tr class="memitem:a85556e0241c91033cdb50b38a010037f inherit pro_attribs_classvrv_1_1_editor_toolkit_shared" id="r_a85556e0241c91033cdb50b38a010037f"><td class="memItemLeft" align="right" valign="top">
+int&#160;</td><td class="memItemRight" valign="bottom"><b>m_dragYOrigin</b></td></tr>
+<tr class="memitem:a0b7f259e4a49a04976bb20c9fd7dde34 inherit pro_attribs_classvrv_1_1_editor_toolkit_shared" id="r_a0b7f259e4a49a04976bb20c9fd7dde34"><td class="memItemLeft" align="right" valign="top">
+int&#160;</td><td class="memItemRight" valign="bottom"><b>m_dragElementXOrigin</b></td></tr>
+<tr class="memitem:ac039e0d4f5a94a4a0067d05664699155 inherit pro_attribs_classvrv_1_1_editor_toolkit_shared" id="r_ac039e0d4f5a94a4a0067d05664699155"><td class="memItemLeft" align="right" valign="top">
+int&#160;</td><td class="memItemRight" valign="bottom"><b>m_dragElementYOrigin</b></td></tr>
 <tr class="inherit_header pro_attribs_classvrv_1_1_editor_toolkit"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pro_attribs_classvrv_1_1_editor_toolkit')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Protected Attributes inherited from <a class="el" href="classvrv_1_1_editor_toolkit.html">vrv::EditorToolkit</a></td></tr>
 <tr class="memitem:af73136c951b50ee2e4e13dbaa400d0ad inherit pro_attribs_classvrv_1_1_editor_toolkit" id="r_af73136c951b50ee2e4e13dbaa400d0ad"><td class="memItemLeft" align="right" valign="top">
 std::string&#160;</td><td class="memItemRight" valign="bottom"><b>m_chainedId</b></td></tr>
@@ -365,6 +402,8 @@ jsonxx::Object&#160;</td><td class="memItemRight" valign="bottom"><b>m_editRespo
 <tr class="memitem:a23a46e854711b755deffb6856888ec56 inherit pro_attribs_classvrv_1_1_editor_toolkit" id="r_a23a46e854711b755deffb6856888ec56"><td class="memItemLeft" align="right" valign="top">
 int&#160;</td><td class="memItemRight" valign="bottom"><b>m_options</b></td></tr>
 <tr class="memdesc:a23a46e854711b755deffb6856888ec56 inherit pro_attribs_classvrv_1_1_editor_toolkit"><td class="mdescLeft">&#160;</td><td class="mdescRight">Record option changes. <br /></td></tr>
+<tr class="memitem:adcd6cc1872947c747b51bccf7f78b7cd inherit pro_attribs_classvrv_1_1_editor_toolkit" id="r_adcd6cc1872947c747b51bccf7f78b7cd"><td class="memItemLeft" align="right" valign="top">
+<a class="el" href="classvrv_1_1_clipboard.html">Clipboard</a>&#160;</td><td class="memItemRight" valign="bottom"><b>m_clipboard</b></td></tr>
 </table>
 <hr/>The documentation for this class was generated from the following file:<ul>
 <li><a class="el" href="editortoolkit__mensural_8h_source.html">editortoolkit_mensural.h</a></li>

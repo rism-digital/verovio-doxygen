@@ -47,16 +47,16 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "abbr_8h_source.html",
-"classvrv_1_1_bar_line.html#a123cdbd7bb97cb191f805b4f0525ae10",
-"classvrv_1_1_dir.html#aa032a1ee9f93ceb9e544112a7a3a7f6d",
-"classvrv_1_1_find_extreme_by_comparison_functor.html",
-"classvrv_1_1_layer_element.html#a34faa1bc3581defe2364e18d1b745283",
-"classvrv_1_1_note.html",
-"classvrv_1_1_parts.html#af75ed50c8cf6d960f12448788e3c3bfd",
-"classvrv_1_1_score_or_part_element.html",
-"classvrv_1_1_tab_dur_sym.html#a156649d1c7a8bcef58687003c28bc75f",
-"classvrv_1_1_volta.html#a263bba3b2e7e9bddc228909db76163d8",
-"structvrv_1_1_align_meter_params.html"
+"classvrv_1_1_b_trem.html#ad98bfea5ea3ea48ed6172f22a3f60d0d",
+"classvrv_1_1_dir.html",
+"classvrv_1_1_find_by_comparison_functor.html#ae7e514b034d8e3af5d933c742f3f98a1",
+"classvrv_1_1_layer_element.html#a1b3d0717c72110cfd974524a9c43cafc",
+"classvrv_1_1_neume.html",
+"classvrv_1_1_part.html#a804cfc9c4718a43d40a53fa10f6da00e",
+"classvrv_1_1_score_def_set_grp_sym_functor.html#a3a2e58a0bef5ff65f00f1a48e7f04167",
+"classvrv_1_1_system_milestone_end.html#ad04048593f74e1399bbcc2d0f9b031bb",
+"classvrv_1_1_view.html#af1ad1da56835eef701839b9f04a8cd36",
+"space_8h_source.html"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

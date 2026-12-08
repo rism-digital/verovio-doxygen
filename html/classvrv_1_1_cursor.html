@@ -128,6 +128,7 @@ Public Types</h2></td></tr>
  }</td></tr>
 <tr class="memitem:abc7cc48955e49885ee99a90addd19fd8" id="r_abc7cc48955e49885ee99a90addd19fd8"><td class="memItemLeft" align="right" valign="top"><a id="abc7cc48955e49885ee99a90addd19fd8" name="abc7cc48955e49885ee99a90addd19fd8"></a>enum &#160;</td><td class="memItemRight" valign="bottom"><b>InputMode</b> : int8_t { <b>PITCH_FIRST</b> = 0
 , <b>DURATION_FIRST</b>
+, <b>COMBINED</b>
  }</td></tr>
 <tr class="inherit_header pub_types_classvrv_1_1_object"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_types_classvrv_1_1_object')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Types inherited from <a class="el" href="classvrv_1_1_object.html">vrv::Object</a></td></tr>
 <tr class="memitem:aa63ca849b67044acc38f89a6030b03c2 inherit pub_types_classvrv_1_1_object" id="r_aa63ca849b67044acc38f89a6030b03c2"><td class="memItemLeft" align="right" valign="top">typedef bool(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classvrv_1_1_object.html#aa63ca849b67044acc38f89a6030b03c2">binaryComp</a>) (Object *, Object *)</td></tr>
@@ -1164,8 +1165,12 @@ int&#160;</td><td class="memItemRight" valign="bottom"><b>GetDrawingLoc</b> () c
 <tr class="memitem:a39ee8812feea8812612377a2c8b351aa inherit pub_methods_classvrv_1_1_position_interface" id="r_a39ee8812feea8812612377a2c8b351aa"><td class="memItemLeft" align="right" valign="top">
 FunctorCode&#160;</td><td class="memItemRight" valign="bottom"><b>InterfaceResetHorizontalAlignment</b> (<a class="el" href="classvrv_1_1_reset_horizontal_alignment_functor.html">ResetHorizontalAlignmentFunctor</a> &amp;functor, <a class="el" href="classvrv_1_1_object.html">Object</a> *object)</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
-Additional Inherited Members</h2></td></tr>
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Static Public Member Functions</h2></td></tr>
+<tr class="memitem:a1fa553f17e9d07d711b5c7985bc09351" id="r_a1fa553f17e9d07d711b5c7985bc09351"><td class="memItemLeft" align="right" valign="top"><a id="a1fa553f17e9d07d711b5c7985bc09351" name="a1fa553f17e9d07d711b5c7985bc09351"></a>
+static InputMode&#160;</td><td class="memItemRight" valign="bottom"><b>GetInputModeFromStr</b> (const std::string &amp;inputModeStr)</td></tr>
+<tr class="memitem:af40c04ecc2a73b7ab671f9923fc7fae5" id="r_af40c04ecc2a73b7ab671f9923fc7fae5"><td class="memItemLeft" align="right" valign="top"><a id="af40c04ecc2a73b7ab671f9923fc7fae5" name="af40c04ecc2a73b7ab671f9923fc7fae5"></a>
+static std::string&#160;</td><td class="memItemRight" valign="bottom"><b>GetInputModeFromValue</b> (InputMode inputMode)</td></tr>
 <tr class="inherit_header pub_static_methods_classvrv_1_1_note"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_static_methods_classvrv_1_1_note')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Static Public Member Functions inherited from <a class="el" href="classvrv_1_1_note.html">vrv::Note</a></td></tr>
 <tr class="memitem:a439ad8bb358267fa18e92f60549e03ff inherit pub_static_methods_classvrv_1_1_note" id="r_a439ad8bb358267fa18e92f60549e03ff"><td class="memItemLeft" align="right" valign="top">
 static bool&#160;</td><td class="memItemRight" valign="bottom"><b>HandleLedgerLineStemCollision</b> (const <a class="el" href="classvrv_1_1_doc.html">Doc</a> *doc, const <a class="el" href="classvrv_1_1_staff.html">Staff</a> *staff, const Note *note1, const Note *note2)</td></tr>
@@ -1267,6 +1272,9 @@ static int&#160;</td><td class="memItemRight" valign="bottom"><b>RectBottomOverl
 <tr class="memdesc:ac6d9b7ec74dba44097241bb60b365284 inherit pub_static_methods_classvrv_1_1_pitch_interface"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculate the loc for a pitch and octave and considerting the clef loc offset.  <br /></td></tr>
 <tr class="memitem:a9ebd92ebdd867f2b375eabc04e377c8a inherit pub_static_methods_classvrv_1_1_pitch_interface" id="r_a9ebd92ebdd867f2b375eabc04e377c8a"><td class="memItemLeft" align="right" valign="top">
 static std::pair&lt; data_PITCHNAME, int &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>CalcPitch</b> (int loc, int clefLocOffset)</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
+Additional Inherited Members</h2></td></tr>
 <tr class="inherit_header pub_attribs_classvrv_1_1_layer_element"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_attribs_classvrv_1_1_layer_element')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Attributes inherited from <a class="el" href="classvrv_1_1_layer_element.html">vrv::LayerElement</a></td></tr>
 <tr class="memitem:a8826af23d498e796f12c455bb425d487 inherit pub_attribs_classvrv_1_1_layer_element" id="r_a8826af23d498e796f12c455bb425d487"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classvrv_1_1_layer_element.html#a8826af23d498e796f12c455bb425d487">m_drawingFacsX</a></td></tr>
 <tr class="memdesc:a8826af23d498e796f12c455bb425d487 inherit pub_attribs_classvrv_1_1_layer_element"><td class="mdescLeft">&#160;</td><td class="mdescRight">Absolute position X.  <br /></td></tr>

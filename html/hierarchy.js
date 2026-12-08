@@ -1103,6 +1103,7 @@ var hierarchy =
     ] ],
     [ "vrv::Brush", "classvrv_1_1_brush.html", null ],
     [ "vrv::ClassRegistrar&lt; T &gt;", "classvrv_1_1_class_registrar.html", null ],
+    [ "vrv::Clipboard", "classvrv_1_1_clipboard.html", null ],
     [ "vrv::ClosestBB", "structvrv_1_1_closest_b_b.html", null ],
     [ "vrv::ClosestNeume", "structvrv_1_1_closest_neume.html", null ],
     [ "vrv::CollectAndProcess", "classvrv_1_1_collect_and_process.html", [
@@ -1205,6 +1206,7 @@ var hierarchy =
     [ "vrv::FunctorBase", "classvrv_1_1_functor_base.html", [
       [ "vrv::ConstFunctor", "classvrv_1_1_const_functor.html", null ],
       [ "vrv::Functor", "classvrv_1_1_functor.html", [
+        [ "vrv::AddLayerFunctor", "classvrv_1_1_add_layer_functor.html", null ],
         [ "vrv::AddStaffFunctor", "classvrv_1_1_add_staff_functor.html", null ],
         [ "vrv::AdjustXOverflowFunctor", "classvrv_1_1_adjust_x_overflow_functor.html", null ],
         [ "vrv::AdjustXRelForTranscriptionFunctor", "classvrv_1_1_adjust_x_rel_for_transcription_functor.html", null ],
@@ -1215,6 +1217,7 @@ var hierarchy =
         [ "vrv::ConvertToPageBasedFunctor", "classvrv_1_1_convert_to_page_based_functor.html", null ],
         [ "vrv::ConvertToUnCastOffMensuralFunctor", "classvrv_1_1_convert_to_un_cast_off_mensural_functor.html", null ],
         [ "vrv::CursorFunctor", "classvrv_1_1_cursor_functor.html", null ],
+        [ "vrv::DeleteLayerFunctor", "classvrv_1_1_delete_layer_functor.html", null ],
         [ "vrv::DeleteStaffFunctor", "classvrv_1_1_delete_staff_functor.html", null ],
         [ "vrv::DocFunctor", "classvrv_1_1_doc_functor.html", [
           [ "vrv::AdjustAccidXFunctor", "classvrv_1_1_adjust_accid_x_functor.html", null ],
@@ -1281,7 +1284,8 @@ var hierarchy =
           [ "vrv::TransposeFunctor", "classvrv_1_1_transpose_functor.html", [
             [ "vrv::TransposeSelectedMdivFunctor", "classvrv_1_1_transpose_selected_mdiv_functor.html", null ],
             [ "vrv::TransposeToSoundingPitchFunctor", "classvrv_1_1_transpose_to_sounding_pitch_functor.html", null ]
-          ] ]
+          ] ],
+          [ "vrv::UpdateStaffGrpFunctor", "classvrv_1_1_update_staff_grp_functor.html", null ]
         ] ],
         [ "vrv::FindAllByComparisonFunctor", "classvrv_1_1_find_all_by_comparison_functor.html", null ],
         [ "vrv::InitMaxMeasureDurationFunctor", "classvrv_1_1_init_max_measure_duration_functor.html", null ],

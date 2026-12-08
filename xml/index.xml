@@ -145,6 +145,15 @@
     <member refid="classvrv_1_1_add_1a1de7602866521c14f5e5ac5458c55761" kind="function"><name>Reset</name></member>
     <member refid="classvrv_1_1_add_1ab466035a24f808c546c61ca37916fb12" kind="function"><name>GetClassName</name></member>
   </compound>
+  <compound refid="classvrv_1_1_add_layer_functor" kind="class"><name>vrv::AddLayerFunctor</name>
+    <member refid="classvrv_1_1_add_layer_functor_1a3a4c3b9e8382f6a47c9af96544973f90" kind="function"><name>AddLayerFunctor</name></member>
+    <member refid="classvrv_1_1_add_layer_functor_1a395839ad20010e7394406489b43949cd" kind="function"><name>~AddLayerFunctor</name></member>
+    <member refid="classvrv_1_1_add_layer_functor_1ab6315b7e66f665787bc1b443c93769c9" kind="function"><name>ImplementsEndInterface</name></member>
+    <member refid="classvrv_1_1_add_layer_functor_1a4201359cba2935cd0c1ff7ff928d0094" kind="function"><name>VisitDoc</name></member>
+    <member refid="classvrv_1_1_add_layer_functor_1a7d1f10d0bfb00f15876ff7d499cee1e7" kind="function"><name>VisitStaff</name></member>
+    <member refid="classvrv_1_1_add_layer_functor_1aedace722c9e721230924c3ce9c1ccea7" kind="variable"><name>m_n</name></member>
+    <member refid="classvrv_1_1_add_layer_functor_1a519b6036bcf8541e08d919ae5f1f2178" kind="variable"><name>m_layerN</name></member>
+  </compound>
   <compound refid="classvrv_1_1_add_staff_functor" kind="class"><name>vrv::AddStaffFunctor</name>
     <member refid="classvrv_1_1_add_staff_functor_1a9a1a67928b92d17bc34f63d5fd6ca3cb" kind="function"><name>AddStaffFunctor</name></member>
     <member refid="classvrv_1_1_add_staff_functor_1ae29a618c16ca43ca8020fc33e0a6b267" kind="function"><name>~AddStaffFunctor</name></member>
@@ -1490,6 +1499,7 @@
     <member refid="classvrv_1_1_calc_ledger_lines_functor_1ab15b7ff3a51386b2c292c834487c6fc9" kind="function"><name>VisitAccid</name></member>
     <member refid="classvrv_1_1_calc_ledger_lines_functor_1aba0673b1c5f2c95d196971cfee6c99ba" kind="function"><name>VisitCursor</name></member>
     <member refid="classvrv_1_1_calc_ledger_lines_functor_1a0a327226202e0ed5627a1a94b5efc720" kind="function"><name>VisitLayer</name></member>
+    <member refid="classvrv_1_1_calc_ledger_lines_functor_1a5cc2b524f185930dc7971a332ff6a7c5" kind="function"><name>VisitMeasure</name></member>
     <member refid="classvrv_1_1_calc_ledger_lines_functor_1a7551539a321be16e867f0dc1d31bcb8d" kind="function"><name>VisitNote</name></member>
     <member refid="classvrv_1_1_calc_ledger_lines_functor_1ae00b036dc1183de83be7a0beb4c72238" kind="function"><name>VisitStaffEnd</name></member>
     <member refid="classvrv_1_1_calc_ledger_lines_functor_1a46acada4a0d97d46d7058dbf1c2de6f0" kind="function"><name>ImplementsEndInterface</name></member>
@@ -1734,6 +1744,27 @@
     <member refid="classvrv_1_1_clef_1ac3d9be304c4eaf15f129a55771cbc30f" kind="function"><name>IsScoreDefElement</name></member>
     <member refid="classvrv_1_1_clef_1a3024936525419403269c083ac4332940" kind="function"><name>GetClefLocOffset</name></member>
     <member refid="classvrv_1_1_clef_1a372c41254f60ddb6d7a13b5336d0338d" kind="function"><name>GetClefGlyph</name></member>
+  </compound>
+  <compound refid="classvrv_1_1_clipboard" kind="class"><name>vrv::Clipboard</name>
+    <member refid="classvrv_1_1_clipboard_1a86e91579bb17ca7d0a7ba0662f65befb" kind="function"><name>Clipboard</name></member>
+    <member refid="classvrv_1_1_clipboard_1a00a645d9fb6bc8df74218de0e885dd89" kind="function"><name>~Clipboard</name></member>
+    <member refid="classvrv_1_1_clipboard_1a0f6951791f8fd93424e8fcd8290755d3" kind="enum"><name>ClipboardType</name></member>
+    <member refid="classvrv_1_1_clipboard_1a0f6951791f8fd93424e8fcd8290755d3acfa7d7e22f6cfa91f1bab138241a2936" kind="enumvalue"><name>CLIPBOARD_NONE</name></member>
+    <member refid="classvrv_1_1_clipboard_1a0f6951791f8fd93424e8fcd8290755d3aeca5cdb4247663048a0cc0c713f1ef14" kind="enumvalue"><name>CLIPBOARD_MEASURES</name></member>
+    <member refid="classvrv_1_1_clipboard_1a0f6951791f8fd93424e8fcd8290755d3a73b2c8eb300a8d9cebff70e35227b78c" kind="enumvalue"><name>CLIPBOARD_STAVES</name></member>
+    <member refid="classvrv_1_1_clipboard_1a0f6951791f8fd93424e8fcd8290755d3a136f7a10aa6606b56270b58acec6b0a5" kind="enumvalue"><name>CLIPBOARD_LAYERELEMENTS</name></member>
+    <member refid="classvrv_1_1_clipboard_1a7f71242304582430aa4f480be240a771" kind="variable"><name>m_clipboardType</name></member>
+    <member refid="classvrv_1_1_clipboard_1af83585f520a820aa00d54d126f52a6d6" kind="variable"><name>m_doc</name></member>
+    <member refid="classvrv_1_1_clipboard_1a2597756056025b0fafdcd5a9749dadb9" kind="variable"><name>m_clipboardMeasures</name></member>
+    <member refid="classvrv_1_1_clipboard_1a7c72660034bcdb460fb3903828d8a7a4" kind="variable"><name>m_clipboardStaves</name></member>
+    <member refid="classvrv_1_1_clipboard_1aa06dac617a63834938dbd9621abdc191" kind="variable"><name>m_clipboardLayerElements</name></member>
+    <member refid="classvrv_1_1_clipboard_1a271edd9e420f7b252ae765cc6675d03b" kind="function"><name>SetDoc</name></member>
+    <member refid="classvrv_1_1_clipboard_1a219599194b516583d87cf222f1370d69" kind="function"><name>GetClipboardType</name></member>
+    <member refid="classvrv_1_1_clipboard_1acd22f2b027f2cedba07d697e95fda648" kind="function"><name>ClearClipboard</name></member>
+    <member refid="classvrv_1_1_clipboard_1a668343424c0114860379bf8ac48df90e" kind="function"><name>Copy</name></member>
+    <member refid="classvrv_1_1_clipboard_1a614f825df3451eac4d3525496a4dc6d2" kind="function"><name>Paste</name></member>
+    <member refid="classvrv_1_1_clipboard_1a180bbca2dfb920f531aa279ea3c3648a" kind="function"><name>CanCopy</name></member>
+    <member refid="classvrv_1_1_clipboard_1a2c3aa25418fa8762c16dcb9076a1250a" kind="function"><name>CanPaste</name></member>
   </compound>
   <compound refid="structvrv_1_1_closest_b_b" kind="struct"><name>vrv::ClosestBB</name>
     <member refid="structvrv_1_1_closest_b_b_1ae4c15a00f3ead7ec067bf72ce647aa55" kind="variable"><name>x</name></member>
@@ -2371,6 +2402,7 @@
     <member refid="classvrv_1_1_cursor_1abc7cc48955e49885ee99a90addd19fd8" kind="enum"><name>InputMode</name></member>
     <member refid="classvrv_1_1_cursor_1abc7cc48955e49885ee99a90addd19fd8a8aaaba1e6696b03428e9d416e09ef1fd" kind="enumvalue"><name>PITCH_FIRST</name></member>
     <member refid="classvrv_1_1_cursor_1abc7cc48955e49885ee99a90addd19fd8ae8e51af21d357e381914e0975e3813eb" kind="enumvalue"><name>DURATION_FIRST</name></member>
+    <member refid="classvrv_1_1_cursor_1abc7cc48955e49885ee99a90addd19fd8ad86e23cbb6f4802a18aad73df80e795a" kind="enumvalue"><name>COMBINED</name></member>
     <member refid="classvrv_1_1_cursor_1ad201116981db6fb88c91d81186fc80e2" kind="variable"><name>m_position</name></member>
     <member refid="classvrv_1_1_cursor_1a2a4753f4c7a73d222204740de73e16d3" kind="variable"><name>m_accid</name></member>
     <member refid="classvrv_1_1_cursor_1a3f1ac2678eb1a7632e5eb655926b6f75" kind="variable"><name>m_isAccidImplicit</name></member>
@@ -2421,6 +2453,8 @@
     <member refid="classvrv_1_1_cursor_1a48150a2d7efa412a70ee97289224e434" kind="function"><name>SetYRelPitchC</name></member>
     <member refid="classvrv_1_1_cursor_1a2f20f0076c5486e3bce58c447e073451" kind="function"><name>Veto</name></member>
     <member refid="classvrv_1_1_cursor_1a5dcf6c33119fddfe4a7e3f58ac0a2e25" kind="function"><name>OnSet</name></member>
+    <member refid="classvrv_1_1_cursor_1a1fa553f17e9d07d711b5c7985bc09351" kind="function"><name>GetInputModeFromStr</name></member>
+    <member refid="classvrv_1_1_cursor_1af40c04ecc2a73b7ab671f9923fc7fae5" kind="function"><name>GetInputModeFromValue</name></member>
   </compound>
   <compound refid="classvrv_1_1_cursor_functor" kind="class"><name>vrv::CursorFunctor</name>
     <member refid="classvrv_1_1_cursor_functor_1af8007f01c1ea9cb63c38a2bb75aec33b" kind="function"><name>CursorFunctor</name></member>
@@ -2524,6 +2558,16 @@
     <member refid="classvrv_1_1_del_1af41cfc8a55c16dd2d176f8c05429ead7" kind="function"><name>Clone</name></member>
     <member refid="classvrv_1_1_del_1ab5b7b40083784cc520df0f39c447f7a1" kind="function"><name>Reset</name></member>
     <member refid="classvrv_1_1_del_1af327ff43127b87b691f313f5a926e168" kind="function"><name>GetClassName</name></member>
+  </compound>
+  <compound refid="classvrv_1_1_delete_layer_functor" kind="class"><name>vrv::DeleteLayerFunctor</name>
+    <member refid="classvrv_1_1_delete_layer_functor_1ad8e25f825dc0b71436764d656dd79a9d" kind="function"><name>DeleteLayerFunctor</name></member>
+    <member refid="classvrv_1_1_delete_layer_functor_1a5c01912c8a68743b57d644e20a700731" kind="function"><name>~DeleteLayerFunctor</name></member>
+    <member refid="classvrv_1_1_delete_layer_functor_1a93b780e3aecd5524a6cc8d42bd08d210" kind="function"><name>ImplementsEndInterface</name></member>
+    <member refid="classvrv_1_1_delete_layer_functor_1a415c06ab014e0f8dfb5d3d881e0358d7" kind="function"><name>VisitDoc</name></member>
+    <member refid="classvrv_1_1_delete_layer_functor_1af82d6cfa7b80cdfa32c9bc79db628f7f" kind="function"><name>VisitStaff</name></member>
+    <member refid="classvrv_1_1_delete_layer_functor_1aa2beffb1608af1049a2eb2c30cacabc0" kind="variable"><name>m_staffN</name></member>
+    <member refid="classvrv_1_1_delete_layer_functor_1a7b4ef45ee5bf031dd2539cfa10f3b865" kind="variable"><name>m_layerN</name></member>
+    <member refid="classvrv_1_1_delete_layer_functor_1a1735fe6eb7b781fb483ee10a33966eb6" kind="variable"><name>m_canDelete</name></member>
   </compound>
   <compound refid="classvrv_1_1_delete_staff_functor" kind="class"><name>vrv::DeleteStaffFunctor</name>
     <member refid="classvrv_1_1_delete_staff_functor_1af606627d190efeceeed95e65fe5139ea" kind="function"><name>DeleteStaffFunctor</name></member>
@@ -3089,6 +3133,7 @@
     <member refid="classvrv_1_1_editor_toolkit_1afcd4f6c05718558567367e4671edd56c" kind="variable"><name>m_editStatus</name></member>
     <member refid="classvrv_1_1_editor_toolkit_1afda6e14eef758c086da4854d7447203c" kind="variable"><name>m_editResponse</name></member>
     <member refid="classvrv_1_1_editor_toolkit_1a23a46e854711b755deffb6856888ec56" kind="variable"><name>m_options</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_1adcd6cc1872947c747b51bccf7f78b7cd" kind="variable"><name>m_clipboard</name></member>
     <member refid="classvrv_1_1_editor_toolkit_1a6dd004f7d4c73c36012a459434d15c6f" kind="function"><name>EditorToolkit</name></member>
     <member refid="classvrv_1_1_editor_toolkit_1a5357f6dafd2f655359871f881e3209c6" kind="function"><name>~EditorToolkit</name></member>
     <member refid="classvrv_1_1_editor_toolkit_1a4072ba0fc25bf93cf164daa8b0772f2f" kind="function"><name>ParseEditorAction</name></member>
@@ -3099,7 +3144,7 @@
     <member refid="classvrv_1_1_editor_toolkit_1a3c2e1d4a870184f7e541a57ad5f9da26" kind="function"><name>AppendChild</name></member>
     <member refid="classvrv_1_1_editor_toolkit_1a0dc96dbfa7409e2e2b85868febac3f4c" kind="function"><name>InsertBefore</name></member>
     <member refid="classvrv_1_1_editor_toolkit_1ad1511dd6a2504934e3a7a312c55b9956" kind="function"><name>InsertAfter</name></member>
-    <member refid="classvrv_1_1_editor_toolkit_1afe5f301f298d18e40eac1104e0cc5812" kind="function"><name>GetElement</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_1aec9d83b4eacc9e5f777c1d03e85d5e3c" kind="function"><name>GetElement</name></member>
     <member refid="classvrv_1_1_editor_toolkit_1a3b2fc23681facf3a6da569906e91e395" kind="function"><name>PrepareInsertion</name></member>
     <member refid="classvrv_1_1_editor_toolkit_1a8210054a7b244fd137fad3c4c732aed4" kind="function"><name>ResolveElement</name></member>
     <member refid="classvrv_1_1_editor_toolkit_1a62737deeaa34a8f354c3876d81945d05" kind="function"><name>InsertMode</name></member>
@@ -3131,6 +3176,7 @@
     <member refid="classvrv_1_1_editor_toolkit_c_m_n_1a0f339912227f16ba855bdf0c488dd90d" kind="function"><name>TieElements</name></member>
     <member refid="classvrv_1_1_editor_toolkit_c_m_n_1acbee2889394af48eb73f6e2dd4e1d301" kind="enum"><name>CursorInsertType</name></member>
     <member refid="classvrv_1_1_editor_toolkit_c_m_n_1acbee2889394af48eb73f6e2dd4e1d301ac8494f54c3d00fd1b73f3987e812bab6" kind="enumvalue"><name>CURSOR_INSERT_NONE</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_c_m_n_1acbee2889394af48eb73f6e2dd4e1d301a1fb7213f1434daa88931cdd4cbc11573" kind="enumvalue"><name>CURSOR_INSERT_NOTE</name></member>
     <member refid="classvrv_1_1_editor_toolkit_c_m_n_1acbee2889394af48eb73f6e2dd4e1d301af8f0bca3efe2fce13882331f9c8b62fa" kind="enumvalue"><name>CURSOR_INSERT_REST</name></member>
     <member refid="classvrv_1_1_editor_toolkit_c_m_n_1acbee2889394af48eb73f6e2dd4e1d301ae821bef74de52aa97651e558593ab0a8" kind="enumvalue"><name>CURSOR_INSERT_TIE</name></member>
     <member refid="classvrv_1_1_editor_toolkit_c_m_n_1acbee2889394af48eb73f6e2dd4e1d301a6f2e4e265a3cca6fd1fb2342e678bd82" kind="enumvalue"><name>CURSOR_INSERT_COPY</name></member>
@@ -3204,55 +3250,68 @@
   </compound>
   <compound refid="classvrv_1_1_editor_toolkit_shared" kind="class"><name>vrv::EditorToolkitShared</name>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a741fc9065477c0c55833e884798f084a" kind="function"><name>Chain</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1a4e0f4e503956ba26161af1b656b66a61" kind="function"><name>ParseCopyAction</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1ab55a8c526e00244d7bc94e2bfab281e5" kind="function"><name>ParseContextAction</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1a8e6487ee762c02cf1b6a1ffef5b57152" kind="function"><name>ParseCutAction</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a87a233ce4514a41fa4694b0ae8d1ef32" kind="function"><name>ParseDeleteAction</name></member>
-    <member refid="classvrv_1_1_editor_toolkit_shared_1ad1c1b85adba6703bb24e4546b268c69a" kind="function"><name>ParseDragAction</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1a30dfb234ec17a7ada4dc348f48ee0b07" kind="function"><name>ParseDragAction</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a6eaf591a28bd627390c5435810c4a00e" kind="function"><name>ParseKeyDownAction</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a4b80ed0b4c6b93c74cb9326ee1c9fb2d" kind="function"><name>ParseInsertAction</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a2940a2e04054f083af037cc1f86542cd" kind="function"><name>ParseInsertControlAction</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a6a92c54df5d3508623505358bda24d0e" kind="function"><name>ParseNavigate</name></member>
-    <member refid="classvrv_1_1_editor_toolkit_shared_1a617e12990a4148440f6e3e2a9d91bc3c" kind="function"><name>ParseGetScoreDefAction</name></member>
-    <member refid="classvrv_1_1_editor_toolkit_shared_1a333de586cdcc74157c6c93f2ef3e76a2" kind="function"><name>ParseGetScoreDefKeySigAction</name></member>
-    <member refid="classvrv_1_1_editor_toolkit_shared_1a587f330cf48d9407914a99253c6d27c7" kind="function"><name>ParseGetScoreDefMeterSigAction</name></member>
-    <member refid="classvrv_1_1_editor_toolkit_shared_1a21ff8f009a4c77e66470c21a6a5ce8c6" kind="function"><name>ParseGetScoreDefStaffDefAction</name></member>
-    <member refid="classvrv_1_1_editor_toolkit_shared_1a84c01e146a056ae8f084b53b79c8caa9" kind="function"><name>ParseGetScoreDefStaffGrpAction</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1a94e865af84b7099a3edea25f88daa773" kind="function"><name>ParsePasteAction</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1af853ca1728c6be8ed9b950ead410e187" kind="function"><name>ParseGetScoreDefAction</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1a52089f8d73d72a4b3a49609bc276d96e" kind="function"><name>ParseGetScoreDefKeySigAction</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1a28852c8891a6190727d02efb28a25bf7" kind="function"><name>ParseGetScoreDefMeterSigAction</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1ac9d3afefcc7d33e7d79e3a477d49d074" kind="function"><name>ParseGetScoreDefStaffDefAction</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1a610b1f25d6ac98ff92f0a6bb8ccd01f8" kind="function"><name>ParseGetScoreDefStaffGrpAction</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a48640618e3128645c5b27269186ecb77" kind="function"><name>ParseResetCursorAction</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a222da42ab6c3ed9a4d1044d9473f5c66" kind="function"><name>ParseSelectAction</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a3fdd4c3ca7ced620ecf9fe65107ae232" kind="function"><name>ParseSetAction</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a8813ab3dc7fd61a464d146093e29f2ff" kind="function"><name>ParseSetCursorAction</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a27a9584cec62aa2992f212026b2b4e17" kind="function"><name>ParseUpdateCursorAction</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a92a828ec7b4d75811a0f820ae5daa6a7" kind="function"><name>ParseUpdatePitchAction</name></member>
-    <member refid="classvrv_1_1_editor_toolkit_shared_1a917e5e2576414098f7d3704f92c094d3" kind="function"><name>ParseSetScoreDefAction</name></member>
-    <member refid="classvrv_1_1_editor_toolkit_shared_1ac6bb5c23f9db6548166880b7aa954779" kind="function"><name>ParseSetScoreDefKeySigAction</name></member>
-    <member refid="classvrv_1_1_editor_toolkit_shared_1aae1d5bd2e3b1ff7dcdf69facb072b015" kind="function"><name>ParseSetScoreDefMeterSigAction</name></member>
-    <member refid="classvrv_1_1_editor_toolkit_shared_1a79ff218e4c88e4089697d90357caec97" kind="function"><name>ParseSetScoreDefStaffDefAction</name></member>
-    <member refid="classvrv_1_1_editor_toolkit_shared_1aab7a64628f1c456b01e575e52c800e18" kind="function"><name>ParseSetScoreDefStaffGrpAction</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1a028b194712cecd7772622476a5067738" kind="function"><name>ParseSetScoreDefAction</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1a83bec8f1806de01f96a7b89ef4fa3040" kind="function"><name>ParseSetScoreDefKeySigAction</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1aeca06f5ae76fb62fdea4ecbafcaf1f26" kind="function"><name>ParseSetScoreDefMeterSigAction</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1a335edc5e52eac3b3a445610910f589ff" kind="function"><name>ParseSetScoreDefStaffDefAction</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1ae1945297478000ee787ad38003cf41f7" kind="function"><name>ParseSetScoreDefStaffGrpAction</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a35f838fa6cdce2b5a7b9a47582b58425" kind="function"><name>ParseUpdateScoreDefAction</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1ad9ef660aefe7bad790e9177ab2bd3855" kind="function"><name>SetCursor</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1acb5894ae4982feed734b754ffa1881cc" kind="function"><name>UpdateCursor</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a72e6f7c8dce97dc18e4f9bf56829ac04" kind="function"><name>ResetCursor</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1ab7d0002f509d96683e53de67e68b4d6f" kind="function"><name>Copy</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1ad9eae567f53d24cbfd9031b36b02ecff" kind="function"><name>Cut</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a30bbc7fbf7652073ecdb3930dbc5cdf2" kind="function"><name>Delete</name></member>
-    <member refid="classvrv_1_1_editor_toolkit_shared_1a9728896e7abd3d2097c6e1cf25a40dd4" kind="function"><name>Drag</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1a46a280e945af1cbbd16609b94d95b30c" kind="function"><name>Drag</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1aa773a87c41921dcae2f6ed6dbf3a4e14" kind="function"><name>InsertControl</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1aaf696f24502ea43820495da69c907cf5" kind="function"><name>KeyDown</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a20fd0a7e2857f9835e7e438d3aa8a855" kind="function"><name>Navigate</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1a9aeea9cf6635c929cb79e0770387a846" kind="function"><name>Paste</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1ae83b19912f0abf192d63cf57e63d61ed" kind="function"><name>Select</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a88576c0607ed729a764e094a65f392a3" kind="function"><name>Set</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a86f18b94f6a90f62df27620ae62b886d" kind="function"><name>UpdatePitch</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1af2e2b4564e3132fefd84f8c0d747d5ff" kind="enum"><name>SelectCustom</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1af2e2b4564e3132fefd84f8c0d747d5ffa3a8f207e09c28d7cf29495524700abb0" kind="enumvalue"><name>SELECT_NONE</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1af2e2b4564e3132fefd84f8c0d747d5ffa883232315f7ad72d9ad2caaf8f00ac04" kind="enumvalue"><name>SELECT_NOTE</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1af2e2b4564e3132fefd84f8c0d747d5ffa23c318bcc37eca8b9246c80925d4f270" kind="enumvalue"><name>SELECT_STAFF</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1af2e2b4564e3132fefd84f8c0d747d5ffaca4f3c33f7e9751ade1ddf98d0959619" kind="enumvalue"><name>SELECT_TEXT_PARENT</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a8059c2964760e0cee36669e0eafd7c4b" kind="enum"><name>DeleteNavigation</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a8059c2964760e0cee36669e0eafd7c4ba033c20610eb218b7a01bdf9ca15b378a" kind="enumvalue"><name>DELETE_NO_NAVIGATON</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a8059c2964760e0cee36669e0eafd7c4ba383e8f4411c6dfa8a70ddbe5ae5d4e8c" kind="enumvalue"><name>DELETE_BACKSPACE</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a8059c2964760e0cee36669e0eafd7c4ba11a672d7e82b0b90efcf6af42dc47425" kind="enumvalue"><name>DELETE_FORWARD</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1a8f329b5354979861ac032d3636d28b99" kind="enum"><name>DragPhase</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1a8f329b5354979861ac032d3636d28b99a7fb64b52f7086b0efd9fcd1d3ce3e6ad" kind="enumvalue"><name>DRAG_START</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1a8f329b5354979861ac032d3636d28b99ae17afe67bb7ff83cade3163138be0c14" kind="enumvalue"><name>DRAG_MOVE</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1a8f329b5354979861ac032d3636d28b99a50a13a7c4266e5f0fa6c908d59cd2307" kind="enumvalue"><name>DRAG_END</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1aa75c082ac81fb59aa557cd22b5d2a283" kind="enum"><name>ScoreDefUpdate</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1aa75c082ac81fb59aa557cd22b5d2a283a0d7c7b3d0971cca4ba0c92c3ceeeb9e3" kind="enumvalue"><name>INSERT_ABOVE</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1aa75c082ac81fb59aa557cd22b5d2a283aa9914e100f05ff2a2d281f624180fd09" kind="enumvalue"><name>INSERT_BELOW</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1aa75c082ac81fb59aa557cd22b5d2a283a5c1f54015d788967eb4c02eb6003e5ca" kind="enumvalue"><name>INSERT_LAYER</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1aa75c082ac81fb59aa557cd22b5d2a283a49f8a2f4bb64056dd999391a06cad4ed" kind="enumvalue"><name>MOVE_UP</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1aa75c082ac81fb59aa557cd22b5d2a283ad474d244009a20fe7769df5e188c875b" kind="enumvalue"><name>MOVE_DOWN</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1aa75c082ac81fb59aa557cd22b5d2a283a95edb1e8075e02751d9d6273c694e704" kind="enumvalue"><name>DELETE_STAFF</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1aa75c082ac81fb59aa557cd22b5d2a283a961a29b83f02c45c8f4699c2726cf332" kind="enumvalue"><name>DELETE_LAYER</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a7967cc7bd6d2e58c93cf3e7ab04a0a65" kind="variable"><name>m_undoPrepared</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a2fb262832d86524707e5a1d5d85e6ef6" kind="variable"><name>m_undoStack</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a09a4fc4a508fd6744b73efac7ec31b51" kind="variable"><name>m_redoStack</name></member>
@@ -3260,41 +3319,50 @@
     <member refid="classvrv_1_1_editor_toolkit_shared_1a0f55409d2cfdea8f0ee297d8d9ac2721" kind="variable"><name>m_scoreContext</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a8591f23d2775c9f6ef9e59f342a61771" kind="variable"><name>m_sectionContext</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1af8bf81e83f26514448c3633a1d1048a1" kind="variable"><name>m_currentContext</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1a3e282e2dcbb9cdea55b3bcc5bdb8e263" kind="variable"><name>m_dragXOrigin</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1a85556e0241c91033cdb50b38a010037f" kind="variable"><name>m_dragYOrigin</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1a0b7f259e4a49a04976bb20c9fd7dde34" kind="variable"><name>m_dragElementXOrigin</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1ac039e0d4f5a94a4a0067d05664699155" kind="variable"><name>m_dragElementYOrigin</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a55adfbd016ea1865347b06e116feec8b" kind="function"><name>EditorToolkitShared</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a4a37d2d1d164cd92c1d1200bca78c985" kind="function"><name>~EditorToolkitShared</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a175437957380f6c62e8c2384b2e03936" kind="function"><name>ParseEditorAction</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a6808a8b0a9acbb58f65762d15a945118" kind="function"><name>ParseEditorAction</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a287480a98627c09fd93b36cfaff3a5d6" kind="function"><name>SetEditStatus</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a53b6055249f59bb94c2fb1e8348f6b08" kind="function"><name>ReloadEditStatus</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1a9392db7e88667defbabef1445f3b59db" kind="function"><name>ResetSelect</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1ac50245aedba578b93e64d2c6db2ede81" kind="function"><name>ResetDragOrigin</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1aa5027775443992dbaa0142b983ed61ad" kind="function"><name>PrepareUndo</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1ae5ca3ac9288161f5190d3bbff1593001" kind="function"><name>GetCurrentState</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a18716a4828abe80452392204d682ddaf" kind="function"><name>ReloadState</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a665694e3c0f41cc6af55e1ef359b0509" kind="function"><name>TrimUndoMemory</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a7825447e2a43b3a492d1464e2a719653" kind="function"><name>CanUndo</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a06884136b6e244d19d5e38616d5b8558" kind="function"><name>CanRedo</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1a44917cf3ccd6df62757737daf57ec828" kind="function"><name>CanCopyOrCut</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1a4a0754ca38c9d5b8a23c7fd82eba9594" kind="function"><name>CanPaste</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1aa2f47c50c7fc00ba2e2ab76e554d6bd5" kind="function"><name>Undo</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1ac8042cc8c64e719ec3bc2fec4bd1d4f1" kind="function"><name>Redo</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a86cd1384662130ae64a0d898494880fc" kind="function"><name>ClearContext</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1ade7f13c88a349af79aa1513d6fe295b4" kind="function"><name>ContextForElement</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1ace9a9dec26b4949382c7c1c200896e94" kind="function"><name>ContextForScores</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a4083aa6ca2133737e4180aa85ff6e424" kind="function"><name>ContextForSections</name></member>
-    <member refid="classvrv_1_1_editor_toolkit_shared_1a0580e51688af59a800dfc52a59f0738b" kind="function"><name>GetScoreDef</name></member>
-    <member refid="classvrv_1_1_editor_toolkit_shared_1a2a70fb63e39b007c45769aa107c3fb90" kind="function"><name>GetScoreDefKeySig</name></member>
-    <member refid="classvrv_1_1_editor_toolkit_shared_1a43e6b7fd8a7b789d3a2416bbc1cc3f23" kind="function"><name>GetScoreDefMeterSig</name></member>
-    <member refid="classvrv_1_1_editor_toolkit_shared_1ada642eda604cef6952fc820b7af989b7" kind="function"><name>GetScoreDefStaffDef</name></member>
-    <member refid="classvrv_1_1_editor_toolkit_shared_1ad6320a3f1afafce9482da5906661863c" kind="function"><name>GetScoreDefStaffGrp</name></member>
-    <member refid="classvrv_1_1_editor_toolkit_shared_1a88834e7af5be94964899fbeb5f5a9e0e" kind="function"><name>SetScoreDef</name></member>
-    <member refid="classvrv_1_1_editor_toolkit_shared_1a1a67fa4792b40c5f4fc7df83adb720e2" kind="function"><name>SetScoreDefKeySig</name></member>
-    <member refid="classvrv_1_1_editor_toolkit_shared_1a0404aef8a6f5bb3aefb45761abb5b0fe" kind="function"><name>SetScoreDefMeterSig</name></member>
-    <member refid="classvrv_1_1_editor_toolkit_shared_1a187a82a7c4c4dc70561d451a22af5b2e" kind="function"><name>SetScoreDefStaffDef</name></member>
-    <member refid="classvrv_1_1_editor_toolkit_shared_1a9f835bdf2359b05dc36ca22c10edd53c" kind="function"><name>SetScoreDefStaffGrp</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1adad54be1e748c226c2f5539ce2bbc260" kind="function"><name>GetScoreDef</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1a8a4c7a6affe8fe33412dd8aa663d2673" kind="function"><name>GetScoreDefKeySig</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1aa5b9e3d5ae5bf09e6557d9f7d51aa2b8" kind="function"><name>GetScoreDefMeterSig</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1abb3347f2540fa5fe2b2c9fa63d344d5e" kind="function"><name>GetScoreDefStaffDef</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1a21e14cfa8c3f4c1790e3e6e68684ecb3" kind="function"><name>GetScoreDefStaffGrp</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1aa1616b2452b75d1bcd1c3a8f7de2c9d8" kind="function"><name>SetScoreDef</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1a85c782d32b1f840ac111ff9f698af545" kind="function"><name>SetScoreDefKeySig</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1ae424b331f1cd50cf0b15b9be666168a0" kind="function"><name>SetScoreDefMeterSig</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1acd2ac9177c23fe6b797d8093c5276cb9" kind="function"><name>SetScoreDefStaffDef</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1a692cc9efe0cd4b297374d567e3b358ed" kind="function"><name>SetScoreDefStaffGrp</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1ae19f37b37604b4471b2aea882822b9cc" kind="function"><name>UpdateScoreDef</name></member>
-    <member refid="classvrv_1_1_editor_toolkit_shared_1a23ecc61f3036b393e88b4cbc699b7d91" kind="function"><name>ResolveScoreDef</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1a64e6c81107f44c928ad90a6b76eba358" kind="function"><name>ResolveScoreDef</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1ab61854da28d62119622aa607e5dc518f" kind="function"><name>ResolveScoreDefStaff</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a50f9187a6cb92a6d18428085cf514066" kind="function"><name>FinalizeScoreDefUpdate</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a011dadcfeddfc9e601356f0e99c8e1a6" kind="function"><name>ContextForObject</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1aec609411675eeb8df85b679151e25524" kind="function"><name>ContextForObjects</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a8837d0a75098c21dd9f9b6ab1e7d2b2f" kind="function"><name>ContextForReferences</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1ada56a7df09a23d1c6b806948d293b7be" kind="function"><name>ContextForMainScoreDef</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a3a4fe0b894efc16d6536e07116fca74c" kind="function"><name>GetScoreBasedChildrenFor</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a1ff02a238e1cfebfab7a5d9484a0b52a" kind="function"><name>PostProcessDeleteObjects</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1afe8002141e388f9fe365843bf83cedc5" kind="function"><name>PostProcessDelete</name></member>
@@ -3308,6 +3376,7 @@
     <member refid="classvrv_1_1_editor_toolkit_shared_1a1d6b63e943c3599a468642445e655ae3" kind="function"><name>GetNextMeasure</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1adbac767b5531e2bd53386ae306078551" kind="function"><name>GetNextStaff</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a760968ae9a41a6451555bfbb5bc5c461" kind="function"><name>GetNextLayer</name></member>
+    <member refid="classvrv_1_1_editor_toolkit_shared_1a0460db25e59789e63ab79bd94e0d2e60" kind="function"><name>GetElementInScoreDef</name></member>
     <member refid="classvrv_1_1_editor_toolkit_shared_1a97c0cc8605abb326b4a6f1433c80ff44" kind="function"><name>SpellMidi</name></member>
   </compound>
   <compound refid="classvrv_1_1_editor_tree_object" kind="class"><name>vrv::EditorTreeObject</name>
@@ -3607,9 +3676,11 @@
     <member refid="classvrv_1_1_find_element_in_layer_staff_def_functor_1a79691603842c5bc839f46946c1690cff" kind="function"><name>VisitScoreOrPartElement</name></member>
     <member refid="classvrv_1_1_find_element_in_layer_staff_def_functor_1a127c0e9124b2360916f8d68649c5e5a5" kind="function"><name>VisitSystem</name></member>
     <member refid="classvrv_1_1_find_element_in_layer_staff_def_functor_1a26616da818192cc726bb0d86fb0d57dd" kind="variable"><name>m_element</name></member>
+    <member refid="classvrv_1_1_find_element_in_layer_staff_def_functor_1a24813f41c9d20753e2a7e4740c0acf06" kind="variable"><name>m_isInMainScoreDef</name></member>
     <member refid="classvrv_1_1_find_element_in_layer_staff_def_functor_1a9983131e5c4a24df9eea084a42d6a152" kind="variable"><name>m_id</name></member>
     <member refid="classvrv_1_1_find_element_in_layer_staff_def_functor_1ac81c5d85afec4d80a580fa2480a418d7" kind="function"><name>ImplementsEndInterface</name></member>
     <member refid="classvrv_1_1_find_element_in_layer_staff_def_functor_1a44e21c1f9a060921f5470f0b8c992ff6" kind="function"><name>GetElement</name></member>
+    <member refid="classvrv_1_1_find_element_in_layer_staff_def_functor_1afe908a83b7a33c09452b79891d2f2215" kind="function"><name>IsInMainScoreDef</name></member>
   </compound>
   <compound refid="classvrv_1_1_find_extreme_by_comparison_functor" kind="class"><name>vrv::FindExtremeByComparisonFunctor</name>
     <member refid="classvrv_1_1_find_extreme_by_comparison_functor_1a66c9408833123046b05cb45b045baae9" kind="function"><name>FindExtremeByComparisonFunctor</name></member>
@@ -11067,6 +11138,20 @@
     <member refid="classvrv_1_1_unclear_1aed882f1d5ef7b28bde4b06ccfe3f6c71" kind="function"><name>Reset</name></member>
     <member refid="classvrv_1_1_unclear_1a2532b60efa44eabde2940ae51f0dce57" kind="function"><name>GetClassName</name></member>
   </compound>
+  <compound refid="classvrv_1_1_update_staff_grp_functor" kind="class"><name>vrv::UpdateStaffGrpFunctor</name>
+    <member refid="classvrv_1_1_update_staff_grp_functor_1a8267cb0709c6962dffc8e27c2ac6b797" kind="function"><name>UpdateStaffGrpFunctor</name></member>
+    <member refid="classvrv_1_1_update_staff_grp_functor_1af9a144df1465176c82b2dedd16aa4ed5" kind="function"><name>~UpdateStaffGrpFunctor</name></member>
+    <member refid="classvrv_1_1_update_staff_grp_functor_1ad5b066b05502d99eda66f95464b538ee" kind="function"><name>ImplementsEndInterface</name></member>
+    <member refid="classvrv_1_1_update_staff_grp_functor_1ae0867d53fb2c0badb194bcd028416f4e" kind="function"><name>VisitMeasure</name></member>
+    <member refid="classvrv_1_1_update_staff_grp_functor_1a9a1039e849860e5334f6d478d6137eff" kind="function"><name>VisitScoreDef</name></member>
+    <member refid="classvrv_1_1_update_staff_grp_functor_1a8c297302f713119651b2634b337da67a" kind="variable"><name>m_mainScoreDef</name></member>
+    <member refid="classvrv_1_1_update_staff_grp_functor_1a24f5364559e801d0dc12e6aeaabbb4bd" kind="variable"><name>m_staffGrpTemplate</name></member>
+    <member refid="classvrv_1_1_update_staff_grp_functor_1a8220ec192ad3d36f0e99697196996974" kind="variable"><name>m_staffPositions</name></member>
+    <member refid="classvrv_1_1_update_staff_grp_functor_1a36a6d06767f5407358a951f08fdd8aa7" kind="variable"><name>m_success</name></member>
+    <member refid="classvrv_1_1_update_staff_grp_functor_1ac3ab18533226f783b0702538c00a4f7e" kind="function"><name>IsSuccess</name></member>
+    <member refid="classvrv_1_1_update_staff_grp_functor_1a7cae646db662e0a5402dd9eb3ed95559" kind="function"><name>GetStaffRange</name></member>
+    <member refid="classvrv_1_1_update_staff_grp_functor_1a375133e85055a381dd98de8ababd9523" kind="function"><name>UpdateScoreDef</name></member>
+  </compound>
   <compound refid="classvrv_1_1_verse" kind="class"><name>vrv::Verse</name>
     <member refid="classvrv_1_1_verse_1a190d5d8b4ef33b20d111efec4fc7bb0b" kind="function"><name>Verse</name></member>
     <member refid="classvrv_1_1_verse_1a98529570ab28b9440bfa26c9afd60f03" kind="function"><name>~Verse</name></member>
@@ -12963,6 +13048,8 @@
   </compound>
   <compound refid="clef_8h" kind="file"><name>clef.h</name>
   </compound>
+  <compound refid="clipboard_8h" kind="file"><name>clipboard.h</name>
+  </compound>
   <compound refid="comparison_8h" kind="file"><name>comparison.h</name>
   </compound>
   <compound refid="controlelement_8h" kind="file"><name>controlelement.h</name>
@@ -13452,6 +13539,10 @@
     <member refid="vrvdef_8h_1ab5fa1c6a9cbf3582aed5b91db258fbff" kind="define"><name>SUB_SCRIPT_POSITION</name></member>
     <member refid="vrvdef_8h_1aaf8f51e79dc68935c9faf9d5c1252a6f" kind="define"><name>NOTE_HEIGHT_TO_STAFF_SIZE_RATIO</name></member>
     <member refid="vrvdef_8h_1a161ce15818a35dce1d5acd99ac886bcd" kind="define"><name>NOTE_WIDTH_TO_STAFF_SIZE_RATIO</name></member>
+    <member refid="vrvdef_8h_1a513443e02cac3c832f0616399d2d8bfb" kind="define"><name>CHAINED_ID</name></member>
+    <member refid="vrvdef_8h_1acaf455ec89e1f4185b5c6b0efde34c2e" kind="define"><name>MAIN_SCOREDEF</name></member>
+    <member refid="vrvdef_8h_1ab0beb76f3768a7c3d60fc5cb19d4dd2a" kind="define"><name>SELECTION_ID</name></member>
+    <member refid="vrvdef_8h_1a81b6444a93fdcc4b2ae0d0156bd30a88" kind="define"><name>SELECTION_SECONDARY_ID</name></member>
   </compound>
   <compound refid="zone_8h" kind="file"><name>zone.h</name>
   </compound>

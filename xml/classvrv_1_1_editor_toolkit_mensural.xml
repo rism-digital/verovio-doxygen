@@ -24,7 +24,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_mensural.h" line="31" column="5" bodyfile="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_mensural.h" bodystart="31" bodyend="31"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_mensural.h" line="33" column="5" bodyfile="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_mensural.h" bodystart="33" bodyend="33"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
@@ -263,6 +263,10 @@
         <label>vrv::BoundingBox</label>
         <link refid="classvrv_1_1_bounding_box"/>
       </node>
+      <node id="116">
+        <label>vrv::Clipboard</label>
+        <link refid="classvrv_1_1_clipboard"/>
+      </node>
       <node id="4">
         <label>vrv::Cursor</label>
         <link refid="classvrv_1_1_cursor"/>
@@ -323,6 +327,9 @@
         <childnode refid="105" relation="usage">
           <edgelabel>m_view</edgelabel>
         </childnode>
+        <childnode refid="116" relation="usage">
+          <edgelabel>m_clipboard</edgelabel>
+        </childnode>
       </node>
       <node id="1">
         <label>vrv::EditorToolkitMensural</label>
@@ -335,13 +342,13 @@
         <link refid="classvrv_1_1_editor_toolkit_shared"/>
         <childnode refid="3" relation="public-inheritance">
         </childnode>
-        <childnode refid="116" relation="usage">
+        <childnode refid="117" relation="usage">
           <edgelabel>m_currentContext</edgelabel>
           <edgelabel>m_scoreContext</edgelabel>
           <edgelabel>m_sectionContext</edgelabel>
         </childnode>
       </node>
-      <node id="116">
+      <node id="117">
         <label>vrv::EditorTreeObject</label>
         <link refid="classvrv_1_1_editor_tree_object"/>
         <childnode refid="7" relation="public-inheritance">
@@ -889,26 +896,36 @@
         <link refid="classvrv_1_1_visibility_drawing_interface"/>
       </node>
     </collaborationgraph>
-    <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_mensural.h" line="29" column="1" bodyfile="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_mensural.h" bodystart="29" bodyend="32"/>
+    <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_mensural.h" line="31" column="1" bodyfile="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_mensural.h" bodystart="31" bodyend="34"/>
     <listofallmembers>
       <member refid="classvrv_1_1_editor_toolkit_1a3c2e1d4a870184f7e541a57ad5f9da26" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>AppendChild</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a44917cf3ccd6df62757737daf57ec828" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>CanCopyOrCut</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a4a0754ca38c9d5b8a23c7fd82eba9594" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>CanPaste</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a06884136b6e244d19d5e38616d5b8558" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>CanRedo</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a7825447e2a43b3a492d1464e2a719653" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>CanUndo</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a741fc9065477c0c55833e884798f084a" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>Chain</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a86cd1384662130ae64a0d898494880fc" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ClearContext</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1ade7f13c88a349af79aa1513d6fe295b4" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ContextForElement</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1ada56a7df09a23d1c6b806948d293b7be" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ContextForMainScoreDef</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a011dadcfeddfc9e601356f0e99c8e1a6" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ContextForObject</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1aec609411675eeb8df85b679151e25524" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ContextForObjects</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a8837d0a75098c21dd9f9b6ab1e7d2b2f" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ContextForReferences</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1ace9a9dec26b4949382c7c1c200896e94" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ContextForScores</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a4083aa6ca2133737e4180aa85ff6e424" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ContextForSections</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1ab7d0002f509d96683e53de67e68b4d6f" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>Copy</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1ad9eae567f53d24cbfd9031b36b02ecff" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>Cut</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a30bbc7fbf7652073ecdb3930dbc5cdf2" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>Delete</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a8059c2964760e0cee36669e0eafd7c4ba383e8f4411c6dfa8a70ddbe5ae5d4e8c" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>DELETE_BACKSPACE</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a8059c2964760e0cee36669e0eafd7c4ba11a672d7e82b0b90efcf6af42dc47425" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>DELETE_FORWARD</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1aa75c082ac81fb59aa557cd22b5d2a283a961a29b83f02c45c8f4699c2726cf332" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>DELETE_LAYER</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a8059c2964760e0cee36669e0eafd7c4ba033c20610eb218b7a01bdf9ca15b378a" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>DELETE_NO_NAVIGATON</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1aa75c082ac81fb59aa557cd22b5d2a283a95edb1e8075e02751d9d6273c694e704" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>DELETE_STAFF</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a8059c2964760e0cee36669e0eafd7c4b" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>DeleteNavigation</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a9728896e7abd3d2097c6e1cf25a40dd4" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>Drag</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a46a280e945af1cbbd16609b94d95b30c" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>Drag</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a8f329b5354979861ac032d3636d28b99a50a13a7c4266e5f0fa6c908d59cd2307" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>DRAG_END</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a8f329b5354979861ac032d3636d28b99ae17afe67bb7ff83cade3163138be0c14" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>DRAG_MOVE</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a8f329b5354979861ac032d3636d28b99a7fb64b52f7086b0efd9fcd1d3ce3e6ad" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>DRAG_START</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a8f329b5354979861ac032d3636d28b99" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>DragPhase</name></member>
       <member refid="classvrv_1_1_editor_toolkit_1a6dd004f7d4c73c36012a459434d15c6f" prot="public" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>EditorToolkit</name></member>
       <member refid="classvrv_1_1_editor_toolkit_mensural_1a933d6f85afde75723a6c1a0354fc0c61" prot="public" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>EditorToolkitMensural</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a55adfbd016ea1865347b06e116feec8b" prot="public" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>EditorToolkitShared</name></member>
@@ -918,7 +935,7 @@
       <member refid="classvrv_1_1_editor_toolkit_shared_1a669bca66eac8160e98a7093b699b061b" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>GetAccidBefore</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1aa230f0b2f55140d3efd7b0945b6e94d5" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>GetActualAccid</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1ae5ca3ac9288161f5190d3bbff1593001" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>GetCurrentState</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_1afe5f301f298d18e40eac1104e0cc5812" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>GetElement</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_1aec9d83b4eacc9e5f777c1d03e85d5e3c" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>GetElement</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a760968ae9a41a6451555bfbb5bc5c461" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>GetNextLayer</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a1d6b63e943c3599a468642445e655ae3" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>GetNextMeasure</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1adbac767b5531e2bd53386ae306078551" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>GetNextStaff</name></member>
@@ -926,22 +943,28 @@
       <member refid="classvrv_1_1_editor_toolkit_shared_1a1c97a3cf6b5891b8f4c6f5508523583b" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>GetPreviousMeasure</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1afc241fcb261471cc5fe6ecdf2ef96178" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>GetPreviousStaff</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a3a4fe0b894efc16d6536e07116fca74c" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>GetScoreBasedChildrenFor</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a0580e51688af59a800dfc52a59f0738b" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>GetScoreDef</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a2a70fb63e39b007c45769aa107c3fb90" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>GetScoreDefKeySig</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a43e6b7fd8a7b789d3a2416bbc1cc3f23" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>GetScoreDefMeterSig</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1ada642eda604cef6952fc820b7af989b7" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>GetScoreDefStaffDef</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1ad6320a3f1afafce9482da5906661863c" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>GetScoreDefStaffGrp</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1adad54be1e748c226c2f5539ce2bbc260" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>GetScoreDef</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a8a4c7a6affe8fe33412dd8aa663d2673" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>GetScoreDefKeySig</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1aa5b9e3d5ae5bf09e6557d9f7d51aa2b8" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>GetScoreDefMeterSig</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1abb3347f2540fa5fe2b2c9fa63d344d5e" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>GetScoreDefStaffDef</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a21e14cfa8c3f4c1790e3e6e68684ecb3" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>GetScoreDefStaffGrp</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1aa75c082ac81fb59aa557cd22b5d2a283a0d7c7b3d0971cca4ba0c92c3ceeeb9e3" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>INSERT_ABOVE</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1aa75c082ac81fb59aa557cd22b5d2a283aa9914e100f05ff2a2d281f624180fd09" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>INSERT_BELOW</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1aa75c082ac81fb59aa557cd22b5d2a283a5c1f54015d788967eb4c02eb6003e5ca" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>INSERT_LAYER</name></member>
       <member refid="classvrv_1_1_editor_toolkit_1ad1511dd6a2504934e3a7a312c55b9956" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>InsertAfter</name></member>
       <member refid="classvrv_1_1_editor_toolkit_1a0dc96dbfa7409e2e2b85868febac3f4c" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>InsertBefore</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1aa773a87c41921dcae2f6ed6dbf3a4e14" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>InsertControl</name></member>
       <member refid="classvrv_1_1_editor_toolkit_1a62737deeaa34a8f354c3876d81945d05" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>InsertMode</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1aaf696f24502ea43820495da69c907cf5" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>KeyDown</name></member>
       <member refid="classvrv_1_1_editor_toolkit_1af73136c951b50ee2e4e13dbaa400d0ad" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>m_chainedId</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_1adcd6cc1872947c747b51bccf7f78b7cd" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>m_clipboard</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1af8bf81e83f26514448c3633a1d1048a1" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>m_currentContext</name></member>
       <member refid="classvrv_1_1_editor_toolkit_1a28113ce32e849c87316c87b2e9217f37" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>m_cursor</name></member>
       <member refid="classvrv_1_1_editor_toolkit_1a7f13a9e3501c89738646d52704854230" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>m_doc</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a0b7f259e4a49a04976bb20c9fd7dde34" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>m_dragElementXOrigin</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1ac039e0d4f5a94a4a0067d05664699155" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>m_dragElementYOrigin</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a3e282e2dcbb9cdea55b3bcc5bdb8e263" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>m_dragXOrigin</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a85556e0241c91033cdb50b38a010037f" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>m_dragYOrigin</name></member>
       <member refid="classvrv_1_1_editor_toolkit_1afda6e14eef758c086da4854d7447203c" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>m_editResponse</name></member>
       <member refid="classvrv_1_1_editor_toolkit_1afcd4f6c05718558567367e4671edd56c" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>m_editStatus</name></member>
       <member refid="classvrv_1_1_editor_toolkit_1a23a46e854711b755deffb6856888ec56" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>m_options</name></member>
@@ -961,31 +984,35 @@
       <member refid="classvrv_1_1_editor_toolkit_shared_1a20fd0a7e2857f9835e7e438d3aa8a855" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>Navigate</name></member>
       <member refid="classvrv_1_1_editor_toolkit_1aea7f982eda641f2d108a51f235509ec1" prot="public" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>OptionsChanged</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1ab55a8c526e00244d7bc94e2bfab281e5" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseContextAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a4e0f4e503956ba26161af1b656b66a61" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseCopyAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a8e6487ee762c02cf1b6a1ffef5b57152" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseCutAction</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a87a233ce4514a41fa4694b0ae8d1ef32" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseDeleteAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1ad1c1b85adba6703bb24e4546b268c69a" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseDragAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a30dfb234ec17a7ada4dc348f48ee0b07" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseDragAction</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a175437957380f6c62e8c2384b2e03936" prot="public" virt="virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseEditorAction</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a6808a8b0a9acbb58f65762d15a945118" prot="public" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseEditorAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a617e12990a4148440f6e3e2a9d91bc3c" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseGetScoreDefAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a333de586cdcc74157c6c93f2ef3e76a2" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseGetScoreDefKeySigAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a587f330cf48d9407914a99253c6d27c7" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseGetScoreDefMeterSigAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a21ff8f009a4c77e66470c21a6a5ce8c6" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseGetScoreDefStaffDefAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a84c01e146a056ae8f084b53b79c8caa9" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseGetScoreDefStaffGrpAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1af853ca1728c6be8ed9b950ead410e187" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseGetScoreDefAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a52089f8d73d72a4b3a49609bc276d96e" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseGetScoreDefKeySigAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a28852c8891a6190727d02efb28a25bf7" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseGetScoreDefMeterSigAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1ac9d3afefcc7d33e7d79e3a477d49d074" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseGetScoreDefStaffDefAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a610b1f25d6ac98ff92f0a6bb8ccd01f8" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseGetScoreDefStaffGrpAction</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a4b80ed0b4c6b93c74cb9326ee1c9fb2d" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseInsertAction</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a2940a2e04054f083af037cc1f86542cd" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseInsertControlAction</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a6eaf591a28bd627390c5435810c4a00e" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseKeyDownAction</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a6a92c54df5d3508623505358bda24d0e" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseNavigate</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a94e865af84b7099a3edea25f88daa773" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParsePasteAction</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a48640618e3128645c5b27269186ecb77" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseResetCursorAction</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a222da42ab6c3ed9a4d1044d9473f5c66" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseSelectAction</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a3fdd4c3ca7ced620ecf9fe65107ae232" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseSetAction</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a8813ab3dc7fd61a464d146093e29f2ff" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseSetCursorAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a917e5e2576414098f7d3704f92c094d3" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseSetScoreDefAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1ac6bb5c23f9db6548166880b7aa954779" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseSetScoreDefKeySigAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1aae1d5bd2e3b1ff7dcdf69facb072b015" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseSetScoreDefMeterSigAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a79ff218e4c88e4089697d90357caec97" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseSetScoreDefStaffDefAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1aab7a64628f1c456b01e575e52c800e18" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseSetScoreDefStaffGrpAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a028b194712cecd7772622476a5067738" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseSetScoreDefAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a83bec8f1806de01f96a7b89ef4fa3040" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseSetScoreDefKeySigAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1aeca06f5ae76fb62fdea4ecbafcaf1f26" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseSetScoreDefMeterSigAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a335edc5e52eac3b3a445610910f589ff" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseSetScoreDefStaffDefAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1ae1945297478000ee787ad38003cf41f7" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseSetScoreDefStaffGrpAction</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a27a9584cec62aa2992f212026b2b4e17" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseUpdateCursorAction</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a92a828ec7b4d75811a0f820ae5daa6a7" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseUpdatePitchAction</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a35f838fa6cdce2b5a7b9a47582b58425" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ParseUpdateScoreDefAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a9aeea9cf6635c929cb79e0770387a846" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>Paste</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1ac3fd2d8820b4e39054f59ca5a2c392ba" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>PostEditRestriction</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1afe8002141e388f9fe365843bf83cedc5" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>PostProcessDelete</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a1ff02a238e1cfebfab7a5d9484a0b52a" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>PostProcessDeleteObjects</name></member>
@@ -995,24 +1022,26 @@
       <member refid="classvrv_1_1_editor_toolkit_shared_1a53b6055249f59bb94c2fb1e8348f6b08" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ReloadEditStatus</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a18716a4828abe80452392204d682ddaf" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ReloadState</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a72e6f7c8dce97dc18e4f9bf56829ac04" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ResetCursor</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_1a7fa65855f8083e0c3b97550f2df8d3f5" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ResetSelect</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1ac50245aedba578b93e64d2c6db2ede81" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ResetDragOrigin</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a9392db7e88667defbabef1445f3b59db" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ResetSelect</name></member>
       <member refid="classvrv_1_1_editor_toolkit_1a8210054a7b244fd137fad3c4c732aed4" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ResolveElement</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a23ecc61f3036b393e88b4cbc699b7d91" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ResolveScoreDef</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a64e6c81107f44c928ad90a6b76eba358" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ResolveScoreDef</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1ab61854da28d62119622aa607e5dc518f" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ResolveScoreDefStaff</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1aa75c082ac81fb59aa557cd22b5d2a283" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>ScoreDefUpdate</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1ae83b19912f0abf192d63cf57e63d61ed" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>Select</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1af2e2b4564e3132fefd84f8c0d747d5ffa3a8f207e09c28d7cf29495524700abb0" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>SELECT_NONE</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1af2e2b4564e3132fefd84f8c0d747d5ffa883232315f7ad72d9ad2caaf8f00ac04" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>SELECT_NOTE</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1af2e2b4564e3132fefd84f8c0d747d5ffa23c318bcc37eca8b9246c80925d4f270" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>SELECT_STAFF</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1af2e2b4564e3132fefd84f8c0d747d5ffaca4f3c33f7e9751ade1ddf98d0959619" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>SELECT_TEXT_PARENT</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1af2e2b4564e3132fefd84f8c0d747d5ff" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>SelectCustom</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a88576c0607ed729a764e094a65f392a3" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>Set</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1ad9ef660aefe7bad790e9177ab2bd3855" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>SetCursor</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a287480a98627c09fd93b36cfaff3a5d6" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>SetEditStatus</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a88834e7af5be94964899fbeb5f5a9e0e" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>SetScoreDef</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a1a67fa4792b40c5f4fc7df83adb720e2" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>SetScoreDefKeySig</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a0404aef8a6f5bb3aefb45761abb5b0fe" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>SetScoreDefMeterSig</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a187a82a7c4c4dc70561d451a22af5b2e" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>SetScoreDefStaffDef</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a9f835bdf2359b05dc36ca22c10edd53c" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>SetScoreDefStaffGrp</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1aa1616b2452b75d1bcd1c3a8f7de2c9d8" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>SetScoreDef</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a85c782d32b1f840ac111ff9f698af545" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>SetScoreDefKeySig</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1ae424b331f1cd50cf0b15b9be666168a0" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>SetScoreDefMeterSig</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1acd2ac9177c23fe6b797d8093c5276cb9" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>SetScoreDefStaffDef</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a692cc9efe0cd4b297374d567e3b358ed" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>SetScoreDefStaffGrp</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a665694e3c0f41cc6af55e1ef359b0509" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>TrimUndoMemory</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1aa2f47c50c7fc00ba2e2ab76e554d6bd5" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>Undo</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1acb5894ae4982feed734b754ffa1881cc" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitMensural</scope><name>UpdateCursor</name></member>

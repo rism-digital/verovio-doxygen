@@ -61,6 +61,7 @@ var dir_c4b80f8a98d79512eca1f5c943145ccd =
     [ "choice.h", "choice_8h_source.html", null ],
     [ "chord.h", "chord_8h_source.html", null ],
     [ "clef.h", "clef_8h_source.html", null ],
+    [ "clipboard.h", "clipboard_8h_source.html", null ],
     [ "comparison.h", "comparison_8h_source.html", null ],
     [ "controlelement.h", "controlelement_8h_source.html", null ],
     [ "convertfunctor.h", "convertfunctor_8h_source.html", null ],
