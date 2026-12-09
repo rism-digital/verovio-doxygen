@@ -29,6 +29,7 @@ var classvrv_1_1_measure =
     [ "IsSupportedChild", "classvrv_1_1_measure.html#a2d89cffaa1b1255964c50dd7ad1ef691", null ],
     [ "Reset", "classvrv_1_1_measure.html#abea90dea35729eb5ce1fd1f1aad9dcda", null ],
     [ "ResetCachedDrawingX", "classvrv_1_1_measure.html#abb732e601d47f3dfe7f409d303e0bb8a", null ],
+    [ "ResetCachedLayout", "classvrv_1_1_measure.html#a471ee4757c94d267f4fdb263979eabbd", null ],
     [ "SelectDrawingBarLines", "classvrv_1_1_measure.html#afa31de9cad0b7b2b382207d79e86162d", null ],
     [ "SetCurrentTempo", "classvrv_1_1_measure.html#a4201006dc4785bd7b9219648737d9b3c", null ],
     [ "SetDrawingBarLines", "classvrv_1_1_measure.html#aca48f477de36086120f4db67a428f1b2", null ],

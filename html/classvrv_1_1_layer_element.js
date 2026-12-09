@@ -31,6 +31,7 @@ var classvrv_1_1_layer_element =
     [ "IsRelativeToStaff", "classvrv_1_1_layer_element.html#a96557dae7229251dbdadfeb15f0d8b91", null ],
     [ "IsScoreDefElement", "classvrv_1_1_layer_element.html#a76c5dc2122f41da2f352a8d585b382c8", null ],
     [ "Reset", "classvrv_1_1_layer_element.html#a6cc22ea81270327ac7b87a5a3c20216e", null ],
+    [ "ResetCachedLayout", "classvrv_1_1_layer_element.html#ab4382fa3fc3919d6083a73b37218b6f9", null ],
     [ "StemModToGlyph", "classvrv_1_1_layer_element.html#afa714fc21d6337b9f3144741dd95efef", null ],
     [ "ThisOrSameasLink", "classvrv_1_1_layer_element.html#a1fe32aecb40c3f2cc18cfee55edeb2f0", null ],
     [ "m_cachedXRel", "classvrv_1_1_layer_element.html#a29f3a9d4472de2ece86abce25c87139c", null ],

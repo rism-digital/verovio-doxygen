@@ -1,5 +1,10 @@
 var NAVTREEINDEX9 =
 {
+"classvrv_1_1_view.html#a851d75c2d465a1c90b7d97082b961a1b":[1,0,1,462,6],
+"classvrv_1_1_view.html#a922bb7e5bab67bd8e28206bd6e4f8c8e":[1,0,1,462,9],
+"classvrv_1_1_view.html#ab16976e8a08645f3fdb70a658ede2c15":[1,0,1,462,10],
+"classvrv_1_1_view.html#ab488f428b7b24eb44a121308ba628efb":[1,0,1,462,5],
+"classvrv_1_1_view.html#ab5ef7b2a07a51f1a7ef40670b1ea8257":[1,0,1,462,2],
 "classvrv_1_1_view.html#ae71d5dd5d3791d6ffb25dfde2b37a26f":[1,0,1,462,4],
 "classvrv_1_1_view.html#af1ad1da56835eef701839b9f04a8cd36":[1,0,1,462,12],
 "classvrv_1_1_view.html#afe6147dc2aa9a756204fbc2a180ec24c":[1,0,1,462,3],
@@ -244,10 +249,5 @@ var NAVTREEINDEX9 =
 "score_8h_source.html":[2,0,0,0,215],
 "scoredef_8h_source.html":[2,0,0,0,216],
 "scoredefinterface_8h_source.html":[2,0,0,0,217],
-"scoreorpartelement_8h_source.html":[2,0,0,0,218],
-"scoringupfunctor_8h_source.html":[2,0,0,0,219],
-"section_8h_source.html":[2,0,0,0,220],
-"setscoredeffunctor_8h_source.html":[2,0,0,0,221],
-"sic_8h_source.html":[2,0,0,0,222],
-"slur_8h_source.html":[2,0,0,0,223]
+"scoreorpartelement_8h_source.html":[2,0,0,0,218]
 };

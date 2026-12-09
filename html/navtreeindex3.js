@@ -1,5 +1,7 @@
 var NAVTREEINDEX3 =
 {
+"classvrv_1_1_find_all_referring_objects_functor.html#aadd67c7b8bccb4f0caed466ff398013b":[1,0,1,197,0],
+"classvrv_1_1_find_by_comparison_functor.html":[1,0,1,191],
 "classvrv_1_1_find_by_comparison_functor.html#ae7e514b034d8e3af5d933c742f3f98a1":[1,0,1,191,0],
 "classvrv_1_1_find_by_i_d_functor.html":[1,0,1,192],
 "classvrv_1_1_find_by_i_d_functor.html#a11845a8865189b168f44227aa63598e8":[1,0,1,192,0],
@@ -26,12 +28,13 @@ var NAVTREEINDEX3 =
 "classvrv_1_1_flag.html#abe0be0e6bd36433fcb1ff6d29ebbc78f":[1,0,1,170,2],
 "classvrv_1_1_flag.html#af4bab954d7c6a7923ec089c982f8e0a3":[1,0,1,170,3],
 "classvrv_1_1_floating_curve_positioner.html":[1,0,1,207],
-"classvrv_1_1_floating_curve_positioner.html#a30ccff64031b6f8e36666e5ff1890223":[1,0,1,207,8],
+"classvrv_1_1_floating_curve_positioner.html#a30ccff64031b6f8e36666e5ff1890223":[1,0,1,207,9],
 "classvrv_1_1_floating_curve_positioner.html#a49c41f1d4fff70cf7d01b25d546ffdd2":[1,0,1,207,1],
 "classvrv_1_1_floating_curve_positioner.html#a4fbc85ac14f92d9d51fe346f56a5a574":[1,0,1,207,6],
 "classvrv_1_1_floating_curve_positioner.html#a6f562a2c699d4a13602eb26f105c617f":[1,0,1,207,3],
+"classvrv_1_1_floating_curve_positioner.html#a72096d5586718a657eb821147f3a47f4":[1,0,1,207,7],
 "classvrv_1_1_floating_curve_positioner.html#a77060e0dbc69dc9a839497fba690acab":[1,0,1,207,0],
-"classvrv_1_1_floating_curve_positioner.html#a91f91d2639e931d321fae0dc47dd2f07":[1,0,1,207,7],
+"classvrv_1_1_floating_curve_positioner.html#a91f91d2639e931d321fae0dc47dd2f07":[1,0,1,207,8],
 "classvrv_1_1_floating_curve_positioner.html#acba682e6b500ae795ba50bc88d6a5dbc":[1,0,1,207,2],
 "classvrv_1_1_floating_curve_positioner.html#acf6229982048e963f98e56b66074d33f":[1,0,1,207,4],
 "classvrv_1_1_floating_curve_positioner.html#aefec39dd4e558c3bd02998144285cccc":[1,0,1,207,5],
@@ -246,8 +249,5 @@ var NAVTREEINDEX3 =
 "classvrv_1_1_layer_def.html":[1,0,1,265],
 "classvrv_1_1_layer_def.html#a0e298ea3f6b2c884e64818a6f57d33ea":[1,0,1,265,3],
 "classvrv_1_1_layer_def.html#a2af782600f7ad36fd7200335b15f8f59":[1,0,1,265,1],
-"classvrv_1_1_layer_def.html#aa9cb25251f86a26f94502cc13fceb9c4":[1,0,1,265,2],
-"classvrv_1_1_layer_def.html#adb3205f928b22dd7a12dfbae4e673720":[1,0,1,265,0],
-"classvrv_1_1_layer_element.html":[1,0,1,266],
-"classvrv_1_1_layer_element.html#a0ed3a40420a298b9cea1d354bbbd1f9d":[1,0,1,266,7]
+"classvrv_1_1_layer_def.html#aa9cb25251f86a26f94502cc13fceb9c4":[1,0,1,265,2]
 };

@@ -1,5 +1,10 @@
 var NAVTREEINDEX7 =
 {
+"classvrv_1_1_score_def_optimize_functor.html#a6781d82c5f9be22a3f2cc3c078017bc8":[1,0,1,402,0],
+"classvrv_1_1_score_def_set_current_functor.html":[1,0,1,401],
+"classvrv_1_1_score_def_set_current_functor.html#a8b72c1f11fb3c26d5f856419c22cf49b":[1,0,1,401,0],
+"classvrv_1_1_score_def_set_current_page_functor.html":[1,0,1,400],
+"classvrv_1_1_score_def_set_current_page_functor.html#a684ce15cb53b9337c3b1dcc011c38024":[1,0,1,400,0],
 "classvrv_1_1_score_def_set_grp_sym_functor.html":[1,0,1,404],
 "classvrv_1_1_score_def_set_grp_sym_functor.html#a3a2e58a0bef5ff65f00f1a48e7f04167":[1,0,1,404,0],
 "classvrv_1_1_score_def_set_ossia_functor.html":[1,0,1,405],
@@ -244,10 +249,5 @@ var NAVTREEINDEX7 =
 "classvrv_1_1_system_aligner.html#ac94f769510d0d5fa8b6228f13fc5cc58":[1,0,1,460,7],
 "classvrv_1_1_system_aligner.html#acb530599a3c9d0ba25439d795b3764ce":[1,0,1,460,3],
 "classvrv_1_1_system_aligner.html#ad0e06e496695311765d23f27e0f69131":[1,0,1,460,15],
-"classvrv_1_1_system_aligner.html#af23ac88b55c4dfcd4e7d038e1eef6196":[1,0,1,460,4],
-"classvrv_1_1_system_aligner.html#af4900d0bffe36fafb8196c6d00790c40":[1,0,1,460,2],
-"classvrv_1_1_system_aligner.html#af6e99ee653f45a8e2701891531046e73":[1,0,1,460,11],
-"classvrv_1_1_system_element.html":[1,0,1,430],
-"classvrv_1_1_system_element.html#a052b062bad0d78113a1067212a24c816":[1,0,1,430,1],
-"classvrv_1_1_system_element.html#a9f9c7151d76af6a893dc9848fae075ad":[1,0,1,430,0]
+"classvrv_1_1_system_aligner.html#af23ac88b55c4dfcd4e7d038e1eef6196":[1,0,1,460,4]
 };
