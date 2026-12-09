@@ -587,7 +587,7 @@
         <label>iterator</label>
       </node>
       <node id="66">
-        <label>jsonxx.h</label>
+        <label>json.hpp</label>
       </node>
       <node id="11">
         <label>list</label>
@@ -1141,14 +1141,14 @@
 <codeline lineno="647"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
 <codeline lineno="650"><highlight class="normal"><sp/><sp/><sp/><sp/>MEIOutputExtended(<ref refid="classvrv_1_1_doc" kindref="compound">Doc</ref><sp/>*doc);</highlight></codeline>
 <codeline lineno="652"><highlight class="normal"></highlight></codeline>
-<codeline lineno="653"><highlight class="normal"><sp/><sp/><sp/><sp/>jsonxx::Object<sp/>ExportScoreDef();</highlight></codeline>
-<codeline lineno="654"><highlight class="normal"><sp/><sp/><sp/><sp/>jsonxx::Object<sp/>ExportStaffGrp(<ref refid="classvrv_1_1_score_def" kindref="compound">ScoreDef</ref><sp/>*scoreDef);</highlight></codeline>
-<codeline lineno="655"><highlight class="normal"><sp/><sp/><sp/><sp/>jsonxx::Object<sp/>ExportStaffDef(<ref refid="classvrv_1_1_score_def" kindref="compound">ScoreDef</ref><sp/>*scoreDef,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>staffN);</highlight></codeline>
-<codeline lineno="656"><highlight class="normal"><sp/><sp/><sp/><sp/>jsonxx::Object<sp/>ExportMeterSig(<ref refid="classvrv_1_1_score_def" kindref="compound">ScoreDef</ref><sp/>*scoreDef);</highlight></codeline>
-<codeline lineno="657"><highlight class="normal"><sp/><sp/><sp/><sp/>jsonxx::Object<sp/>ExportKeySig(<ref refid="classvrv_1_1_score_def" kindref="compound">ScoreDef</ref><sp/>*scoreDef);</highlight></codeline>
+<codeline lineno="653"><highlight class="normal"><sp/><sp/><sp/><sp/>nlohmann::json<sp/>ExportScoreDef();</highlight></codeline>
+<codeline lineno="654"><highlight class="normal"><sp/><sp/><sp/><sp/>nlohmann::json<sp/>ExportStaffGrp(<ref refid="classvrv_1_1_score_def" kindref="compound">ScoreDef</ref><sp/>*scoreDef);</highlight></codeline>
+<codeline lineno="655"><highlight class="normal"><sp/><sp/><sp/><sp/>nlohmann::json<sp/>ExportStaffDef(<ref refid="classvrv_1_1_score_def" kindref="compound">ScoreDef</ref><sp/>*scoreDef,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>staffN);</highlight></codeline>
+<codeline lineno="656"><highlight class="normal"><sp/><sp/><sp/><sp/>nlohmann::json<sp/>ExportMeterSig(<ref refid="classvrv_1_1_score_def" kindref="compound">ScoreDef</ref><sp/>*scoreDef);</highlight></codeline>
+<codeline lineno="657"><highlight class="normal"><sp/><sp/><sp/><sp/>nlohmann::json<sp/>ExportKeySig(<ref refid="classvrv_1_1_score_def" kindref="compound">ScoreDef</ref><sp/>*scoreDef);</highlight></codeline>
 <codeline lineno="658"><highlight class="normal"></highlight></codeline>
 <codeline lineno="659"><highlight class="normal"></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
-<codeline lineno="660"><highlight class="normal"><sp/><sp/><sp/><sp/>jsonxx::Object<sp/>ToJson(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>pugi::xml_document<sp/>&amp;doc);</highlight></codeline>
+<codeline lineno="660"><highlight class="normal"><sp/><sp/><sp/><sp/>nlohmann::json<sp/>ToJson(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>pugi::xml_document<sp/>&amp;doc);</highlight></codeline>
 <codeline lineno="661"><highlight class="normal">};</highlight></codeline>
 <codeline lineno="662"><highlight class="normal"></highlight></codeline>
 <codeline lineno="663"><highlight class="normal"></highlight><highlight class="comment">//----------------------------------------------------------------------------</highlight><highlight class="normal"></highlight></codeline>
@@ -1462,18 +1462,18 @@
 <codeline lineno="1098"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
 <codeline lineno="1101"><highlight class="normal"><sp/><sp/><sp/><sp/>MEIInputExtended(<ref refid="classvrv_1_1_doc" kindref="compound">Doc</ref><sp/>*doc);</highlight></codeline>
 <codeline lineno="1103"><highlight class="normal"></highlight></codeline>
-<codeline lineno="1104"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>ImportScoreDef(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>jsonxx::Object<sp/>&amp;scoreDef);</highlight></codeline>
+<codeline lineno="1104"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>ImportScoreDef(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>nlohmann::json<sp/>&amp;scoreDef);</highlight></codeline>
 <codeline lineno="1105"><highlight class="normal"></highlight></codeline>
-<codeline lineno="1106"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>ImportStaffGrp(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>jsonxx::Object<sp/>&amp;staffGrp,<sp/><ref refid="classvrv_1_1_score_def" kindref="compound">ScoreDef</ref><sp/>*scoreDef);</highlight></codeline>
+<codeline lineno="1106"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>ImportStaffGrp(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>nlohmann::json<sp/>&amp;staffGrp,<sp/><ref refid="classvrv_1_1_score_def" kindref="compound">ScoreDef</ref><sp/>*scoreDef);</highlight></codeline>
 <codeline lineno="1107"><highlight class="normal"></highlight></codeline>
-<codeline lineno="1108"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>ImportStaffDef(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>jsonxx::Object<sp/>&amp;staffDef,<sp/><ref refid="classvrv_1_1_score_def" kindref="compound">ScoreDef</ref><sp/>*scoreDef,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>staffN);</highlight></codeline>
+<codeline lineno="1108"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>ImportStaffDef(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>nlohmann::json<sp/>&amp;staffDef,<sp/><ref refid="classvrv_1_1_score_def" kindref="compound">ScoreDef</ref><sp/>*scoreDef,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>staffN);</highlight></codeline>
 <codeline lineno="1109"><highlight class="normal"></highlight></codeline>
-<codeline lineno="1110"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>ImportMeterSigOrGrpIntoLayer(<ref refid="classvrv_1_1_layer" kindref="compound">Layer</ref><sp/>*layer,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>jsonxx::Object<sp/>&amp;meterSig);</highlight></codeline>
+<codeline lineno="1110"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>ImportMeterSigOrGrpIntoLayer(<ref refid="classvrv_1_1_layer" kindref="compound">Layer</ref><sp/>*layer,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>nlohmann::json<sp/>&amp;meterSig);</highlight></codeline>
 <codeline lineno="1111"><highlight class="normal"></highlight></codeline>
-<codeline lineno="1112"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>ImportKeySigIntoLayer(<ref refid="classvrv_1_1_layer" kindref="compound">Layer</ref><sp/>*layer,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>jsonxx::Object<sp/>&amp;keySig);</highlight></codeline>
+<codeline lineno="1112"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>ImportKeySigIntoLayer(<ref refid="classvrv_1_1_layer" kindref="compound">Layer</ref><sp/>*layer,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>nlohmann::json<sp/>&amp;keySig);</highlight></codeline>
 <codeline lineno="1113"><highlight class="normal"></highlight></codeline>
 <codeline lineno="1114"><highlight class="normal"></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
-<codeline lineno="1115"><highlight class="normal"><sp/><sp/><sp/><sp/>pugi::xml_document<sp/>FromJson(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>jsonxx::Object<sp/>&amp;json);</highlight></codeline>
+<codeline lineno="1115"><highlight class="normal"><sp/><sp/><sp/><sp/>pugi::xml_document<sp/>FromJson(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>nlohmann::json<sp/>&amp;json);</highlight></codeline>
 <codeline lineno="1116"><highlight class="normal">};</highlight></codeline>
 <codeline lineno="1117"><highlight class="normal"></highlight></codeline>
 <codeline lineno="1118"><highlight class="normal">}<sp/></highlight><highlight class="comment">//<sp/>namespace<sp/>vrv</highlight><highlight class="normal"></highlight></codeline>

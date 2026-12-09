@@ -586,14 +586,14 @@ $(function(){initNavTree('iomei_8h_source.html','',''); });
 <div class="line"><a id="l00647" name="l00647"></a><span class="lineno">  647</span><span class="keyword">public</span>:</div>
 <div class="line"><a id="l00650" name="l00650"></a><span class="lineno">  650</span>    MEIOutputExtended(<a class="code hl_class" href="classvrv_1_1_doc.html">Doc</a> *doc);</div>
 <div class="line"><a id="l00652" name="l00652"></a><span class="lineno">  652</span> </div>
-<div class="line"><a id="l00653" name="l00653"></a><span class="lineno">  653</span>    jsonxx::Object ExportScoreDef();</div>
-<div class="line"><a id="l00654" name="l00654"></a><span class="lineno">  654</span>    jsonxx::Object ExportStaffGrp(<a class="code hl_class" href="classvrv_1_1_score_def.html">ScoreDef</a> *scoreDef);</div>
-<div class="line"><a id="l00655" name="l00655"></a><span class="lineno">  655</span>    jsonxx::Object ExportStaffDef(<a class="code hl_class" href="classvrv_1_1_score_def.html">ScoreDef</a> *scoreDef, <span class="keywordtype">int</span> staffN);</div>
-<div class="line"><a id="l00656" name="l00656"></a><span class="lineno">  656</span>    jsonxx::Object ExportMeterSig(<a class="code hl_class" href="classvrv_1_1_score_def.html">ScoreDef</a> *scoreDef);</div>
-<div class="line"><a id="l00657" name="l00657"></a><span class="lineno">  657</span>    jsonxx::Object ExportKeySig(<a class="code hl_class" href="classvrv_1_1_score_def.html">ScoreDef</a> *scoreDef);</div>
+<div class="line"><a id="l00653" name="l00653"></a><span class="lineno">  653</span>    nlohmann::json ExportScoreDef();</div>
+<div class="line"><a id="l00654" name="l00654"></a><span class="lineno">  654</span>    nlohmann::json ExportStaffGrp(<a class="code hl_class" href="classvrv_1_1_score_def.html">ScoreDef</a> *scoreDef);</div>
+<div class="line"><a id="l00655" name="l00655"></a><span class="lineno">  655</span>    nlohmann::json ExportStaffDef(<a class="code hl_class" href="classvrv_1_1_score_def.html">ScoreDef</a> *scoreDef, <span class="keywordtype">int</span> staffN);</div>
+<div class="line"><a id="l00656" name="l00656"></a><span class="lineno">  656</span>    nlohmann::json ExportMeterSig(<a class="code hl_class" href="classvrv_1_1_score_def.html">ScoreDef</a> *scoreDef);</div>
+<div class="line"><a id="l00657" name="l00657"></a><span class="lineno">  657</span>    nlohmann::json ExportKeySig(<a class="code hl_class" href="classvrv_1_1_score_def.html">ScoreDef</a> *scoreDef);</div>
 <div class="line"><a id="l00658" name="l00658"></a><span class="lineno">  658</span> </div>
 <div class="line"><a id="l00659" name="l00659"></a><span class="lineno">  659</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00660" name="l00660"></a><span class="lineno">  660</span>    jsonxx::Object ToJson(<span class="keyword">const</span> pugi::xml_document &amp;doc);</div>
+<div class="line"><a id="l00660" name="l00660"></a><span class="lineno">  660</span>    nlohmann::json ToJson(<span class="keyword">const</span> pugi::xml_document &amp;doc);</div>
 <div class="line"><a id="l00661" name="l00661"></a><span class="lineno">  661</span>};</div>
 </div>
 <div class="line"><a id="l00662" name="l00662"></a><span class="lineno">  662</span> </div>
@@ -911,18 +911,18 @@ $(function(){initNavTree('iomei_8h_source.html','',''); });
 <div class="line"><a id="l01098" name="l01098"></a><span class="lineno"> 1098</span><span class="keyword">public</span>:</div>
 <div class="line"><a id="l01101" name="l01101"></a><span class="lineno"> 1101</span>    MEIInputExtended(<a class="code hl_class" href="classvrv_1_1_doc.html">Doc</a> *doc);</div>
 <div class="line"><a id="l01103" name="l01103"></a><span class="lineno"> 1103</span> </div>
-<div class="line"><a id="l01104" name="l01104"></a><span class="lineno"> 1104</span>    <span class="keywordtype">void</span> ImportScoreDef(<span class="keyword">const</span> jsonxx::Object &amp;scoreDef);</div>
+<div class="line"><a id="l01104" name="l01104"></a><span class="lineno"> 1104</span>    <span class="keywordtype">void</span> ImportScoreDef(<span class="keyword">const</span> nlohmann::json &amp;scoreDef);</div>
 <div class="line"><a id="l01105" name="l01105"></a><span class="lineno"> 1105</span> </div>
-<div class="line"><a id="l01106" name="l01106"></a><span class="lineno"> 1106</span>    <span class="keywordtype">void</span> ImportStaffGrp(<span class="keyword">const</span> jsonxx::Object &amp;staffGrp, <a class="code hl_class" href="classvrv_1_1_score_def.html">ScoreDef</a> *scoreDef);</div>
+<div class="line"><a id="l01106" name="l01106"></a><span class="lineno"> 1106</span>    <span class="keywordtype">void</span> ImportStaffGrp(<span class="keyword">const</span> nlohmann::json &amp;staffGrp, <a class="code hl_class" href="classvrv_1_1_score_def.html">ScoreDef</a> *scoreDef);</div>
 <div class="line"><a id="l01107" name="l01107"></a><span class="lineno"> 1107</span> </div>
-<div class="line"><a id="l01108" name="l01108"></a><span class="lineno"> 1108</span>    <span class="keywordtype">void</span> ImportStaffDef(<span class="keyword">const</span> jsonxx::Object &amp;staffDef, <a class="code hl_class" href="classvrv_1_1_score_def.html">ScoreDef</a> *scoreDef, <span class="keywordtype">int</span> staffN);</div>
+<div class="line"><a id="l01108" name="l01108"></a><span class="lineno"> 1108</span>    <span class="keywordtype">void</span> ImportStaffDef(<span class="keyword">const</span> nlohmann::json &amp;staffDef, <a class="code hl_class" href="classvrv_1_1_score_def.html">ScoreDef</a> *scoreDef, <span class="keywordtype">int</span> staffN);</div>
 <div class="line"><a id="l01109" name="l01109"></a><span class="lineno"> 1109</span> </div>
-<div class="line"><a id="l01110" name="l01110"></a><span class="lineno"> 1110</span>    <span class="keywordtype">void</span> ImportMeterSigOrGrpIntoLayer(<a class="code hl_class" href="classvrv_1_1_layer.html">Layer</a> *layer, <span class="keyword">const</span> jsonxx::Object &amp;meterSig);</div>
+<div class="line"><a id="l01110" name="l01110"></a><span class="lineno"> 1110</span>    <span class="keywordtype">void</span> ImportMeterSigOrGrpIntoLayer(<a class="code hl_class" href="classvrv_1_1_layer.html">Layer</a> *layer, <span class="keyword">const</span> nlohmann::json &amp;meterSig);</div>
 <div class="line"><a id="l01111" name="l01111"></a><span class="lineno"> 1111</span> </div>
-<div class="line"><a id="l01112" name="l01112"></a><span class="lineno"> 1112</span>    <span class="keywordtype">void</span> ImportKeySigIntoLayer(<a class="code hl_class" href="classvrv_1_1_layer.html">Layer</a> *layer, <span class="keyword">const</span> jsonxx::Object &amp;keySig);</div>
+<div class="line"><a id="l01112" name="l01112"></a><span class="lineno"> 1112</span>    <span class="keywordtype">void</span> ImportKeySigIntoLayer(<a class="code hl_class" href="classvrv_1_1_layer.html">Layer</a> *layer, <span class="keyword">const</span> nlohmann::json &amp;keySig);</div>
 <div class="line"><a id="l01113" name="l01113"></a><span class="lineno"> 1113</span> </div>
 <div class="line"><a id="l01114" name="l01114"></a><span class="lineno"> 1114</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l01115" name="l01115"></a><span class="lineno"> 1115</span>    pugi::xml_document FromJson(<span class="keyword">const</span> jsonxx::Object &amp;json);</div>
+<div class="line"><a id="l01115" name="l01115"></a><span class="lineno"> 1115</span>    pugi::xml_document FromJson(<span class="keyword">const</span> nlohmann::json &amp;json);</div>
 <div class="line"><a id="l01116" name="l01116"></a><span class="lineno"> 1116</span>};</div>
 </div>
 <div class="line"><a id="l01117" name="l01117"></a><span class="lineno"> 1117</span> </div>

@@ -12,7 +12,7 @@
     <includes refid="mensur_8h" local="yes">mensur.h</includes>
     <includes refid="metersig_8h" local="yes">metersig.h</includes>
     <includes refid="vrvdef_8h" local="yes">vrvdef.h</includes>
-    <includes local="yes">jsonxx.h</includes>
+    <includes local="yes">json.hpp</includes>
     <includedby refid="iopae_8cpp" local="yes">iopae.cpp</includedby>
     <incdepgraph>
       <node id="42">
@@ -315,7 +315,7 @@
         <label>iterator</label>
       </node>
       <node id="52">
-        <label>jsonxx.h</label>
+        <label>json.hpp</label>
       </node>
       <node id="17">
         <label>list</label>
@@ -408,7 +408,7 @@
 <codeline lineno="35"><highlight class="normal"></highlight></codeline>
 <codeline lineno="36"><highlight class="normal"></highlight><highlight class="comment">//----------------------------------------------------------------------------</highlight><highlight class="normal"></highlight></codeline>
 <codeline lineno="37"><highlight class="normal"></highlight></codeline>
-<codeline lineno="38"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;jsonxx.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;json.hpp&quot;</highlight><highlight class="normal"></highlight></codeline>
 <codeline lineno="39"><highlight class="normal"></highlight></codeline>
 <codeline lineno="40"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal">vrv<sp/>{</highlight></codeline>
 <codeline lineno="41"><highlight class="normal"></highlight></codeline>
@@ -723,7 +723,7 @@
 <codeline lineno="410"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/>~PAEInput();</highlight></codeline>
 <codeline lineno="411"><highlight class="normal"></highlight></codeline>
 <codeline lineno="412"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>dummy<sp/>validation<sp/>log</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="413"><highlight class="normal"><sp/><sp/><sp/><sp/>jsonxx::Object<sp/><ref refid="classvrv_1_1_p_a_e_input_1a2c7eb5002ee302d228c2fc307de055fe" kindref="member">GetValidationLog</ref>();</highlight></codeline>
+<codeline lineno="413"><highlight class="normal"><sp/><sp/><sp/><sp/>nlohmann::json<sp/><ref refid="classvrv_1_1_p_a_e_input_1a896654bb659f3778fea36162ffea81e3" kindref="member">GetValidationLog</ref>();</highlight></codeline>
 <codeline lineno="414"><highlight class="normal"></highlight></codeline>
 <codeline lineno="415"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>dummy<sp/>setter</highlight><highlight class="normal"></highlight></codeline>
 <codeline lineno="416"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classvrv_1_1_p_a_e_input_1aa49dd7b5b7e0dbc6cb08e8cc7783f98b" kindref="member">SetScoreBased</ref>(</highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>scoreBased)<sp/>{}</highlight></codeline>
@@ -826,7 +826,7 @@
 <codeline lineno="525"><highlight class="normal"><sp/><sp/><sp/><sp/>PAEInput(<ref refid="classvrv_1_1_doc" kindref="compound">Doc</ref><sp/>*doc);</highlight></codeline>
 <codeline lineno="526"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/>~PAEInput();</highlight></codeline>
 <codeline lineno="527"><highlight class="normal"></highlight></codeline>
-<codeline lineno="533"><highlight class="normal"><sp/><sp/><sp/><sp/>jsonxx::Object<sp/><ref refid="classvrv_1_1_p_a_e_input_1a2c7eb5002ee302d228c2fc307de055fe" kindref="member">GetValidationLog</ref>();</highlight></codeline>
+<codeline lineno="533"><highlight class="normal"><sp/><sp/><sp/><sp/>nlohmann::json<sp/><ref refid="classvrv_1_1_p_a_e_input_1a896654bb659f3778fea36162ffea81e3" kindref="member">GetValidationLog</ref>();</highlight></codeline>
 <codeline lineno="534"><highlight class="normal"></highlight></codeline>
 <codeline lineno="538" refid="classvrv_1_1_p_a_e_input_1aa49dd7b5b7e0dbc6cb08e8cc7783f98b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classvrv_1_1_p_a_e_input_1aa49dd7b5b7e0dbc6cb08e8cc7783f98b" kindref="member">SetScoreBased</ref>(</highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>scoreBased)<sp/>{<sp/>m_scoreBased<sp/>=<sp/>scoreBased;<sp/>}</highlight></codeline>
 <codeline lineno="539"><highlight class="normal"></highlight></codeline>
@@ -834,15 +834,15 @@
 <codeline lineno="541"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>Import(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string<sp/>&amp;input)<sp/></highlight><highlight class="keyword">override</highlight><highlight class="normal">;</highlight></codeline>
 <codeline lineno="542"><highlight class="normal"></highlight></codeline>
 <codeline lineno="543"><highlight class="normal"></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
-<codeline lineno="547"><highlight class="normal"><sp/><sp/><sp/><sp/>jsonxx::Object<sp/>InputKeysToJson(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string<sp/>&amp;inputKeys);</highlight></codeline>
+<codeline lineno="547"><highlight class="normal"><sp/><sp/><sp/><sp/>nlohmann::json<sp/>InputKeysToJson(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string<sp/>&amp;inputKeys);</highlight></codeline>
 <codeline lineno="548"><highlight class="normal"></highlight></codeline>
-<codeline lineno="552"><highlight class="normal"><sp/><sp/><sp/><sp/>jsonxx::Object<sp/>SingleLineToJson(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string<sp/>&amp;singleLine);</highlight></codeline>
+<codeline lineno="552"><highlight class="normal"><sp/><sp/><sp/><sp/>nlohmann::json<sp/>SingleLineToJson(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string<sp/>&amp;singleLine);</highlight></codeline>
 <codeline lineno="553"><highlight class="normal"></highlight></codeline>
 <codeline lineno="560"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>AddToken(</highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>c,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>&amp;position);</highlight></codeline>
 <codeline lineno="561"><highlight class="normal"></highlight></codeline>
 <codeline lineno="569"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>Parse();</highlight></codeline>
 <codeline lineno="570"><highlight class="normal"></highlight></codeline>
-<codeline lineno="574"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>ParseHeader(jsonxx::Object<sp/>&amp;header);</highlight></codeline>
+<codeline lineno="574"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>ParseHeader(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>nlohmann::json<sp/>&amp;header);</highlight></codeline>
 <codeline lineno="575"><highlight class="normal"></highlight></codeline>
 <codeline lineno="584"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>ConvertKeySig();</highlight></codeline>
 <codeline lineno="585"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>ConvertClef();</highlight></codeline>
@@ -923,11 +923,11 @@
 <codeline lineno="744"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>m_hasMeterSig;</highlight></codeline>
 <codeline lineno="745"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>m_hasMensur;</highlight></codeline>
 <codeline lineno="747"><highlight class="normal"></highlight></codeline>
-<codeline lineno="754"><highlight class="normal"><sp/><sp/><sp/><sp/>jsonxx::Object<sp/>m_clefLog;</highlight></codeline>
-<codeline lineno="755"><highlight class="normal"><sp/><sp/><sp/><sp/>jsonxx::Object<sp/>m_keysigLog;</highlight></codeline>
-<codeline lineno="756"><highlight class="normal"><sp/><sp/><sp/><sp/>jsonxx::Object<sp/>m_timesigLog;</highlight></codeline>
-<codeline lineno="757"><highlight class="normal"><sp/><sp/><sp/><sp/>jsonxx::Object<sp/>m_inputLog;</highlight></codeline>
-<codeline lineno="758"><highlight class="normal"><sp/><sp/><sp/><sp/>jsonxx::Array<sp/>m_dataLog;</highlight></codeline>
+<codeline lineno="754"><highlight class="normal"><sp/><sp/><sp/><sp/>nlohmann::json<sp/>m_clefLog;</highlight></codeline>
+<codeline lineno="755"><highlight class="normal"><sp/><sp/><sp/><sp/>nlohmann::json<sp/>m_keysigLog;</highlight></codeline>
+<codeline lineno="756"><highlight class="normal"><sp/><sp/><sp/><sp/>nlohmann::json<sp/>m_timesigLog;</highlight></codeline>
+<codeline lineno="757"><highlight class="normal"><sp/><sp/><sp/><sp/>nlohmann::json<sp/>m_inputLog;</highlight></codeline>
+<codeline lineno="758"><highlight class="normal"><sp/><sp/><sp/><sp/>nlohmann::json<sp/>m_dataLog;</highlight></codeline>
 <codeline lineno="760"><highlight class="normal">};</highlight></codeline>
 <codeline lineno="761"><highlight class="normal"></highlight></codeline>
 <codeline lineno="762"><highlight class="normal"></highlight><highlight class="comment">//----------------------------------------------------------------------------</highlight><highlight class="normal"></highlight></codeline>

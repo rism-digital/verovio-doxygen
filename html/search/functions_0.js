@@ -44,10 +44,11 @@ var searchData=
   ['appendadditionalattributes_41',['AppendAdditionalAttributes',['../classvrv_1_1_svg_device_context.html#a2f56ce603bd94fea5f23d21fa7117799',1,'vrv::SvgDeviceContext']]],
   ['appendidandclass_42',['AppendIdAndClass',['../classvrv_1_1_svg_device_context.html#aa978c5f1995e03c72f491407086894eb',1,'vrv::SvgDeviceContext']]],
   ['apply_43',['Apply',['../classvrv_1_1_filters.html#ab8a0e3b0097f4fee2d91f78ba735d336',1,'vrv::Filters']]],
-  ['applyoffset_44',['ApplyOffset',['../classvrv_1_1_device_context.html#a3e1c874b1a3f037f6dfda23e7c2647b9',1,'vrv::DeviceContext::ApplyOffset()'],['../classvrv_1_1_svg_device_context.html#ab0a402361306d2957ab9be9ba2c24393',1,'vrv::SvgDeviceContext::ApplyOffset()']]],
-  ['applytypography_45',['ApplyTypography',['../classvrv_1_1_doc.html#a1a9d34b5858c066b41c676745f0272c8',1,'vrv::Doc']]],
-  ['approximatebezierboundingbox_46',['ApproximateBezierBoundingBox',['../classvrv_1_1_bounding_box.html#ae9a22cf5d306abb22ff5f557e81bd9af',1,'vrv::BoundingBox']]],
-  ['arechildrenalignedto_47',['AreChildrenAlignedTo',['../classvrv_1_1_text_dir_interface.html#ae34ccabec1f4fe7c32dc3ad7f87f2fcb',1,'vrv::TextDirInterface']]],
-  ['arepointsclose_48',['ArePointsClose',['../classvrv_1_1_bounding_box.html#aa466757865d8f747cbaaf232e3051177',1,'vrv::BoundingBox']]],
-  ['attachzone_49',['AttachZone',['../classvrv_1_1_facsimile_interface.html#ac8c7d16dc7228cd38a657ceb49af5e3e',1,'vrv::FacsimileInterface']]]
+  ['applyeditoraction_44',['ApplyEditorAction',['../classvrv_1_1_editor_toolkit_neume.html#a707b5b114d0aecd9496c59405e792239',1,'vrv::EditorToolkitNeume::ApplyEditorAction()'],['../classvrv_1_1_editor_toolkit_shared.html#a5a10f7c8c43ab48b5f08becb6a7c9595',1,'vrv::EditorToolkitShared::ApplyEditorAction()']]],
+  ['applyoffset_45',['ApplyOffset',['../classvrv_1_1_device_context.html#a3e1c874b1a3f037f6dfda23e7c2647b9',1,'vrv::DeviceContext::ApplyOffset()'],['../classvrv_1_1_svg_device_context.html#ab0a402361306d2957ab9be9ba2c24393',1,'vrv::SvgDeviceContext::ApplyOffset()']]],
+  ['applytypography_46',['ApplyTypography',['../classvrv_1_1_doc.html#a1a9d34b5858c066b41c676745f0272c8',1,'vrv::Doc']]],
+  ['approximatebezierboundingbox_47',['ApproximateBezierBoundingBox',['../classvrv_1_1_bounding_box.html#ae9a22cf5d306abb22ff5f557e81bd9af',1,'vrv::BoundingBox']]],
+  ['arechildrenalignedto_48',['AreChildrenAlignedTo',['../classvrv_1_1_text_dir_interface.html#ae34ccabec1f4fe7c32dc3ad7f87f2fcb',1,'vrv::TextDirInterface']]],
+  ['arepointsclose_49',['ArePointsClose',['../classvrv_1_1_bounding_box.html#aa466757865d8f747cbaaf232e3051177',1,'vrv::BoundingBox']]],
+  ['attachzone_50',['AttachZone',['../classvrv_1_1_facsimile_interface.html#ac8c7d16dc7228cd38a657ceb49af5e3e',1,'vrv::FacsimileInterface']]]
 ];

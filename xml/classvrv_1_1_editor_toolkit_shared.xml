@@ -8,15 +8,19 @@
     <innerclass refid="structvrv_1_1_editor_toolkit_shared_1_1_state" prot="protected">vrv::EditorToolkitShared::State</innerclass>
     <innerclass refid="structvrv_1_1_editor_toolkit_shared_1_1_midi_spelling" prot="private">vrv::EditorToolkitShared::MidiSpelling</innerclass>
     <sectiondef kind="user-defined">
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a741fc9065477c0c55833e884798f084a" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a5a10f7c8c43ab48b5f08becb6a7c9595" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
-        <definition>bool vrv::EditorToolkitShared::Chain</definition>
-        <argsstring>(const jsonxx::Array &amp;actions)</argsstring>
-        <name>Chain</name>
-        <qualifiedname>vrv::EditorToolkitShared::Chain</qualifiedname>
+        <definition>bool vrv::EditorToolkitShared::ApplyEditorAction</definition>
+        <argsstring>(const nlohmann::json &amp;json, bool commitOnly)</argsstring>
+        <name>ApplyEditorAction</name>
+        <qualifiedname>vrv::EditorToolkitShared::ApplyEditorAction</qualifiedname>
         <param>
-          <type>const jsonxx::Array &amp;</type>
-          <declname>actions</declname>
+          <type>const nlohmann::json &amp;</type>
+          <declname>json</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>commitOnly</declname>
         </param>
         <briefdescription>
 <para>Parse JSON instructions for experimental editor functions. </para>
@@ -27,14 +31,32 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="74" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a4e0f4e503956ba26161af1b656b66a61" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1af2f0a92dc5fe20815297ba7f4ebd84a7" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool vrv::EditorToolkitShared::Chain</definition>
+        <argsstring>(const nlohmann::json &amp;actions)</argsstring>
+        <name>Chain</name>
+        <qualifiedname>vrv::EditorToolkitShared::Chain</qualifiedname>
+        <param>
+          <type>const nlohmann::json &amp;</type>
+          <declname>actions</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="75" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a68d698fef837036e34bfa630aee84b59" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitShared::ParseCopyAction</definition>
-        <argsstring>(const jsonxx::Object &amp;param, std::string &amp;elementId)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string &amp;elementId)</argsstring>
         <name>ParseCopyAction</name>
         <qualifiedname>vrv::EditorToolkitShared::ParseCopyAction</qualifiedname>
         <param>
-          <type>const jsonxx::Object &amp;</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -47,16 +69,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="75" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="76" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1ab55a8c526e00244d7bc94e2bfab281e5" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a0275d847f49d4b9d48a159dffcad63aa" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitShared::ParseContextAction</definition>
-        <argsstring>(const jsonxx::Object &amp;param, std::string &amp;elementId, bool &amp;scores, bool &amp;sections)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string &amp;elementId, bool &amp;scores, bool &amp;sections)</argsstring>
         <name>ParseContextAction</name>
         <qualifiedname>vrv::EditorToolkitShared::ParseContextAction</qualifiedname>
         <param>
-          <type>const jsonxx::Object &amp;</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -77,16 +99,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="76" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="77" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a8e6487ee762c02cf1b6a1ffef5b57152" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a0bee219887130b44a5267538001f7b98" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitShared::ParseCutAction</definition>
-        <argsstring>(const jsonxx::Object &amp;param, std::string &amp;elementId)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string &amp;elementId)</argsstring>
         <name>ParseCutAction</name>
         <qualifiedname>vrv::EditorToolkitShared::ParseCutAction</qualifiedname>
         <param>
-          <type>const jsonxx::Object &amp;</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -99,16 +121,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="77" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="78" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a87a233ce4514a41fa4694b0ae8d1ef32" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1ab6f1ec7b88be009d0b36125a03a73629" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitShared::ParseDeleteAction</definition>
-        <argsstring>(const jsonxx::Object &amp;param, std::string &amp;elementId, DeleteNavigation &amp;navigation)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string &amp;elementId, DeleteNavigation &amp;navigation)</argsstring>
         <name>ParseDeleteAction</name>
         <qualifiedname>vrv::EditorToolkitShared::ParseDeleteAction</qualifiedname>
         <param>
-          <type>const jsonxx::Object &amp;</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -125,16 +147,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="78" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="79" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a30dfb234ec17a7ada4dc348f48ee0b07" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a08f8a4c55c1e2671262fc7def70edcbd" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitShared::ParseDragAction</definition>
-        <argsstring>(const jsonxx::Object &amp;param, DragPhase &amp;phase, int &amp;startX, int &amp;startY, int &amp;dx, int &amp;dy)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, DragPhase &amp;phase, int &amp;startX, int &amp;startY, int &amp;dx, int &amp;dy)</argsstring>
         <name>ParseDragAction</name>
         <qualifiedname>vrv::EditorToolkitShared::ParseDragAction</qualifiedname>
         <param>
-          <type>const jsonxx::Object &amp;</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -163,16 +185,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="79" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="80" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a6eaf591a28bd627390c5435810c4a00e" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a46e01deca2b1003602e5de024ba03e8a" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitShared::ParseKeyDownAction</definition>
-        <argsstring>(const jsonxx::Object &amp;param, std::string &amp;elementid, int &amp;key, bool &amp;shiftKey, bool &amp;ctrlKey)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string &amp;elementid, int &amp;key, bool &amp;shiftKey, bool &amp;ctrlKey)</argsstring>
         <name>ParseKeyDownAction</name>
         <qualifiedname>vrv::EditorToolkitShared::ParseKeyDownAction</qualifiedname>
         <param>
-          <type>const jsonxx::Object &amp;</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -197,16 +219,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="80" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="81" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a4b80ed0b4c6b93c74cb9326ee1c9fb2d" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1ae38436b1b323b9acf0e030be2d263bc4" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitShared::ParseInsertAction</definition>
-        <argsstring>(const jsonxx::Object &amp;param, std::string &amp;elementName, std::string &amp;elementId, std::string &amp;insertMode)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string &amp;elementName, std::string &amp;elementId, std::string &amp;insertMode)</argsstring>
         <name>ParseInsertAction</name>
         <qualifiedname>vrv::EditorToolkitShared::ParseInsertAction</qualifiedname>
         <param>
-          <type>const jsonxx::Object &amp;</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -227,16 +249,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="82" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="83" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a2940a2e04054f083af037cc1f86542cd" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a9ff9b08d743cfc52b79df400786ac97b" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitShared::ParseInsertControlAction</definition>
-        <argsstring>(const jsonxx::Object &amp;param, std::string &amp;elementName, std::string &amp;startId, std::string &amp;endId)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string &amp;elementName, std::string &amp;startId, std::string &amp;endId)</argsstring>
         <name>ParseInsertControlAction</name>
         <qualifiedname>vrv::EditorToolkitShared::ParseInsertControlAction</qualifiedname>
         <param>
-          <type>const jsonxx::Object &amp;</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -257,16 +279,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="84" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="85" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a6a92c54df5d3508623505358bda24d0e" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1afc060b9eac9d77b8dca63a48cb69f567" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitShared::ParseNavigate</definition>
-        <argsstring>(const jsonxx::Object &amp;param, std::string &amp;elementId, int &amp;direction)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string &amp;elementId, int &amp;direction)</argsstring>
         <name>ParseNavigate</name>
         <qualifiedname>vrv::EditorToolkitShared::ParseNavigate</qualifiedname>
         <param>
-          <type>const jsonxx::Object &amp;</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -283,16 +305,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="86" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="87" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a94e865af84b7099a3edea25f88daa773" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1ad850f508b97109136f63d195d6d2afa2" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitShared::ParsePasteAction</definition>
-        <argsstring>(const jsonxx::Object &amp;param, std::string &amp;elementId)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string &amp;elementId)</argsstring>
         <name>ParsePasteAction</name>
         <qualifiedname>vrv::EditorToolkitShared::ParsePasteAction</qualifiedname>
         <param>
-          <type>const jsonxx::Object &amp;</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -305,38 +327,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="87" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="88" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1af853ca1728c6be8ed9b950ead410e187" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a6d7cf0921e59ae6d2dad713a6cca22e8" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitShared::ParseGetScoreDefAction</definition>
-        <argsstring>(const jsonxx::Object &amp;param, std::string &amp;scoreDefId)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string &amp;scoreDefId)</argsstring>
         <name>ParseGetScoreDefAction</name>
         <qualifiedname>vrv::EditorToolkitShared::ParseGetScoreDefAction</qualifiedname>
         <param>
-          <type>const jsonxx::Object &amp;</type>
-          <declname>param</declname>
-        </param>
-        <param>
-          <type>std::string &amp;</type>
-          <declname>scoreDefId</declname>
-        </param>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="88" column="10"/>
-      </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a52089f8d73d72a4b3a49609bc276d96e" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>bool</type>
-        <definition>bool vrv::EditorToolkitShared::ParseGetScoreDefKeySigAction</definition>
-        <argsstring>(const jsonxx::Object &amp;param, std::string &amp;scoreDefId)</argsstring>
-        <name>ParseGetScoreDefKeySigAction</name>
-        <qualifiedname>vrv::EditorToolkitShared::ParseGetScoreDefKeySigAction</qualifiedname>
-        <param>
-          <type>const jsonxx::Object &amp;</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -351,14 +351,14 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="89" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a28852c8891a6190727d02efb28a25bf7" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1ac3dbdf931741e5e12ad03f79d691e751" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
-        <definition>bool vrv::EditorToolkitShared::ParseGetScoreDefMeterSigAction</definition>
-        <argsstring>(const jsonxx::Object &amp;param, std::string &amp;scoreDefId)</argsstring>
-        <name>ParseGetScoreDefMeterSigAction</name>
-        <qualifiedname>vrv::EditorToolkitShared::ParseGetScoreDefMeterSigAction</qualifiedname>
+        <definition>bool vrv::EditorToolkitShared::ParseGetScoreDefKeySigAction</definition>
+        <argsstring>(const nlohmann::json &amp;param, std::string &amp;scoreDefId)</argsstring>
+        <name>ParseGetScoreDefKeySigAction</name>
+        <qualifiedname>vrv::EditorToolkitShared::ParseGetScoreDefKeySigAction</qualifiedname>
         <param>
-          <type>const jsonxx::Object &amp;</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -373,14 +373,36 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="90" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1ac9d3afefcc7d33e7d79e3a477d49d074" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a4f6bd52defa218c0686c102a13eff349" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool vrv::EditorToolkitShared::ParseGetScoreDefMeterSigAction</definition>
+        <argsstring>(const nlohmann::json &amp;param, std::string &amp;scoreDefId)</argsstring>
+        <name>ParseGetScoreDefMeterSigAction</name>
+        <qualifiedname>vrv::EditorToolkitShared::ParseGetScoreDefMeterSigAction</qualifiedname>
+        <param>
+          <type>const nlohmann::json &amp;</type>
+          <declname>param</declname>
+        </param>
+        <param>
+          <type>std::string &amp;</type>
+          <declname>scoreDefId</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="91" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1ac7e091c2e84c8d736f3c4adb75628654" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitShared::ParseGetScoreDefStaffDefAction</definition>
-        <argsstring>(const jsonxx::Object &amp;param, std::string &amp;scoreDefId, int &amp;staffN)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string &amp;scoreDefId, int &amp;staffN)</argsstring>
         <name>ParseGetScoreDefStaffDefAction</name>
         <qualifiedname>vrv::EditorToolkitShared::ParseGetScoreDefStaffDefAction</qualifiedname>
         <param>
-          <type>const jsonxx::Object &amp;</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -397,16 +419,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="91" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="92" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a610b1f25d6ac98ff92f0a6bb8ccd01f8" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a48c446e49899ecbf75f680d6eeb25d7d" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitShared::ParseGetScoreDefStaffGrpAction</definition>
-        <argsstring>(const jsonxx::Object &amp;param, std::string &amp;scoreDefId)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string &amp;scoreDefId)</argsstring>
         <name>ParseGetScoreDefStaffGrpAction</name>
         <qualifiedname>vrv::EditorToolkitShared::ParseGetScoreDefStaffGrpAction</qualifiedname>
         <param>
-          <type>const jsonxx::Object &amp;</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -419,16 +441,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="92" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="93" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a48640618e3128645c5b27269186ecb77" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1ae9a1dc05f46349833b8f9d239cb2554b" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitShared::ParseResetCursorAction</definition>
-        <argsstring>(const jsonxx::Object &amp;param, bool &amp;maintainChordMode)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, bool &amp;maintainChordMode)</argsstring>
         <name>ParseResetCursorAction</name>
         <qualifiedname>vrv::EditorToolkitShared::ParseResetCursorAction</qualifiedname>
         <param>
-          <type>const jsonxx::Object &amp;</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -441,16 +463,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="93" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="94" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a222da42ab6c3ed9a4d1044d9473f5c66" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a6db6099f1734ace3f24a0bd946c4a4ab" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitShared::ParseSelectAction</definition>
-        <argsstring>(const jsonxx::Object &amp;param, std::string &amp;elementId, bool &amp;secondary, SelectCustom &amp;custom)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string &amp;elementId, bool &amp;secondary, SelectCustom &amp;custom)</argsstring>
         <name>ParseSelectAction</name>
         <qualifiedname>vrv::EditorToolkitShared::ParseSelectAction</qualifiedname>
         <param>
-          <type>const jsonxx::Object &amp;</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -471,16 +493,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="94" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="95" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a3fdd4c3ca7ced620ecf9fe65107ae232" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a71dc9464084770768e1928bf96ca8a48" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitShared::ParseSetAction</definition>
-        <argsstring>(const jsonxx::Object &amp;param, std::string &amp;elementId, std::string &amp;attribute, std::string &amp;value)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string &amp;elementId, std::string &amp;attribute, std::string &amp;value)</argsstring>
         <name>ParseSetAction</name>
         <qualifiedname>vrv::EditorToolkitShared::ParseSetAction</qualifiedname>
         <param>
-          <type>const jsonxx::Object &amp;</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -501,16 +523,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="95" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="96" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a8813ab3dc7fd61a464d146093e29f2ff" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a4088dcf0bc4b5951c5a4cfa7bc894a9b" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitShared::ParseSetCursorAction</definition>
-        <argsstring>(const jsonxx::Object &amp;param, std::string &amp;elementId, Cursor::InputMode &amp;inputMode, bool &amp;chordMode, bool &amp;autoBeam)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string &amp;elementId, Cursor::InputMode &amp;inputMode, bool &amp;chordMode, bool &amp;autoBeam)</argsstring>
         <name>ParseSetCursorAction</name>
         <qualifiedname>vrv::EditorToolkitShared::ParseSetCursorAction</qualifiedname>
         <param>
-          <type>const jsonxx::Object &amp;</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -535,16 +557,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="97" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="98" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a27a9584cec62aa2992f212026b2b4e17" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a6fc62e30d3d65dc2d4f67cde3c6d93da" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitShared::ParseUpdateCursorAction</definition>
-        <argsstring>(const jsonxx::Object &amp;param, bool &amp;restMode, bool &amp;chordMode, Cursor::TieMode &amp;tieMode, bool &amp;autoBeam)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, bool &amp;restMode, bool &amp;chordMode, Cursor::TieMode &amp;tieMode, bool &amp;autoBeam)</argsstring>
         <name>ParseUpdateCursorAction</name>
         <qualifiedname>vrv::EditorToolkitShared::ParseUpdateCursorAction</qualifiedname>
         <param>
-          <type>const jsonxx::Object &amp;</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -569,16 +591,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="99" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="100" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a92a828ec7b4d75811a0f820ae5daa6a7" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a71f0a6703c337e7ad1c28939d6038657" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitShared::ParseUpdatePitchAction</definition>
-        <argsstring>(const jsonxx::Object &amp;param, std::string &amp;elementId, data_PITCHNAME &amp;pname, int &amp;oct, data_ACCIDENTAL_WRITTEN &amp;accid, int &amp;midi)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string &amp;elementId, data_PITCHNAME &amp;pname, int &amp;oct, data_ACCIDENTAL_WRITTEN &amp;accid, int &amp;midi)</argsstring>
         <name>ParseUpdatePitchAction</name>
         <qualifiedname>vrv::EditorToolkitShared::ParseUpdatePitchAction</qualifiedname>
         <param>
-          <type>const jsonxx::Object &amp;</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -607,16 +629,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="101" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="102" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a028b194712cecd7772622476a5067738" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a60e51633e836bb8c3a71221c5c6add68" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitShared::ParseSetScoreDefAction</definition>
-        <argsstring>(const jsonxx::Object &amp;param, std::string &amp;scoreDefId, jsonxx::Object &amp;subTree)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string &amp;scoreDefId, nlohmann::json &amp;subTree)</argsstring>
         <name>ParseSetScoreDefAction</name>
         <qualifiedname>vrv::EditorToolkitShared::ParseSetScoreDefAction</qualifiedname>
         <param>
-          <type>const jsonxx::Object &amp;</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -624,33 +646,7 @@
           <declname>scoreDefId</declname>
         </param>
         <param>
-          <type>jsonxx::Object &amp;</type>
-          <declname>subTree</declname>
-        </param>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="103" column="10"/>
-      </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a83bec8f1806de01f96a7b89ef4fa3040" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>bool</type>
-        <definition>bool vrv::EditorToolkitShared::ParseSetScoreDefKeySigAction</definition>
-        <argsstring>(const jsonxx::Object &amp;param, std::string &amp;scoreDefId, jsonxx::Object &amp;subTree)</argsstring>
-        <name>ParseSetScoreDefKeySigAction</name>
-        <qualifiedname>vrv::EditorToolkitShared::ParseSetScoreDefKeySigAction</qualifiedname>
-        <param>
-          <type>const jsonxx::Object &amp;</type>
-          <declname>param</declname>
-        </param>
-        <param>
-          <type>std::string &amp;</type>
-          <declname>scoreDefId</declname>
-        </param>
-        <param>
-          <type>jsonxx::Object &amp;</type>
+          <type>nlohmann::json &amp;</type>
           <declname>subTree</declname>
         </param>
         <briefdescription>
@@ -661,14 +657,14 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="104" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1aeca06f5ae76fb62fdea4ecbafcaf1f26" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a6dc524813584aea1b33603f548f8756e" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
-        <definition>bool vrv::EditorToolkitShared::ParseSetScoreDefMeterSigAction</definition>
-        <argsstring>(const jsonxx::Object &amp;param, std::string &amp;scoreDefId, jsonxx::Object &amp;subTree)</argsstring>
-        <name>ParseSetScoreDefMeterSigAction</name>
-        <qualifiedname>vrv::EditorToolkitShared::ParseSetScoreDefMeterSigAction</qualifiedname>
+        <definition>bool vrv::EditorToolkitShared::ParseSetScoreDefKeySigAction</definition>
+        <argsstring>(const nlohmann::json &amp;param, std::string &amp;scoreDefId, nlohmann::json &amp;subTree)</argsstring>
+        <name>ParseSetScoreDefKeySigAction</name>
+        <qualifiedname>vrv::EditorToolkitShared::ParseSetScoreDefKeySigAction</qualifiedname>
         <param>
-          <type>const jsonxx::Object &amp;</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -676,7 +672,7 @@
           <declname>scoreDefId</declname>
         </param>
         <param>
-          <type>jsonxx::Object &amp;</type>
+          <type>nlohmann::json &amp;</type>
           <declname>subTree</declname>
         </param>
         <briefdescription>
@@ -687,14 +683,40 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="105" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a335edc5e52eac3b3a445610910f589ff" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a94037ff6342954c564e4b10923eb5ea1" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool vrv::EditorToolkitShared::ParseSetScoreDefMeterSigAction</definition>
+        <argsstring>(const nlohmann::json &amp;param, std::string &amp;scoreDefId, nlohmann::json &amp;subTree)</argsstring>
+        <name>ParseSetScoreDefMeterSigAction</name>
+        <qualifiedname>vrv::EditorToolkitShared::ParseSetScoreDefMeterSigAction</qualifiedname>
+        <param>
+          <type>const nlohmann::json &amp;</type>
+          <declname>param</declname>
+        </param>
+        <param>
+          <type>std::string &amp;</type>
+          <declname>scoreDefId</declname>
+        </param>
+        <param>
+          <type>nlohmann::json &amp;</type>
+          <declname>subTree</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="106" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a2c4af3f4a9d965ff8496fc98c3626e9e" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitShared::ParseSetScoreDefStaffDefAction</definition>
-        <argsstring>(const jsonxx::Object &amp;param, std::string &amp;scoreDefId, int &amp;staffN, jsonxx::Object &amp;subTree)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string &amp;scoreDefId, int &amp;staffN, nlohmann::json &amp;subTree)</argsstring>
         <name>ParseSetScoreDefStaffDefAction</name>
         <qualifiedname>vrv::EditorToolkitShared::ParseSetScoreDefStaffDefAction</qualifiedname>
         <param>
-          <type>const jsonxx::Object &amp;</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -706,7 +728,7 @@
           <declname>staffN</declname>
         </param>
         <param>
-          <type>jsonxx::Object &amp;</type>
+          <type>nlohmann::json &amp;</type>
           <declname>subTree</declname>
         </param>
         <briefdescription>
@@ -715,16 +737,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="106" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="107" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1ae1945297478000ee787ad38003cf41f7" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a4959282a4b38ba5009759c5b241721fd" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitShared::ParseSetScoreDefStaffGrpAction</definition>
-        <argsstring>(const jsonxx::Object &amp;param, std::string &amp;scoreDefId, jsonxx::Object &amp;subTree)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string &amp;scoreDefId, nlohmann::json &amp;subTree)</argsstring>
         <name>ParseSetScoreDefStaffGrpAction</name>
         <qualifiedname>vrv::EditorToolkitShared::ParseSetScoreDefStaffGrpAction</qualifiedname>
         <param>
-          <type>const jsonxx::Object &amp;</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -732,7 +754,7 @@
           <declname>scoreDefId</declname>
         </param>
         <param>
-          <type>jsonxx::Object &amp;</type>
+          <type>nlohmann::json &amp;</type>
           <declname>subTree</declname>
         </param>
         <briefdescription>
@@ -741,16 +763,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="108" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="109" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a35f838fa6cdce2b5a7b9a47582b58425" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a55d5f0c92ba274b22d2cf4511b477d7b" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitShared::ParseUpdateScoreDefAction</definition>
-        <argsstring>(const jsonxx::Object &amp;param, ScoreDefUpdate &amp;update)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, ScoreDefUpdate &amp;update)</argsstring>
         <name>ParseUpdateScoreDefAction</name>
         <qualifiedname>vrv::EditorToolkitShared::ParseUpdateScoreDefAction</qualifiedname>
         <param>
-          <type>const jsonxx::Object &amp;</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -763,7 +785,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="109" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="110" column="10"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="user-defined">
@@ -796,7 +818,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="132" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="133" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1acb5894ae4982feed734b754ffa1881cc" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -826,7 +848,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="133" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="134" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a72e6f7c8dce97dc18e4f9bf56829ac04" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -844,7 +866,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="134" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="135" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1ab7d0002f509d96683e53de67e68b4d6f" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -862,7 +884,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="135" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="136" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1ad9eae567f53d24cbfd9031b36b02ecff" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -880,7 +902,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="136" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="137" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a30bbc7fbf7652073ecdb3930dbc5cdf2" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -902,7 +924,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="137" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="138" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a46a280e945af1cbbd16609b94d95b30c" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -936,7 +958,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="138" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="139" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1aa773a87c41921dcae2f6ed6dbf3a4e14" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -962,7 +984,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="139" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="140" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1aaf696f24502ea43820495da69c907cf5" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -992,7 +1014,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="140" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="141" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a20fd0a7e2857f9835e7e438d3aa8a855" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1014,7 +1036,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="141" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="142" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a9aeea9cf6635c929cb79e0770387a846" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1032,7 +1054,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="142" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="143" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1ae83b19912f0abf192d63cf57e63d61ed" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1058,7 +1080,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="143" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="144" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a88576c0607ed729a764e094a65f392a3" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1084,7 +1106,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="144" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="145" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a86f18b94f6a90f62df27620ae62b886d" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1118,7 +1140,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="145" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="146" column="10"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="protected-type">
@@ -1307,7 +1329,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="197" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" bodystart="197" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="198" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" bodystart="198" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classvrv_1_1_editor_toolkit_shared_1a2fb262832d86524707e5a1d5d85e6ef6" prot="protected" static="no" mutable="no">
         <type>std::deque&lt; <ref refid="structvrv_1_1_editor_toolkit_shared_1_1_state" kindref="compound">State</ref> &gt;</type>
@@ -1321,7 +1343,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="199" column="16" bodyfile="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" bodystart="199" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="200" column="16" bodyfile="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" bodystart="200" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classvrv_1_1_editor_toolkit_shared_1a09a4fc4a508fd6744b73efac7ec31b51" prot="protected" static="no" mutable="no">
         <type>std::deque&lt; <ref refid="structvrv_1_1_editor_toolkit_shared_1_1_state" kindref="compound">State</ref> &gt;</type>
@@ -1335,7 +1357,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="200" column="16" bodyfile="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" bodystart="200" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="201" column="16" bodyfile="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" bodystart="201" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classvrv_1_1_editor_toolkit_shared_1aad0ed4b5fb1f26fdb7273998ed9df88c" prot="protected" static="no" mutable="no">
         <type>size_t</type>
@@ -1350,7 +1372,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="201" column="12" bodyfile="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" bodystart="201" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="202" column="12" bodyfile="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" bodystart="202" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classvrv_1_1_editor_toolkit_shared_1a0f55409d2cfdea8f0ee297d8d9ac2721" prot="protected" static="no" mutable="no">
         <type><ref refid="classvrv_1_1_editor_tree_object" kindref="compound">EditorTreeObject</ref> *</type>
@@ -1364,7 +1386,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="203" column="22" bodyfile="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" bodystart="203" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="204" column="22" bodyfile="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" bodystart="204" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classvrv_1_1_editor_toolkit_shared_1a8591f23d2775c9f6ef9e59f342a61771" prot="protected" static="no" mutable="no">
         <type><ref refid="classvrv_1_1_editor_tree_object" kindref="compound">EditorTreeObject</ref> *</type>
@@ -1378,7 +1400,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="204" column="22" bodyfile="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" bodystart="204" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="205" column="22" bodyfile="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" bodystart="205" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classvrv_1_1_editor_toolkit_shared_1af8bf81e83f26514448c3633a1d1048a1" prot="protected" static="no" mutable="no">
         <type><ref refid="classvrv_1_1_editor_tree_object" kindref="compound">EditorTreeObject</ref> *</type>
@@ -1392,7 +1414,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="205" column="22" bodyfile="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" bodystart="205" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="206" column="22" bodyfile="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" bodystart="206" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classvrv_1_1_editor_toolkit_shared_1a3e282e2dcbb9cdea55b3bcc5bdb8e263" prot="protected" static="no" mutable="no">
         <type>int</type>
@@ -1406,7 +1428,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="207" column="9" bodyfile="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" bodystart="207" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="208" column="9" bodyfile="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" bodystart="208" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classvrv_1_1_editor_toolkit_shared_1a85556e0241c91033cdb50b38a010037f" prot="protected" static="no" mutable="no">
         <type>int</type>
@@ -1420,7 +1442,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="208" column="9" bodyfile="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" bodystart="208" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="209" column="9" bodyfile="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" bodystart="209" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classvrv_1_1_editor_toolkit_shared_1a0b7f259e4a49a04976bb20c9fd7dde34" prot="protected" static="no" mutable="no">
         <type>int</type>
@@ -1434,7 +1456,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="209" column="9" bodyfile="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" bodystart="209" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="210" column="9" bodyfile="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" bodystart="210" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classvrv_1_1_editor_toolkit_shared_1ac039e0d4f5a94a4a0067d05664699155" prot="protected" static="no" mutable="no">
         <type>int</type>
@@ -1448,7 +1470,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="210" column="9" bodyfile="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" bodystart="210" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="211" column="9" bodyfile="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" bodystart="211" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-func">
@@ -1545,7 +1567,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="113" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="114" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a53b6055249f59bb94c2fb1e8348f6b08" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -1567,7 +1589,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="114" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="115" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a9392db7e88667defbabef1445f3b59db" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -1581,7 +1603,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="115" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="116" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1ac50245aedba578b93e64d2c6db2ede81" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -1595,7 +1617,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="116" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="117" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1aa5027775443992dbaa0142b983ed61ad" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -1614,7 +1636,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="117" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="118" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1ae5ca3ac9288161f5190d3bbff1593001" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>std::string</type>
@@ -1628,7 +1650,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="118" column="17"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="119" column="17"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a18716a4828abe80452392204d682ddaf" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1646,7 +1668,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="119" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="120" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a665694e3c0f41cc6af55e1ef359b0509" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -1660,7 +1682,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="120" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="121" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a7825447e2a43b3a492d1464e2a719653" prot="protected" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1674,7 +1696,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="121" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="122" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a06884136b6e244d19d5e38616d5b8558" prot="protected" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1688,7 +1710,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="122" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="123" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a44917cf3ccd6df62757737daf57ec828" prot="protected" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1702,7 +1724,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="123" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="124" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a4a0754ca38c9d5b8a23c7fd82eba9594" prot="protected" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1716,7 +1738,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="124" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="125" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1aa2f47c50c7fc00ba2e2ab76e554d6bd5" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1730,7 +1752,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="125" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="126" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1ac8042cc8c64e719ec3bc2fec4bd1d4f1" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1744,7 +1766,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="126" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="127" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a86cd1384662130ae64a0d898494880fc" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -1758,7 +1780,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="149" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="150" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1ade7f13c88a349af79aa1513d6fe295b4" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1776,7 +1798,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="150" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="151" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1ace9a9dec26b4949382c7c1c200896e94" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1794,7 +1816,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="151" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="152" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a4083aa6ca2133737e4180aa85ff6e424" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1812,7 +1834,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="152" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="153" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1adad54be1e748c226c2f5539ce2bbc260" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1830,7 +1852,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="154" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="155" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a8a4c7a6affe8fe33412dd8aa663d2673" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1848,7 +1870,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="155" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="156" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1aa5b9e3d5ae5bf09e6557d9f7d51aa2b8" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1866,7 +1888,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="156" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="157" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1abb3347f2540fa5fe2b2c9fa63d344d5e" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1888,7 +1910,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="157" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="158" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a21e14cfa8c3f4c1790e3e6e68684ecb3" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1906,12 +1928,12 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="158" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="159" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1aa1616b2452b75d1bcd1c3a8f7de2c9d8" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a95eb46d1ddc7a4c231bca41fa924a86a" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitShared::SetScoreDef</definition>
-        <argsstring>(std::string &amp;scoreDefId, const jsonxx::Object &amp;subTree)</argsstring>
+        <argsstring>(std::string &amp;scoreDefId, const nlohmann::json &amp;subTree)</argsstring>
         <name>SetScoreDef</name>
         <qualifiedname>vrv::EditorToolkitShared::SetScoreDef</qualifiedname>
         <param>
@@ -1919,29 +1941,7 @@
           <declname>scoreDefId</declname>
         </param>
         <param>
-          <type>const jsonxx::Object &amp;</type>
-          <declname>subTree</declname>
-        </param>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="159" column="10"/>
-      </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a85c782d32b1f840ac111ff9f698af545" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>bool</type>
-        <definition>bool vrv::EditorToolkitShared::SetScoreDefKeySig</definition>
-        <argsstring>(std::string &amp;scoreDefId, const jsonxx::Object &amp;subTree)</argsstring>
-        <name>SetScoreDefKeySig</name>
-        <qualifiedname>vrv::EditorToolkitShared::SetScoreDefKeySig</qualifiedname>
-        <param>
-          <type>std::string &amp;</type>
-          <declname>scoreDefId</declname>
-        </param>
-        <param>
-          <type>const jsonxx::Object &amp;</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>subTree</declname>
         </param>
         <briefdescription>
@@ -1952,18 +1952,18 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="160" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1ae424b331f1cd50cf0b15b9be666168a0" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1aacbfc285324debf1e1f599d4870577da" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
-        <definition>bool vrv::EditorToolkitShared::SetScoreDefMeterSig</definition>
-        <argsstring>(std::string &amp;scoreDefId, const jsonxx::Object &amp;subTree)</argsstring>
-        <name>SetScoreDefMeterSig</name>
-        <qualifiedname>vrv::EditorToolkitShared::SetScoreDefMeterSig</qualifiedname>
+        <definition>bool vrv::EditorToolkitShared::SetScoreDefKeySig</definition>
+        <argsstring>(std::string &amp;scoreDefId, const nlohmann::json &amp;subTree)</argsstring>
+        <name>SetScoreDefKeySig</name>
+        <qualifiedname>vrv::EditorToolkitShared::SetScoreDefKeySig</qualifiedname>
         <param>
           <type>std::string &amp;</type>
           <declname>scoreDefId</declname>
         </param>
         <param>
-          <type>const jsonxx::Object &amp;</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>subTree</declname>
         </param>
         <briefdescription>
@@ -1974,10 +1974,32 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="161" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1acd2ac9177c23fe6b797d8093c5276cb9" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a7e0270530b6b3989311156c6e8e02bda" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool vrv::EditorToolkitShared::SetScoreDefMeterSig</definition>
+        <argsstring>(std::string &amp;scoreDefId, const nlohmann::json &amp;subTree)</argsstring>
+        <name>SetScoreDefMeterSig</name>
+        <qualifiedname>vrv::EditorToolkitShared::SetScoreDefMeterSig</qualifiedname>
+        <param>
+          <type>std::string &amp;</type>
+          <declname>scoreDefId</declname>
+        </param>
+        <param>
+          <type>const nlohmann::json &amp;</type>
+          <declname>subTree</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="162" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1ad7533af8ecc78d394e4de2b87b2ca68a" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitShared::SetScoreDefStaffDef</definition>
-        <argsstring>(std::string &amp;scoreDefId, int staffN, const jsonxx::Object &amp;subTree)</argsstring>
+        <argsstring>(std::string &amp;scoreDefId, int staffN, const nlohmann::json &amp;subTree)</argsstring>
         <name>SetScoreDefStaffDef</name>
         <qualifiedname>vrv::EditorToolkitShared::SetScoreDefStaffDef</qualifiedname>
         <param>
@@ -1989,29 +2011,7 @@
           <declname>staffN</declname>
         </param>
         <param>
-          <type>const jsonxx::Object &amp;</type>
-          <declname>subTree</declname>
-        </param>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="162" column="10"/>
-      </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a692cc9efe0cd4b297374d567e3b358ed" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>bool</type>
-        <definition>bool vrv::EditorToolkitShared::SetScoreDefStaffGrp</definition>
-        <argsstring>(std::string &amp;scoreDefId, const jsonxx::Object &amp;subTree)</argsstring>
-        <name>SetScoreDefStaffGrp</name>
-        <qualifiedname>vrv::EditorToolkitShared::SetScoreDefStaffGrp</qualifiedname>
-        <param>
-          <type>std::string &amp;</type>
-          <declname>scoreDefId</declname>
-        </param>
-        <param>
-          <type>const jsonxx::Object &amp;</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>subTree</declname>
         </param>
         <briefdescription>
@@ -2021,6 +2021,28 @@
         <inbodydescription>
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="163" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a54577de97a7c51da45c3775a0b363b89" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool vrv::EditorToolkitShared::SetScoreDefStaffGrp</definition>
+        <argsstring>(std::string &amp;scoreDefId, const nlohmann::json &amp;subTree)</argsstring>
+        <name>SetScoreDefStaffGrp</name>
+        <qualifiedname>vrv::EditorToolkitShared::SetScoreDefStaffGrp</qualifiedname>
+        <param>
+          <type>std::string &amp;</type>
+          <declname>scoreDefId</declname>
+        </param>
+        <param>
+          <type>const nlohmann::json &amp;</type>
+          <declname>subTree</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="164" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1ae19f37b37604b4471b2aea882822b9cc" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -2038,7 +2060,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="164" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="165" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a64e6c81107f44c928ad90a6b76eba358" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classvrv_1_1_score_def" kindref="compound">ScoreDef</ref> *</type>
@@ -2056,7 +2078,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="166" column="14"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="167" column="14"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1ab61854da28d62119622aa607e5dc518f" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classvrv_1_1_staff" kindref="compound">Staff</ref> *</type>
@@ -2070,7 +2092,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="167" column="11"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="168" column="11"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a50f9187a6cb92a6d18428085cf514066" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -2084,12 +2106,12 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="168" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="169" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a011dadcfeddfc9e601356f0e99c8e1a6" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a2d2a20133aeeccb56c81522c94f96824" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::EditorToolkitShared::ContextForObject</definition>
-        <argsstring>(const Object *object, jsonxx::Object &amp;element, bool recursive=false)</argsstring>
+        <argsstring>(const Object *object, nlohmann::json &amp;element, bool recursive=false)</argsstring>
         <name>ContextForObject</name>
         <qualifiedname>vrv::EditorToolkitShared::ContextForObject</qualifiedname>
         <param>
@@ -2097,7 +2119,7 @@
           <declname>object</declname>
         </param>
         <param>
-          <type>jsonxx::Object &amp;</type>
+          <type>nlohmann::json &amp;</type>
           <declname>element</declname>
         </param>
         <param>
@@ -2111,12 +2133,12 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="170" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="171" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1aec609411675eeb8df85b679151e25524" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1ad7a0e60a8baa64db2c02d0811ee88b98" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::EditorToolkitShared::ContextForObjects</definition>
-        <argsstring>(const ArrayOfConstObjects &amp;objects, jsonxx::Array &amp;siblings)</argsstring>
+        <argsstring>(const ArrayOfConstObjects &amp;objects, nlohmann::json &amp;siblings)</argsstring>
         <name>ContextForObjects</name>
         <qualifiedname>vrv::EditorToolkitShared::ContextForObjects</qualifiedname>
         <param>
@@ -2124,7 +2146,7 @@
           <declname>objects</declname>
         </param>
         <param>
-          <type>jsonxx::Array &amp;</type>
+          <type>nlohmann::json &amp;</type>
           <declname>siblings</declname>
         </param>
         <briefdescription>
@@ -2133,12 +2155,12 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="171" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="172" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a8837d0a75098c21dd9f9b6ab1e7d2b2f" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a620d0e173c487d94d05bad6a6f524a5c" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::EditorToolkitShared::ContextForReferences</definition>
-        <argsstring>(const ListOfObjectAttNamePairs &amp;objects, jsonxx::Array &amp;links)</argsstring>
+        <argsstring>(const ListOfObjectAttNamePairs &amp;objects, nlohmann::json &amp;links)</argsstring>
         <name>ContextForReferences</name>
         <qualifiedname>vrv::EditorToolkitShared::ContextForReferences</qualifiedname>
         <param>
@@ -2146,7 +2168,7 @@
           <declname>objects</declname>
         </param>
         <param>
-          <type>jsonxx::Array &amp;</type>
+          <type>nlohmann::json &amp;</type>
           <declname>links</declname>
         </param>
         <briefdescription>
@@ -2155,7 +2177,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="172" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="173" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1ada56a7df09a23d1c6b806948d293b7be" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -2173,7 +2195,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="173" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="174" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a3a4fe0b894efc16d6536e07116fca74c" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>ArrayOfConstObjects</type>
@@ -2191,7 +2213,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="175" column="25"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="176" column="25"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a1ff02a238e1cfebfab7a5d9484a0b52a" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -2213,7 +2235,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="177" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="178" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1afe8002141e388f9fe365843bf83cedc5" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -2231,7 +2253,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="178" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="179" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1ac3fd2d8820b4e39054f59ca5a2c392ba" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -2249,7 +2271,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="180" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="181" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1aba3c28f434b3c426b5b243ec583f4ad3" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -2272,7 +2294,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="182" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="183" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a669bca66eac8160e98a7093b699b061b" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>data_ACCIDENTAL_WRITTEN</type>
@@ -2298,7 +2320,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="184" column="29"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="185" column="29"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1aa230f0b2f55140d3efd7b0945b6e94d5" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>std::pair&lt; data_ACCIDENTAL_WRITTEN, bool &gt;</type>
@@ -2320,7 +2342,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="185" column="15"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="186" column="15"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a1c97a3cf6b5891b8f4c6f5508523583b" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>const <ref refid="classvrv_1_1_measure" kindref="compound">Measure</ref> *</type>
@@ -2338,7 +2360,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="187" column="19"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="188" column="19"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1afc241fcb261471cc5fe6ecdf2ef96178" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>const <ref refid="classvrv_1_1_staff" kindref="compound">Staff</ref> *</type>
@@ -2356,7 +2378,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="188" column="17"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="189" column="17"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1aa040d59079d158fdbe9fa877bcd3a64b" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>const <ref refid="classvrv_1_1_layer" kindref="compound">Layer</ref> *</type>
@@ -2374,7 +2396,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="189" column="17"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="190" column="17"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a1d6b63e943c3599a468642445e655ae3" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>const <ref refid="classvrv_1_1_measure" kindref="compound">Measure</ref> *</type>
@@ -2392,7 +2414,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="190" column="19"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="191" column="19"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1adbac767b5531e2bd53386ae306078551" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>const <ref refid="classvrv_1_1_staff" kindref="compound">Staff</ref> *</type>
@@ -2410,7 +2432,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="191" column="17"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="192" column="17"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a760968ae9a41a6451555bfbb5bc5c461" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>const <ref refid="classvrv_1_1_layer" kindref="compound">Layer</ref> *</type>
@@ -2428,7 +2450,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="192" column="17"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="193" column="17"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="private-func">
@@ -2448,7 +2470,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="218" column="18"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="219" column="18"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_shared_1a97c0cc8605abb326b4a6f1433c80ff44" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>MidiSpelling</type>
@@ -2470,7 +2492,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="219" column="18"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="220" column="18"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
@@ -3342,20 +3364,21 @@
         <link refid="classvrv_1_1_visibility_drawing_interface"/>
       </node>
     </collaborationgraph>
-    <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="37" column="1" bodyfile="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" bodystart="37" bodyend="220"/>
+    <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" line="37" column="1" bodyfile="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_shared.h" bodystart="37" bodyend="221"/>
     <listofallmembers>
       <member refid="classvrv_1_1_editor_toolkit_1a3c2e1d4a870184f7e541a57ad5f9da26" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>AppendChild</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a5a10f7c8c43ab48b5f08becb6a7c9595" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ApplyEditorAction</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a44917cf3ccd6df62757737daf57ec828" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>CanCopyOrCut</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a4a0754ca38c9d5b8a23c7fd82eba9594" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>CanPaste</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a06884136b6e244d19d5e38616d5b8558" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>CanRedo</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a7825447e2a43b3a492d1464e2a719653" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>CanUndo</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a741fc9065477c0c55833e884798f084a" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>Chain</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1af2f0a92dc5fe20815297ba7f4ebd84a7" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>Chain</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a86cd1384662130ae64a0d898494880fc" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ClearContext</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1ade7f13c88a349af79aa1513d6fe295b4" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ContextForElement</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1ada56a7df09a23d1c6b806948d293b7be" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ContextForMainScoreDef</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a011dadcfeddfc9e601356f0e99c8e1a6" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ContextForObject</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1aec609411675eeb8df85b679151e25524" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ContextForObjects</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a8837d0a75098c21dd9f9b6ab1e7d2b2f" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ContextForReferences</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a2d2a20133aeeccb56c81522c94f96824" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ContextForObject</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1ad7a0e60a8baa64db2c02d0811ee88b98" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ContextForObjects</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a620d0e173c487d94d05bad6a6f524a5c" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ContextForReferences</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1ace9a9dec26b4949382c7c1c200896e94" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ContextForScores</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a4083aa6ca2133737e4180aa85ff6e424" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ContextForSections</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1ab7d0002f509d96683e53de67e68b4d6f" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>Copy</name></member>
@@ -3411,8 +3434,8 @@
       <member refid="classvrv_1_1_editor_toolkit_shared_1ac039e0d4f5a94a4a0067d05664699155" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>m_dragElementYOrigin</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a3e282e2dcbb9cdea55b3bcc5bdb8e263" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>m_dragXOrigin</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a85556e0241c91033cdb50b38a010037f" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>m_dragYOrigin</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_1afda6e14eef758c086da4854d7447203c" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>m_editResponse</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_1afcd4f6c05718558567367e4671edd56c" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>m_editStatus</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_1a5bb5ad0f6372bc49c37576c57d2be387" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>m_editResponse</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_1a7156577233847e1c1bca0f9ac272a2be" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>m_editStatus</name></member>
       <member refid="classvrv_1_1_editor_toolkit_1a23a46e854711b755deffb6856888ec56" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>m_options</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a09a4fc4a508fd6744b73efac7ec31b51" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>m_redoStack</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a0f55409d2cfdea8f0ee297d8d9ac2721" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>m_scoreContext</name></member>
@@ -3429,35 +3452,35 @@
       <member refid="classvrv_1_1_editor_toolkit_shared_1aba3c28f434b3c426b5b243ec583f4ad3" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>MoveCursor</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a20fd0a7e2857f9835e7e438d3aa8a855" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>Navigate</name></member>
       <member refid="classvrv_1_1_editor_toolkit_1aea7f982eda641f2d108a51f235509ec1" prot="public" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>OptionsChanged</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1ab55a8c526e00244d7bc94e2bfab281e5" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseContextAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a4e0f4e503956ba26161af1b656b66a61" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseCopyAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a8e6487ee762c02cf1b6a1ffef5b57152" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseCutAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a87a233ce4514a41fa4694b0ae8d1ef32" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseDeleteAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a30dfb234ec17a7ada4dc348f48ee0b07" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseDragAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a0275d847f49d4b9d48a159dffcad63aa" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseContextAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a68d698fef837036e34bfa630aee84b59" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseCopyAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a0bee219887130b44a5267538001f7b98" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseCutAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1ab6f1ec7b88be009d0b36125a03a73629" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseDeleteAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a08f8a4c55c1e2671262fc7def70edcbd" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseDragAction</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a175437957380f6c62e8c2384b2e03936" prot="public" virt="virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseEditorAction</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a6808a8b0a9acbb58f65762d15a945118" prot="public" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseEditorAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1af853ca1728c6be8ed9b950ead410e187" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseGetScoreDefAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a52089f8d73d72a4b3a49609bc276d96e" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseGetScoreDefKeySigAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a28852c8891a6190727d02efb28a25bf7" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseGetScoreDefMeterSigAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1ac9d3afefcc7d33e7d79e3a477d49d074" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseGetScoreDefStaffDefAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a610b1f25d6ac98ff92f0a6bb8ccd01f8" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseGetScoreDefStaffGrpAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a4b80ed0b4c6b93c74cb9326ee1c9fb2d" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseInsertAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a2940a2e04054f083af037cc1f86542cd" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseInsertControlAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a6eaf591a28bd627390c5435810c4a00e" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseKeyDownAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a6a92c54df5d3508623505358bda24d0e" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseNavigate</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a94e865af84b7099a3edea25f88daa773" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParsePasteAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a48640618e3128645c5b27269186ecb77" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseResetCursorAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a222da42ab6c3ed9a4d1044d9473f5c66" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseSelectAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a3fdd4c3ca7ced620ecf9fe65107ae232" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseSetAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a8813ab3dc7fd61a464d146093e29f2ff" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseSetCursorAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a028b194712cecd7772622476a5067738" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseSetScoreDefAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a83bec8f1806de01f96a7b89ef4fa3040" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseSetScoreDefKeySigAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1aeca06f5ae76fb62fdea4ecbafcaf1f26" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseSetScoreDefMeterSigAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a335edc5e52eac3b3a445610910f589ff" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseSetScoreDefStaffDefAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1ae1945297478000ee787ad38003cf41f7" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseSetScoreDefStaffGrpAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a27a9584cec62aa2992f212026b2b4e17" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseUpdateCursorAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a92a828ec7b4d75811a0f820ae5daa6a7" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseUpdatePitchAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a35f838fa6cdce2b5a7b9a47582b58425" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseUpdateScoreDefAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a6d7cf0921e59ae6d2dad713a6cca22e8" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseGetScoreDefAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1ac3dbdf931741e5e12ad03f79d691e751" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseGetScoreDefKeySigAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a4f6bd52defa218c0686c102a13eff349" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseGetScoreDefMeterSigAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1ac7e091c2e84c8d736f3c4adb75628654" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseGetScoreDefStaffDefAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a48c446e49899ecbf75f680d6eeb25d7d" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseGetScoreDefStaffGrpAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1ae38436b1b323b9acf0e030be2d263bc4" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseInsertAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a9ff9b08d743cfc52b79df400786ac97b" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseInsertControlAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a46e01deca2b1003602e5de024ba03e8a" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseKeyDownAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1afc060b9eac9d77b8dca63a48cb69f567" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseNavigate</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1ad850f508b97109136f63d195d6d2afa2" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParsePasteAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1ae9a1dc05f46349833b8f9d239cb2554b" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseResetCursorAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a6db6099f1734ace3f24a0bd946c4a4ab" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseSelectAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a71dc9464084770768e1928bf96ca8a48" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseSetAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a4088dcf0bc4b5951c5a4cfa7bc894a9b" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseSetCursorAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a60e51633e836bb8c3a71221c5c6add68" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseSetScoreDefAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a6dc524813584aea1b33603f548f8756e" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseSetScoreDefKeySigAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a94037ff6342954c564e4b10923eb5ea1" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseSetScoreDefMeterSigAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a2c4af3f4a9d965ff8496fc98c3626e9e" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseSetScoreDefStaffDefAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a4959282a4b38ba5009759c5b241721fd" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseSetScoreDefStaffGrpAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a6fc62e30d3d65dc2d4f67cde3c6d93da" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseUpdateCursorAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a71f0a6703c337e7ad1c28939d6038657" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseUpdatePitchAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a55d5f0c92ba274b22d2cf4511b477d7b" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>ParseUpdateScoreDefAction</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a9aeea9cf6635c929cb79e0770387a846" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>Paste</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1ac3fd2d8820b4e39054f59ca5a2c392ba" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>PostEditRestriction</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1afe8002141e388f9fe365843bf83cedc5" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>PostProcessDelete</name></member>
@@ -3483,11 +3506,11 @@
       <member refid="classvrv_1_1_editor_toolkit_shared_1a88576c0607ed729a764e094a65f392a3" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>Set</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1ad9ef660aefe7bad790e9177ab2bd3855" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>SetCursor</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a287480a98627c09fd93b36cfaff3a5d6" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>SetEditStatus</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1aa1616b2452b75d1bcd1c3a8f7de2c9d8" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>SetScoreDef</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a85c782d32b1f840ac111ff9f698af545" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>SetScoreDefKeySig</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1ae424b331f1cd50cf0b15b9be666168a0" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>SetScoreDefMeterSig</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1acd2ac9177c23fe6b797d8093c5276cb9" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>SetScoreDefStaffDef</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_shared_1a692cc9efe0cd4b297374d567e3b358ed" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>SetScoreDefStaffGrp</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a95eb46d1ddc7a4c231bca41fa924a86a" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>SetScoreDef</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1aacbfc285324debf1e1f599d4870577da" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>SetScoreDefKeySig</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a7e0270530b6b3989311156c6e8e02bda" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>SetScoreDefMeterSig</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1ad7533af8ecc78d394e4de2b87b2ca68a" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>SetScoreDefStaffDef</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_shared_1a54577de97a7c51da45c3775a0b363b89" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>SetScoreDefStaffGrp</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a97c0cc8605abb326b4a6f1433c80ff44" prot="private" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>SpellMidi</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1a665694e3c0f41cc6af55e1ef359b0509" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>TrimUndoMemory</name></member>
       <member refid="classvrv_1_1_editor_toolkit_shared_1aa2f47c50c7fc00ba2e2ab76e554d6bd5" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitShared</scope><name>Undo</name></member>

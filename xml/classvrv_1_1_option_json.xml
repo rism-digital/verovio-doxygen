@@ -6,10 +6,10 @@
     <includes refid="options_8h" local="no">options.h</includes>
     <sectiondef kind="user-defined">
       <header>Constructor, destructor and initialization</header>
-      <memberdef kind="function" id="classvrv_1_1_option_json_1aa24d69161382f7a352d6f5f12c7aa8a0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_option_json_1a5c2fa38736ef17e0c9369da140a65165" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>vrv::OptionJson::OptionJson</definition>
-        <argsstring>()=default</argsstring>
+        <argsstring>()</argsstring>
         <name>OptionJson</name>
         <qualifiedname>vrv::OptionJson::OptionJson</qualifiedname>
         <briefdescription>
@@ -310,9 +310,9 @@
       </memberdef>
     </sectiondef>
     <sectiondef kind="private-type">
-      <memberdef kind="typedef" id="classvrv_1_1_option_json_1af07bc7c2e564464849223bac495139c1" prot="private" static="no">
-        <type>std::vector&lt; std::reference_wrapper&lt; jsonxx::Value &gt; &gt;</type>
-        <definition>using vrv::OptionJson::JsonPath =  std::vector&lt;std::reference_wrapper&lt;jsonxx::Value&gt;&gt;</definition>
+      <memberdef kind="typedef" id="classvrv_1_1_option_json_1aec9504f34fbbcba5bd8119d9e8f26d40" prot="private" static="no">
+        <type>std::vector&lt; std::reference_wrapper&lt; nlohmann::json &gt; &gt;</type>
+        <definition>using vrv::OptionJson::JsonPath =  std::vector&lt;std::reference_wrapper&lt;nlohmann::json&gt;&gt;</definition>
         <argsstring></argsstring>
         <name>JsonPath</name>
         <qualifiedname>vrv::OptionJson::JsonPath</qualifiedname>
@@ -341,9 +341,9 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/options.h" line="527" column="16" bodyfile="/home/runner/work/verovio/verovio/include/vrv/options.h" bodystart="527" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="classvrv_1_1_option_json_1acc6d4ec3d80fe3d3cf71e2c250865a7f" prot="private" static="no" mutable="no">
-        <type>jsonxx::Object</type>
-        <definition>jsonxx::Object vrv::OptionJson::m_values</definition>
+      <memberdef kind="variable" id="classvrv_1_1_option_json_1adceadf779f6a61fe8ff60da37ba02a85" prot="private" static="no" mutable="no">
+        <type>nlohmann::json</type>
+        <definition>nlohmann::json vrv::OptionJson::m_values</definition>
         <argsstring></argsstring>
         <name>m_values</name>
         <qualifiedname>vrv::OptionJson::m_values</qualifiedname>
@@ -355,9 +355,9 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/options.h" line="529" column="20" bodyfile="/home/runner/work/verovio/verovio/include/vrv/options.h" bodystart="529" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="classvrv_1_1_option_json_1a3b7e45f3900aacd0547aa37e4171e9f8" prot="private" static="no" mutable="no">
-        <type>jsonxx::Object</type>
-        <definition>jsonxx::Object vrv::OptionJson::m_defaultValues</definition>
+      <memberdef kind="variable" id="classvrv_1_1_option_json_1a34cd2cf2c4a5728208899fafb9be3518" prot="private" static="no" mutable="no">
+        <type>nlohmann::json</type>
+        <definition>nlohmann::json vrv::OptionJson::m_defaultValues</definition>
         <argsstring></argsstring>
         <name>m_defaultValues</name>
         <qualifiedname>vrv::OptionJson::m_defaultValues</qualifiedname>
@@ -386,9 +386,9 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/options.h" line="482" column="16"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_option_json_1a7468c78b4cde7fed6bbc56d4e16bb6e4" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
-        <type>jsonxx::Object</type>
-        <definition>jsonxx::Object vrv::OptionJson::GetValue</definition>
+      <memberdef kind="function" id="classvrv_1_1_option_json_1ae10c2544572b3bd063826e8b98eb52ec" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>nlohmann::json</type>
+        <definition>nlohmann::json vrv::OptionJson::GetValue</definition>
         <argsstring>(bool getDefault=false) const</argsstring>
         <name>GetValue</name>
         <qualifiedname>vrv::OptionJson::GetValue</qualifiedname>
@@ -407,14 +407,14 @@
       </memberdef>
     </sectiondef>
     <sectiondef kind="protected-func">
-      <memberdef kind="function" id="classvrv_1_1_option_json_1a8359351bb326cead846919c16f263298" prot="protected" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_option_json_1a92bc572d8b8bd6584d2682fcc1402d8d" prot="protected" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>JsonPath</type>
         <definition>JsonPath vrv::OptionJson::StringPath2NodePath</definition>
-        <argsstring>(const jsonxx::Object &amp;obj, const std::vector&lt; std::string &gt; &amp;jsonNodePath) const</argsstring>
+        <argsstring>(const nlohmann::json &amp;obj, const std::vector&lt; std::string &gt; &amp;jsonNodePath) const</argsstring>
         <name>StringPath2NodePath</name>
         <qualifiedname>vrv::OptionJson::StringPath2NodePath</qualifiedname>
         <param>
-          <type>const jsonxx::Object &amp;</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>obj</declname>
         </param>
         <param>
@@ -429,14 +429,14 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/options.h" line="517" column="14"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_option_json_1af5d7f86d117e5ad366dc778e97c9979b" prot="protected" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
-        <type>const jsonxx::Object *</type>
-        <definition>const jsonxx::Object * vrv::OptionJson::FindNodeByName</definition>
-        <argsstring>(const jsonxx::Object &amp;obj, const std::string &amp;jsonNodeName, std::list&lt; std::string &gt; &amp;jsonNodePath) const</argsstring>
+      <memberdef kind="function" id="classvrv_1_1_option_json_1a5bb03d6f1cba2eafe820d15177e3f38f" prot="protected" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>const nlohmann::json *</type>
+        <definition>const nlohmann::json * vrv::OptionJson::FindNodeByName</definition>
+        <argsstring>(const nlohmann::json &amp;obj, const std::string &amp;jsonNodeName, std::list&lt; std::string &gt; &amp;jsonNodePath) const</argsstring>
         <name>FindNodeByName</name>
         <qualifiedname>vrv::OptionJson::FindNodeByName</qualifiedname>
         <param>
-          <type>const jsonxx::Object &amp;</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>obj</declname>
         </param>
         <param>
@@ -455,14 +455,14 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/options.h" line="520" column="26"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_option_json_1a5ff9ad862e7310387519ee222ea335e4" prot="protected" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_option_json_1a03ff2378bcf2419ee85a26ab34279f71" prot="protected" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::OptionJson::ReadJson</definition>
-        <argsstring>(jsonxx::Object &amp;output, const std::string &amp;input) const</argsstring>
+        <argsstring>(nlohmann::json &amp;output, const std::string &amp;input) const</argsstring>
         <name>ReadJson</name>
         <qualifiedname>vrv::OptionJson::ReadJson</qualifiedname>
         <param>
-          <type>jsonxx::Object &amp;</type>
+          <type>nlohmann::json &amp;</type>
           <declname>output</declname>
         </param>
         <param>
@@ -511,7 +511,7 @@
     <location file="/home/runner/work/verovio/verovio/include/vrv/options.h" line="465" column="1" bodyfile="/home/runner/work/verovio/verovio/include/vrv/options.h" bodystart="465" bodyend="531"/>
     <listofallmembers>
       <member refid="classvrv_1_1_option_json_1ac28758dc9d61ff7abce305ce40d88803" prot="public" virt="virtual"><scope>vrv::OptionJson</scope><name>CopyTo</name></member>
-      <member refid="classvrv_1_1_option_json_1af5d7f86d117e5ad366dc778e97c9979b" prot="protected" virt="non-virtual"><scope>vrv::OptionJson</scope><name>FindNodeByName</name></member>
+      <member refid="classvrv_1_1_option_json_1a5bb03d6f1cba2eafe820d15177e3f38f" prot="protected" virt="non-virtual"><scope>vrv::OptionJson</scope><name>FindNodeByName</name></member>
       <member refid="classvrv_1_1_option_json_1ae8d6fe18f990186e1bbf64cf374efd3f" prot="public" virt="non-virtual"><scope>vrv::OptionJson</scope><name>GetDblValue</name></member>
       <member refid="classvrv_1_1_option_json_1a3044e945720460b954152a3ffc3affec" prot="public" virt="virtual"><scope>vrv::OptionJson</scope><name>GetDefaultStrValue</name></member>
       <member refid="classvrv_1_1_option_1a1153f69ba589862993101d8dfd2f7088" prot="public" virt="non-virtual"><scope>vrv::OptionJson</scope><name>GetDescription</name></member>
@@ -524,21 +524,21 @@
       <member refid="classvrv_1_1_option_json_1aa02008e4509e62e76704d18e6419983b" prot="public" virt="virtual"><scope>vrv::OptionJson</scope><name>GetStrValue</name></member>
       <member refid="classvrv_1_1_option_json_1ac09ee860ced72e329ab15a795607ae62" prot="public" virt="non-virtual"><scope>vrv::OptionJson</scope><name>GetStrValue</name></member>
       <member refid="classvrv_1_1_option_1a00ea4b5fa5b1167de94e5ea3e2b3c755" prot="public" virt="non-virtual"><scope>vrv::OptionJson</scope><name>GetTitle</name></member>
-      <member refid="classvrv_1_1_option_json_1a7468c78b4cde7fed6bbc56d4e16bb6e4" prot="public" virt="non-virtual"><scope>vrv::OptionJson</scope><name>GetValue</name></member>
+      <member refid="classvrv_1_1_option_json_1ae10c2544572b3bd063826e8b98eb52ec" prot="public" virt="non-virtual"><scope>vrv::OptionJson</scope><name>GetValue</name></member>
       <member refid="classvrv_1_1_option_json_1aac2951d68e22ec5baf9001501e671604" prot="public" virt="non-virtual"><scope>vrv::OptionJson</scope><name>HasValue</name></member>
       <member refid="classvrv_1_1_option_json_1a6787572e1ab3606358af0aa341571b14" prot="public" virt="non-virtual"><scope>vrv::OptionJson</scope><name>Init</name></member>
       <member refid="classvrv_1_1_option_1a810bc13d6166f6c462f21dd2d7df9b48" prot="public" virt="virtual"><scope>vrv::OptionJson</scope><name>IsArgumentRequired</name></member>
       <member refid="classvrv_1_1_option_1aa68765042bdfb08c28904a21fb72e48e" prot="public" virt="non-virtual"><scope>vrv::OptionJson</scope><name>IsCmdOnly</name></member>
       <member refid="classvrv_1_1_option_json_1ad0c77124b17f2e4718676286609061cb" prot="public" virt="virtual"><scope>vrv::OptionJson</scope><name>IsSet</name></member>
-      <member refid="classvrv_1_1_option_json_1af07bc7c2e564464849223bac495139c1" prot="private" virt="non-virtual"><scope>vrv::OptionJson</scope><name>JsonPath</name></member>
-      <member refid="classvrv_1_1_option_json_1a3b7e45f3900aacd0547aa37e4171e9f8" prot="private" virt="non-virtual"><scope>vrv::OptionJson</scope><name>m_defaultValues</name></member>
+      <member refid="classvrv_1_1_option_json_1aec9504f34fbbcba5bd8119d9e8f26d40" prot="private" virt="non-virtual"><scope>vrv::OptionJson</scope><name>JsonPath</name></member>
+      <member refid="classvrv_1_1_option_json_1a34cd2cf2c4a5728208899fafb9be3518" prot="private" virt="non-virtual"><scope>vrv::OptionJson</scope><name>m_defaultValues</name></member>
       <member refid="classvrv_1_1_option_1a605929a76631b73d73b83d8ecf6ed101" prot="protected" virt="non-virtual"><scope>vrv::OptionJson</scope><name>m_description</name></member>
       <member refid="classvrv_1_1_option_json_1a522edd15b44105b3ed5818c2c8a7413d" prot="private" virt="non-virtual"><scope>vrv::OptionJson</scope><name>m_source</name></member>
       <member refid="classvrv_1_1_option_1a743c22feedd51435c853bc5236bae4d8" prot="protected" virt="non-virtual"><scope>vrv::OptionJson</scope><name>m_title</name></member>
-      <member refid="classvrv_1_1_option_json_1acc6d4ec3d80fe3d3cf71e2c250865a7f" prot="private" virt="non-virtual"><scope>vrv::OptionJson</scope><name>m_values</name></member>
+      <member refid="classvrv_1_1_option_json_1adceadf779f6a61fe8ff60da37ba02a85" prot="private" virt="non-virtual"><scope>vrv::OptionJson</scope><name>m_values</name></member>
       <member refid="classvrv_1_1_option_1a1dae6d620174225baaf6e7cfeafdcb54" prot="public" virt="non-virtual"><scope>vrv::OptionJson</scope><name>Option</name></member>
-      <member refid="classvrv_1_1_option_json_1aa24d69161382f7a352d6f5f12c7aa8a0" prot="public" virt="non-virtual"><scope>vrv::OptionJson</scope><name>OptionJson</name></member>
-      <member refid="classvrv_1_1_option_json_1a5ff9ad862e7310387519ee222ea335e4" prot="protected" virt="non-virtual"><scope>vrv::OptionJson</scope><name>ReadJson</name></member>
+      <member refid="classvrv_1_1_option_json_1a5c2fa38736ef17e0c9369da140a65165" prot="public" virt="non-virtual"><scope>vrv::OptionJson</scope><name>OptionJson</name></member>
+      <member refid="classvrv_1_1_option_json_1a03ff2378bcf2419ee85a26ab34279f71" prot="protected" virt="non-virtual"><scope>vrv::OptionJson</scope><name>ReadJson</name></member>
       <member refid="classvrv_1_1_option_json_1a1292c959936c0e4362c604a36f465e32" prot="public" virt="virtual"><scope>vrv::OptionJson</scope><name>Reset</name></member>
       <member refid="classvrv_1_1_option_1a4f1d640dd2b72a23a4987c31e262715f" prot="public" virt="non-virtual"><scope>vrv::OptionJson</scope><name>s_breaks</name></member>
       <member refid="classvrv_1_1_option_1a582a7279f3217fead90a86c0435e05b2" prot="public" virt="non-virtual"><scope>vrv::OptionJson</scope><name>s_condense</name></member>
@@ -559,8 +559,8 @@
       <member refid="classvrv_1_1_option_1ad85df9b36f8ea145c77d67c53be1ac06" prot="public" virt="virtual"><scope>vrv::OptionJson</scope><name>SetValueArray</name></member>
       <member refid="classvrv_1_1_option_1a00ab08b7dc9b8d0c03485f9ae93efd55" prot="public" virt="virtual"><scope>vrv::OptionJson</scope><name>SetValueBool</name></member>
       <member refid="classvrv_1_1_option_1a9561b1a933969e5b274785d977b75539" prot="public" virt="virtual"><scope>vrv::OptionJson</scope><name>SetValueDbl</name></member>
-      <member refid="classvrv_1_1_option_json_1a8359351bb326cead846919c16f263298" prot="protected" virt="non-virtual"><scope>vrv::OptionJson</scope><name>StringPath2NodePath</name></member>
-      <member refid="classvrv_1_1_option_1a8197df949d810a3f12aac223d8593036" prot="public" virt="non-virtual"><scope>vrv::OptionJson</scope><name>ToJson</name></member>
+      <member refid="classvrv_1_1_option_json_1a92bc572d8b8bd6584d2682fcc1402d8d" prot="protected" virt="non-virtual"><scope>vrv::OptionJson</scope><name>StringPath2NodePath</name></member>
+      <member refid="classvrv_1_1_option_1a1ccbb7f61d198f9728ffbe38a606e7a6" prot="public" virt="non-virtual"><scope>vrv::OptionJson</scope><name>ToJson</name></member>
       <member refid="classvrv_1_1_option_json_1a4f22e2b79f1e253a43f5d6503f36be0d" prot="public" virt="non-virtual"><scope>vrv::OptionJson</scope><name>UpdateNodeValue</name></member>
       <member refid="classvrv_1_1_option_1a95a1b144e58be8c1174c7a03a8198402" prot="public" virt="virtual"><scope>vrv::OptionJson</scope><name>~Option</name></member>
       <member refid="classvrv_1_1_option_json_1a62b72c3fda56b2afae608565d54b333a" prot="public" virt="virtual"><scope>vrv::OptionJson</scope><name>~OptionJson</name></member>

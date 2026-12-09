@@ -27,14 +27,14 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="44" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a43ace3311204fc2ae9adc611b103a947" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1af4e81856d50f296a881c608e6811b392" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitNeume::Chain</definition>
-        <argsstring>(jsonxx::Array actions)</argsstring>
+        <argsstring>(const nlohmann::json &amp;actions)</argsstring>
         <name>Chain</name>
         <qualifiedname>vrv::EditorToolkitNeume::Chain</qualifiedname>
         <param>
-          <type>jsonxx::Array</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>actions</declname>
         </param>
         <briefdescription>
@@ -629,14 +629,33 @@
       </memberdef>
     </sectiondef>
     <sectiondef kind="user-defined">
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1abb945ed27a7e5f9755873826ae100ca4" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a707b5b114d0aecd9496c59405e792239" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool vrv::EditorToolkitNeume::ApplyEditorAction</definition>
+        <argsstring>(const nlohmann::json &amp;json)</argsstring>
+        <name>ApplyEditorAction</name>
+        <qualifiedname>vrv::EditorToolkitNeume::ApplyEditorAction</qualifiedname>
+        <param>
+          <type>const nlohmann::json &amp;</type>
+          <declname>json</declname>
+        </param>
+        <briefdescription>
+<para>Parse JSON instructions for experimental editor functions. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="79" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a8475a5c547c4c9e35fed19e2dc82bfaf" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitNeume::ParseAddSylAction</definition>
-        <argsstring>(jsonxx::Object param, std::string *elementId, std::string *sylText)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string *elementId, std::string *sylText)</argsstring>
         <name>ParseAddSylAction</name>
         <qualifiedname>vrv::EditorToolkitNeume::ParseAddSylAction</qualifiedname>
         <param>
-          <type>jsonxx::Object</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -648,22 +667,21 @@
           <declname>sylText</declname>
         </param>
         <briefdescription>
-<para>Parse JSON instructions for experimental editor functions. </para>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="79" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="80" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a0cc9ca57026a756ef1fc521f83db6cdc" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a134516796c5d10b09b1baefa558e248d" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitNeume::ParseDisplaceClefAction</definition>
-        <argsstring>(jsonxx::Object param, std::string *elementId, std::string *direction)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string *elementId, std::string *direction)</argsstring>
         <name>ParseDisplaceClefAction</name>
         <qualifiedname>vrv::EditorToolkitNeume::ParseDisplaceClefAction</qualifiedname>
         <param>
-          <type>jsonxx::Object</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -680,16 +698,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="80" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="81" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1aae7ed26ed5e4663e0828b8d41b2de256" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a7cf5516d1db78161495ce23cd2a91c91" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitNeume::ParseDragAction</definition>
-        <argsstring>(jsonxx::Object param, std::string *elementId, int *x, int *y)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string *elementId, int *x, int *y)</argsstring>
         <name>ParseDragAction</name>
         <qualifiedname>vrv::EditorToolkitNeume::ParseDragAction</qualifiedname>
         <param>
-          <type>jsonxx::Object</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -710,16 +728,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="81" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="82" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a6b6a0867882e6273afbb2ce194849469" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1adb379c5d5bde54315141b9539c6d81b5" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitNeume::ParseInsertAction</definition>
-        <argsstring>(jsonxx::Object param, std::string *elementType, std::string *startId, std::string *endId)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string *elementType, std::string *startId, std::string *endId)</argsstring>
         <name>ParseInsertAction</name>
         <qualifiedname>vrv::EditorToolkitNeume::ParseInsertAction</qualifiedname>
         <param>
-          <type>jsonxx::Object</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -740,16 +758,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="82" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="83" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a68696cbde94969de3587a08997535051" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a3f5ef73a780743cddb5e745e0836eec9" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitNeume::ParseInsertAction</definition>
-        <argsstring>(jsonxx::Object param, std::string *elementType, std::string *staffId, int *ulx, int *uly, int *lrx, int *lry, std::vector&lt; std::pair&lt; std::string, std::string &gt; &gt; *attributes)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string *elementType, std::string *staffId, int *ulx, int *uly, int *lrx, int *lry, std::vector&lt; std::pair&lt; std::string, std::string &gt; &gt; *attributes)</argsstring>
         <name>ParseInsertAction</name>
         <qualifiedname>vrv::EditorToolkitNeume::ParseInsertAction</qualifiedname>
         <param>
-          <type>jsonxx::Object</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -786,65 +804,21 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="83" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="85" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a8feb9cf29fd94f9bde834f7356a63905" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a326941632c230f4cdf3ba161b548bbec" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitNeume::ParseInsertToSyllableAction</definition>
-        <argsstring>(jsonxx::Object param, std::string *elementId)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string *elementId)</argsstring>
         <name>ParseInsertToSyllableAction</name>
         <qualifiedname>vrv::EditorToolkitNeume::ParseInsertToSyllableAction</qualifiedname>
         <param>
-          <type>jsonxx::Object</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
           <type>std::string *</type>
           <declname>elementId</declname>
-        </param>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="85" column="10"/>
-      </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a350af142abdb9fb3effedbfe5d9a0fe0" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>bool</type>
-        <definition>bool vrv::EditorToolkitNeume::ParseMatchHeightAction</definition>
-        <argsstring>(jsonxx::Object param, std::string *elementId)</argsstring>
-        <name>ParseMatchHeightAction</name>
-        <qualifiedname>vrv::EditorToolkitNeume::ParseMatchHeightAction</qualifiedname>
-        <param>
-          <type>jsonxx::Object</type>
-          <declname>param</declname>
-        </param>
-        <param>
-          <type>std::string *</type>
-          <declname>elementId</declname>
-        </param>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="86" column="10"/>
-      </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a7a5a0f33afee482d31bc0ec705204533" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>bool</type>
-        <definition>bool vrv::EditorToolkitNeume::ParseMergeAction</definition>
-        <argsstring>(jsonxx::Object param, std::vector&lt; std::string &gt; *elementIds)</argsstring>
-        <name>ParseMergeAction</name>
-        <qualifiedname>vrv::EditorToolkitNeume::ParseMergeAction</qualifiedname>
-        <param>
-          <type>jsonxx::Object</type>
-          <declname>param</declname>
-        </param>
-        <param>
-          <type>std::vector&lt; std::string &gt; *</type>
-          <declname>elementIds</declname>
         </param>
         <briefdescription>
         </briefdescription>
@@ -854,14 +828,14 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="87" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a3ce74a550bc674ad0af3664f8402dea4" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a1f85115b3cf745bc9d7bfe2bb331cc58" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
-        <definition>bool vrv::EditorToolkitNeume::ParseMoveOutsideSyllableAction</definition>
-        <argsstring>(jsonxx::Object param, std::string *elementId)</argsstring>
-        <name>ParseMoveOutsideSyllableAction</name>
-        <qualifiedname>vrv::EditorToolkitNeume::ParseMoveOutsideSyllableAction</qualifiedname>
+        <definition>bool vrv::EditorToolkitNeume::ParseMatchHeightAction</definition>
+        <argsstring>(const nlohmann::json &amp;param, std::string *elementId)</argsstring>
+        <name>ParseMatchHeightAction</name>
+        <qualifiedname>vrv::EditorToolkitNeume::ParseMatchHeightAction</qualifiedname>
         <param>
-          <type>jsonxx::Object</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -876,14 +850,58 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="88" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1ac6b52c8a69a757f30c5c348484053794" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1ae48c223dd033ad164260c5068def287d" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool vrv::EditorToolkitNeume::ParseMergeAction</definition>
+        <argsstring>(const nlohmann::json &amp;param, std::vector&lt; std::string &gt; *elementIds)</argsstring>
+        <name>ParseMergeAction</name>
+        <qualifiedname>vrv::EditorToolkitNeume::ParseMergeAction</qualifiedname>
+        <param>
+          <type>const nlohmann::json &amp;</type>
+          <declname>param</declname>
+        </param>
+        <param>
+          <type>std::vector&lt; std::string &gt; *</type>
+          <declname>elementIds</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="89" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a9806d62856d76426e6ed4e1aa67695ce" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool vrv::EditorToolkitNeume::ParseMoveOutsideSyllableAction</definition>
+        <argsstring>(const nlohmann::json &amp;param, std::string *elementId)</argsstring>
+        <name>ParseMoveOutsideSyllableAction</name>
+        <qualifiedname>vrv::EditorToolkitNeume::ParseMoveOutsideSyllableAction</qualifiedname>
+        <param>
+          <type>const nlohmann::json &amp;</type>
+          <declname>param</declname>
+        </param>
+        <param>
+          <type>std::string *</type>
+          <declname>elementId</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="90" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a1b6fa0f26065fb88d55b963a9df7f79e" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitNeume::ParseSetAction</definition>
-        <argsstring>(jsonxx::Object param, std::string *elementId, std::string *attrType, std::string *attrValue)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string *elementId, std::string *attrType, std::string *attrValue)</argsstring>
         <name>ParseSetAction</name>
         <qualifiedname>vrv::EditorToolkitNeume::ParseSetAction</qualifiedname>
         <param>
-          <type>jsonxx::Object</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -904,16 +922,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="89" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="91" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a169afcaec1864c831df285a39295118a" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a0d94c1357f5e5e13b1bf03a743567cb5" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitNeume::ParseSetTextAction</definition>
-        <argsstring>(jsonxx::Object param, std::string *elementId, std::string *text)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string *elementId, std::string *text)</argsstring>
         <name>ParseSetTextAction</name>
         <qualifiedname>vrv::EditorToolkitNeume::ParseSetTextAction</qualifiedname>
         <param>
-          <type>jsonxx::Object</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -930,16 +948,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="90" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="93" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a94f83f980d832c7cca7c9471f67a3079" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a0a98eb085be493bea5f6ed4159e17ead" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitNeume::ParseSetClefAction</definition>
-        <argsstring>(jsonxx::Object param, std::string *elementId, std::string *shape)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string *elementId, std::string *shape)</argsstring>
         <name>ParseSetClefAction</name>
         <qualifiedname>vrv::EditorToolkitNeume::ParseSetClefAction</qualifiedname>
         <param>
-          <type>jsonxx::Object</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -956,16 +974,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="91" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="94" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1ad4b13181dd31a1cea743fae378fd2ff0" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1aa57e787815e4ee93a143db12f222e5f0" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitNeume::ParseSetLiquescentAction</definition>
-        <argsstring>(jsonxx::Object param, std::string *elementId, std::string *shape)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string *elementId, std::string *shape)</argsstring>
         <name>ParseSetLiquescentAction</name>
         <qualifiedname>vrv::EditorToolkitNeume::ParseSetLiquescentAction</qualifiedname>
         <param>
-          <type>jsonxx::Object</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -982,16 +1000,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="92" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="95" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a05783e6cca5582b4d5fe7931a3e6cbcc" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1ab763014bcfade2c546cc56aa68c74a07" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitNeume::ParseSetAquitanianElementAction</definition>
-        <argsstring>(jsonxx::Object param, std::string *elementId, std::string *shape)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string *elementId, std::string *shape)</argsstring>
         <name>ParseSetAquitanianElementAction</name>
         <qualifiedname>vrv::EditorToolkitNeume::ParseSetAquitanianElementAction</qualifiedname>
         <param>
-          <type>jsonxx::Object</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -1008,16 +1026,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="93" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="96" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a0dc0418f8ff7675285b0548e9054d65c" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a2166ba587965a88d14941fe8cea0d632" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitNeume::ParseSplitAction</definition>
-        <argsstring>(jsonxx::Object param, std::string *elementId, int *x)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string *elementId, int *x)</argsstring>
         <name>ParseSplitAction</name>
         <qualifiedname>vrv::EditorToolkitNeume::ParseSplitAction</qualifiedname>
         <param>
-          <type>jsonxx::Object</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -1034,16 +1052,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="94" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="97" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1abaed747521c37f3afa1ff9f3048a3c47" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1afc7efd2dd1488bb6d0bb3c1f7de1f4b0" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitNeume::ParseSplitNeumeAction</definition>
-        <argsstring>(jsonxx::Object param, std::string *elementId, std::string *ncId)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string *elementId, std::string *ncId)</argsstring>
         <name>ParseSplitNeumeAction</name>
         <qualifiedname>vrv::EditorToolkitNeume::ParseSplitNeumeAction</qualifiedname>
         <param>
-          <type>jsonxx::Object</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -1060,16 +1078,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="95" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="98" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1ad398f0b0dbac92b854b2a3e9868fad3d" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a10a34102bf312d3dd9fd8e6a99cd2663" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitNeume::ParseRemoveAction</definition>
-        <argsstring>(jsonxx::Object param, std::string *elementId)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string *elementId)</argsstring>
         <name>ParseRemoveAction</name>
         <qualifiedname>vrv::EditorToolkitNeume::ParseRemoveAction</qualifiedname>
         <param>
-          <type>jsonxx::Object</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -1082,16 +1100,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="96" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="99" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1aee03e232757687740305a7a51bd5a9ad" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a08b42f95a9c5ed2738bed7cda94b73c7" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitNeume::ParseResizeAction</definition>
-        <argsstring>(jsonxx::Object param, std::string *elementId, int *ulx, int *uly, int *lrx, int *lry)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string *elementId, int *ulx, int *uly, int *lrx, int *lry)</argsstring>
         <name>ParseResizeAction</name>
         <qualifiedname>vrv::EditorToolkitNeume::ParseResizeAction</qualifiedname>
         <param>
-          <type>jsonxx::Object</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -1120,16 +1138,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="97" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="100" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a84db23bc31fc036907b4f41e1d536a7e" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1ac90293b3a14fb8d29da54fc2a0fa0929" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitNeume::ParseResizeRotateAction</definition>
-        <argsstring>(jsonxx::Object param, std::string *elementId, int *ulx, int *uly, int *lrx, int *lry, float *rotate)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string *elementId, int *ulx, int *uly, int *lrx, int *lry, float *rotate)</argsstring>
         <name>ParseResizeRotateAction</name>
         <qualifiedname>vrv::EditorToolkitNeume::ParseResizeRotateAction</qualifiedname>
         <param>
-          <type>jsonxx::Object</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -1162,16 +1180,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="98" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="101" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a8912de16f03c4817d414e75f6098542f" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a8cc7455974aa05e1acb71a8ec24f4c90" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitNeume::ParseGroupAction</definition>
-        <argsstring>(jsonxx::Object param, std::string *groupType, std::vector&lt; std::string &gt; *elementIds)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string *groupType, std::vector&lt; std::string &gt; *elementIds)</argsstring>
         <name>ParseGroupAction</name>
         <qualifiedname>vrv::EditorToolkitNeume::ParseGroupAction</qualifiedname>
         <param>
-          <type>jsonxx::Object</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -1188,16 +1206,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="100" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="103" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1ae38043613ee1eae9c1a333fc5c5834b8" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a83e617c867df000d281bbcb5e58bd403" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitNeume::ParseUngroupAction</definition>
-        <argsstring>(jsonxx::Object param, std::string *groupType, std::vector&lt; std::string &gt; *elementIds)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string *groupType, std::vector&lt; std::string &gt; *elementIds)</argsstring>
         <name>ParseUngroupAction</name>
         <qualifiedname>vrv::EditorToolkitNeume::ParseUngroupAction</qualifiedname>
         <param>
-          <type>jsonxx::Object</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -1214,16 +1232,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="101" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="104" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a470f30b5d6fba79e9dbb5b3ff31a1346" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a5db1a7d3387c6d18e9b584b451d09312" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitNeume::ParseChangeGroupAction</definition>
-        <argsstring>(jsonxx::Object param, std::string *elementId, std::string *contour)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string *elementId, std::string *contour)</argsstring>
         <name>ParseChangeGroupAction</name>
         <qualifiedname>vrv::EditorToolkitNeume::ParseChangeGroupAction</qualifiedname>
         <param>
-          <type>jsonxx::Object</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -1240,16 +1258,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="102" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="105" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a8d4dbed36c218f100bb2bdfae2dc1ee7" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a1b760a27fa7789d2505405c33daa3e1e" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitNeume::ParseToggleLigatureAction</definition>
-        <argsstring>(jsonxx::Object param, std::vector&lt; std::string &gt; *elementIds)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::vector&lt; std::string &gt; *elementIds)</argsstring>
         <name>ParseToggleLigatureAction</name>
         <qualifiedname>vrv::EditorToolkitNeume::ParseToggleLigatureAction</qualifiedname>
         <param>
-          <type>jsonxx::Object</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -1262,16 +1280,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="103" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="106" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1ab94479dd084b7e35152683d98475e499" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a92e202ad4153a19361e89e59eb0973c8" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitNeume::ParseToggleNeumeConnectionAction</definition>
-        <argsstring>(jsonxx::Object param, std::vector&lt; std::string &gt; *elementIds)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::vector&lt; std::string &gt; *elementIds)</argsstring>
         <name>ParseToggleNeumeConnectionAction</name>
         <qualifiedname>vrv::EditorToolkitNeume::ParseToggleNeumeConnectionAction</qualifiedname>
         <param>
-          <type>jsonxx::Object</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -1284,16 +1302,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="104" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="107" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a49bb33a9635df23c6cd2327d8d25ec01" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1ad50fe8f022b9cec3937f7905fa15af6f" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitNeume::ParseChangeStaffAction</definition>
-        <argsstring>(jsonxx::Object param, std::string *elementId)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string *elementId)</argsstring>
         <name>ParseChangeStaffAction</name>
         <qualifiedname>vrv::EditorToolkitNeume::ParseChangeStaffAction</qualifiedname>
         <param>
-          <type>jsonxx::Object</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -1306,16 +1324,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="105" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="108" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a75e0993335fb5123f4cb4c8c3d8ec068" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1ac76cbab89055c25c481b4696dcd2af61" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::EditorToolkitNeume::ParseChangeStaffToAction</definition>
-        <argsstring>(jsonxx::Object param, std::string *elementId, std::string *staffId)</argsstring>
+        <argsstring>(const nlohmann::json &amp;param, std::string *elementId, std::string *staffId)</argsstring>
         <name>ParseChangeStaffToAction</name>
         <qualifiedname>vrv::EditorToolkitNeume::ParseChangeStaffToAction</qualifiedname>
         <param>
-          <type>jsonxx::Object</type>
+          <type>const nlohmann::json &amp;</type>
           <declname>param</declname>
         </param>
         <param>
@@ -1332,7 +1350,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="106" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="109" column="10"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="user-defined">
@@ -1358,7 +1376,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="113" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="116" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1aefbcc308a24d1418bdb292f2fdbbe484" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1376,7 +1394,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="114" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="117" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_editor_toolkit_neume_1a3d9c3e60ef3afb34b13c0123dd9d3beb" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1399,7 +1417,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="115" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="118" column="10"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-func">
@@ -2287,14 +2305,15 @@
         <link refid="classvrv_1_1_visibility_drawing_interface"/>
       </node>
     </collaborationgraph>
-    <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="35" column="1" bodyfile="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" bodystart="35" bodyend="117"/>
+    <location file="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" line="35" column="1" bodyfile="/home/runner/work/verovio/verovio/include/vrv/editortoolkit_neume.h" bodystart="35" bodyend="120"/>
     <listofallmembers>
       <member refid="classvrv_1_1_editor_toolkit_neume_1a86198f2ba436635596f18777434cf998" prot="public" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>AddSyl</name></member>
       <member refid="classvrv_1_1_editor_toolkit_neume_1a3d9c3e60ef3afb34b13c0123dd9d3beb" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>AdjustClefLineFromPosition</name></member>
       <member refid="classvrv_1_1_editor_toolkit_neume_1acdaf0c47350d8e452dc052d8c00bf7a0" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>AdjustPitchAfterDrag</name></member>
       <member refid="classvrv_1_1_editor_toolkit_neume_1aefbcc308a24d1418bdb292f2fdbbe484" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>AdjustPitchFromPosition</name></member>
       <member refid="classvrv_1_1_editor_toolkit_1a3c2e1d4a870184f7e541a57ad5f9da26" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>AppendChild</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_neume_1a43ace3311204fc2ae9adc611b103a947" prot="public" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>Chain</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_neume_1a707b5b114d0aecd9496c59405e792239" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ApplyEditorAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_neume_1af4e81856d50f296a881c608e6811b392" prot="public" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>Chain</name></member>
       <member refid="classvrv_1_1_editor_toolkit_neume_1a2392e8f4676d39017db3c9310bea7ba3" prot="public" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ChangeGroup</name></member>
       <member refid="classvrv_1_1_editor_toolkit_neume_1a522a796eb33cb6550d1a208781fe0bb9" prot="public" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ChangeStaff</name></member>
       <member refid="classvrv_1_1_editor_toolkit_neume_1a4ef2845c608063aa95c6b8c2641b741f" prot="public" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ChangeStaffTo</name></member>
@@ -2316,8 +2335,8 @@
       <member refid="classvrv_1_1_editor_toolkit_1adcd6cc1872947c747b51bccf7f78b7cd" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>m_clipboard</name></member>
       <member refid="classvrv_1_1_editor_toolkit_1a28113ce32e849c87316c87b2e9217f37" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>m_cursor</name></member>
       <member refid="classvrv_1_1_editor_toolkit_1a7f13a9e3501c89738646d52704854230" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>m_doc</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_1afda6e14eef758c086da4854d7447203c" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>m_editResponse</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_1afcd4f6c05718558567367e4671edd56c" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>m_editStatus</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_1a5bb5ad0f6372bc49c37576c57d2be387" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>m_editResponse</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_1a7156577233847e1c1bca0f9ac272a2be" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>m_editStatus</name></member>
       <member refid="classvrv_1_1_editor_toolkit_1a23a46e854711b755deffb6856888ec56" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>m_options</name></member>
       <member refid="classvrv_1_1_editor_toolkit_1aa8a38438ff48985252eda98f77094944" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>m_selectionClassId</name></member>
       <member refid="classvrv_1_1_editor_toolkit_1a9d360d8f5073d778ebaf79f3874f3582" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>m_selectionId</name></member>
@@ -2327,33 +2346,33 @@
       <member refid="classvrv_1_1_editor_toolkit_neume_1a7e6468beb76efc0460ee6f2de23494dc" prot="public" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>Merge</name></member>
       <member refid="classvrv_1_1_editor_toolkit_neume_1a06e2228a675d2ff46c60837784083cf9" prot="public" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>MoveOutsideSyllable</name></member>
       <member refid="classvrv_1_1_editor_toolkit_1aea7f982eda641f2d108a51f235509ec1" prot="public" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>OptionsChanged</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_neume_1abb945ed27a7e5f9755873826ae100ca4" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseAddSylAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_neume_1a470f30b5d6fba79e9dbb5b3ff31a1346" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseChangeGroupAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_neume_1a49bb33a9635df23c6cd2327d8d25ec01" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseChangeStaffAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_neume_1a75e0993335fb5123f4cb4c8c3d8ec068" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseChangeStaffToAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_neume_1a0cc9ca57026a756ef1fc521f83db6cdc" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseDisplaceClefAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_neume_1aae7ed26ed5e4663e0828b8d41b2de256" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseDragAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_neume_1a8475a5c547c4c9e35fed19e2dc82bfaf" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseAddSylAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_neume_1a5db1a7d3387c6d18e9b584b451d09312" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseChangeGroupAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_neume_1ad50fe8f022b9cec3937f7905fa15af6f" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseChangeStaffAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_neume_1ac76cbab89055c25c481b4696dcd2af61" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseChangeStaffToAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_neume_1a134516796c5d10b09b1baefa558e248d" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseDisplaceClefAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_neume_1a7cf5516d1db78161495ce23cd2a91c91" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseDragAction</name></member>
       <member refid="classvrv_1_1_editor_toolkit_neume_1a2308ad0010cf842ec7c9e86252f15850" prot="public" virt="virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseEditorAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_neume_1a8912de16f03c4817d414e75f6098542f" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseGroupAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_neume_1a6b6a0867882e6273afbb2ce194849469" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseInsertAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_neume_1a68696cbde94969de3587a08997535051" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseInsertAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_neume_1a8feb9cf29fd94f9bde834f7356a63905" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseInsertToSyllableAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_neume_1a350af142abdb9fb3effedbfe5d9a0fe0" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseMatchHeightAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_neume_1a7a5a0f33afee482d31bc0ec705204533" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseMergeAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_neume_1a3ce74a550bc674ad0af3664f8402dea4" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseMoveOutsideSyllableAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_neume_1ad398f0b0dbac92b854b2a3e9868fad3d" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseRemoveAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_neume_1aee03e232757687740305a7a51bd5a9ad" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseResizeAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_neume_1a84db23bc31fc036907b4f41e1d536a7e" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseResizeRotateAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_neume_1ac6b52c8a69a757f30c5c348484053794" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseSetAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_neume_1a05783e6cca5582b4d5fe7931a3e6cbcc" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseSetAquitanianElementAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_neume_1a94f83f980d832c7cca7c9471f67a3079" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseSetClefAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_neume_1ad4b13181dd31a1cea743fae378fd2ff0" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseSetLiquescentAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_neume_1a169afcaec1864c831df285a39295118a" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseSetTextAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_neume_1a0dc0418f8ff7675285b0548e9054d65c" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseSplitAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_neume_1abaed747521c37f3afa1ff9f3048a3c47" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseSplitNeumeAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_neume_1a8d4dbed36c218f100bb2bdfae2dc1ee7" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseToggleLigatureAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_neume_1ab94479dd084b7e35152683d98475e499" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseToggleNeumeConnectionAction</name></member>
-      <member refid="classvrv_1_1_editor_toolkit_neume_1ae38043613ee1eae9c1a333fc5c5834b8" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseUngroupAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_neume_1a8cc7455974aa05e1acb71a8ec24f4c90" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseGroupAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_neume_1adb379c5d5bde54315141b9539c6d81b5" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseInsertAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_neume_1a3f5ef73a780743cddb5e745e0836eec9" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseInsertAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_neume_1a326941632c230f4cdf3ba161b548bbec" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseInsertToSyllableAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_neume_1a1f85115b3cf745bc9d7bfe2bb331cc58" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseMatchHeightAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_neume_1ae48c223dd033ad164260c5068def287d" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseMergeAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_neume_1a9806d62856d76426e6ed4e1aa67695ce" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseMoveOutsideSyllableAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_neume_1a10a34102bf312d3dd9fd8e6a99cd2663" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseRemoveAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_neume_1a08b42f95a9c5ed2738bed7cda94b73c7" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseResizeAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_neume_1ac90293b3a14fb8d29da54fc2a0fa0929" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseResizeRotateAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_neume_1a1b6fa0f26065fb88d55b963a9df7f79e" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseSetAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_neume_1ab763014bcfade2c546cc56aa68c74a07" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseSetAquitanianElementAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_neume_1a0a98eb085be493bea5f6ed4159e17ead" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseSetClefAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_neume_1aa57e787815e4ee93a143db12f222e5f0" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseSetLiquescentAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_neume_1a0d94c1357f5e5e13b1bf03a743567cb5" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseSetTextAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_neume_1a2166ba587965a88d14941fe8cea0d632" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseSplitAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_neume_1afc7efd2dd1488bb6d0bb3c1f7de1f4b0" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseSplitNeumeAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_neume_1a1b760a27fa7789d2505405c33daa3e1e" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseToggleLigatureAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_neume_1a92e202ad4153a19361e89e59eb0973c8" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseToggleNeumeConnectionAction</name></member>
+      <member refid="classvrv_1_1_editor_toolkit_neume_1a83e617c867df000d281bbcb5e58bd403" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ParseUngroupAction</name></member>
       <member refid="classvrv_1_1_editor_toolkit_1a3b2fc23681facf3a6da569906e91e395" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>PrepareInsertion</name></member>
       <member refid="classvrv_1_1_editor_toolkit_neume_1a8e122365fe556945a2781d7d67555b61" prot="public" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>Remove</name></member>
       <member refid="classvrv_1_1_editor_toolkit_1a7fa65855f8083e0c3b97550f2df8d3f5" prot="protected" virt="non-virtual"><scope>vrv::EditorToolkitNeume</scope><name>ResetSelect</name></member>
