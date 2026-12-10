@@ -163,7 +163,7 @@ var NAVTREEINDEX9 =
 "iogabc_8h_source.html":[2,0,0,0,130],
 "iohumdrum_8h_source.html":[2,0,0,0,131],
 "iomei_8h_source.html":[2,0,0,0,132],
-"iomusxml_8h_source.html":[2,0,0,0,133],
+"iomusxmlinput_8h_source.html":[2,0,0,0,133],
 "iomusxmloutput_8h_source.html":[2,0,0,0,134],
 "iopae_8h_source.html":[2,0,0,0,135],
 "iovolpiano_8h_source.html":[2,0,0,0,136],

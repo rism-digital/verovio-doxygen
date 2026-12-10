@@ -133,7 +133,7 @@ var dir_c4b80f8a98d79512eca1f5c943145ccd =
     [ "iogabc.h", "iogabc_8h_source.html", null ],
     [ "iohumdrum.h", "iohumdrum_8h_source.html", null ],
     [ "iomei.h", "iomei_8h_source.html", null ],
-    [ "iomusxml.h", "iomusxml_8h_source.html", null ],
+    [ "iomusxmlinput.h", "iomusxmlinput_8h_source.html", null ],
     [ "iomusxmloutput.h", "iomusxmloutput_8h_source.html", null ],
     [ "iopae.h", "iopae_8h_source.html", null ],
     [ "iovolpiano.h", "iovolpiano_8h_source.html", null ],
