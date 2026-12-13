@@ -18,6 +18,7 @@ var classvrv_1_1_score_def =
     [ "ReplaceDrawingValues", "classvrv_1_1_score_def.html#a640f59bc9fbb1e396e04bcba141767b0", null ],
     [ "ReplaceDrawingValues", "classvrv_1_1_score_def.html#abb8ff0e1365fc22be7b06d0ec1277d0c", null ],
     [ "Reset", "classvrv_1_1_score_def.html#a4a424b883a7d1a5c6de2baf2b9557852", null ],
+    [ "ResetCachedLayout", "classvrv_1_1_score_def.html#a9e62036dbb16e290fd726991c210cad4", null ],
     [ "ResetFromDrawingValues", "classvrv_1_1_score_def.html#a48b0a905d78958321c6b45d4365b2130", null ],
     [ "SetRedrawFlags", "classvrv_1_1_score_def.html#a3fd0342289c22892afde358bf48e4738", null ],
     [ "UpdateKeySig", "classvrv_1_1_score_def.html#ab4c1682800e8a866712b69deb6a0a6f3", null ],

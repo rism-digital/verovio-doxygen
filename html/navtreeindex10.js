@@ -1,5 +1,13 @@
 var NAVTREEINDEX10 =
 {
+"restore_8h_source.html":[2,0,0,0,210],
+"runningelement_8h_source.html":[2,0,0,0,211],
+"runtimeclock_8h_source.html":[2,0,0,0,212],
+"savefunctor_8h_source.html":[2,0,0,0,213],
+"sb_8h_source.html":[2,0,0,0,214],
+"score_8h_source.html":[2,0,0,0,215],
+"scoredef_8h_source.html":[2,0,0,0,216],
+"scoredefinterface_8h_source.html":[2,0,0,0,217],
 "scoreorpartelement_8h_source.html":[2,0,0,0,218],
 "scoringupfunctor_8h_source.html":[2,0,0,0,219],
 "section_8h_source.html":[2,0,0,0,220],

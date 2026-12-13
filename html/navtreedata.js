@@ -51,12 +51,12 @@ var NAVTREEINDEX =
 "classvrv_1_1_device_context.html#add3f8f7311be33418da67be3ff905847",
 "classvrv_1_1_find_all_referring_objects_functor.html",
 "classvrv_1_1_layer_def.html#aa9cb25251f86a26f94502cc13fceb9c4",
-"classvrv_1_1_nc.html#a0e876488ecf5a622bb71a09eba15d0a4",
-"classvrv_1_1_pages.html#a51f82d6c1aa03f5ce8427ff81921c06b",
-"classvrv_1_1_score_def_optimize_functor.html",
-"classvrv_1_1_system_aligner.html#af23ac88b55c4dfcd4e7d038e1eef6196",
-"classvrv_1_1_view.html#a721ff64f1ce15ac64a4e0b78308e84bd",
-"scoreorpartelement_8h_source.html"
+"classvrv_1_1_music_xml_output.html",
+"classvrv_1_1_page_range.html#ad2e25c7d9b188200da71ce669cd76271",
+"classvrv_1_1_score_def_interface.html#a18894cce558b97f738253e4dd05cf3c2",
+"classvrv_1_1_system_aligner.html#ab6b0e36e540076316ca9c3e242a400a7",
+"classvrv_1_1_verse.html#a5022420900bb50d029ad1226325b42aa",
+"restore_8h_source.html"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

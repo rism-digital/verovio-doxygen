@@ -1400,9 +1400,14 @@
     <member refid="classvrv_1_1_cache_horizontal_layout_functor_1a86288e857c81de6dec5e195e52d00185" kind="function"><name>VisitArpeg</name></member>
     <member refid="classvrv_1_1_cache_horizontal_layout_functor_1aae5c328bd53b880a558f2b234833f641" kind="function"><name>VisitLayerElement</name></member>
     <member refid="classvrv_1_1_cache_horizontal_layout_functor_1aeca8d382bd27905236e8e33acc5516c8" kind="function"><name>VisitMeasure</name></member>
+    <member refid="classvrv_1_1_cache_horizontal_layout_functor_1adbc27c118e54661ac2ecaeb8e6ea0a00" kind="function"><name>VisitScoreDef</name></member>
+    <member refid="classvrv_1_1_cache_horizontal_layout_functor_1af4c4ce2b73c1c5745b388189713c2e49" kind="function"><name>VisitSystem</name></member>
+    <member refid="classvrv_1_1_cache_horizontal_layout_functor_1ad5185c23e1c5ec86c50957661aefe02d" kind="function"><name>VisitTempo</name></member>
     <member refid="classvrv_1_1_cache_horizontal_layout_functor_1ad4d0bf1b0c968bada1c001365277e97c" kind="variable"><name>m_restore</name></member>
+    <member refid="classvrv_1_1_cache_horizontal_layout_functor_1a54275df683a4882c7d6fc50d34c53042" kind="variable"><name>m_mismatch</name></member>
     <member refid="classvrv_1_1_cache_horizontal_layout_functor_1ad0de491c6634730e0b0524bcfc77c585" kind="function"><name>ImplementsEndInterface</name></member>
     <member refid="classvrv_1_1_cache_horizontal_layout_functor_1afc4c69069e448b60e8f4dda250929ce8" kind="function"><name>SetRestore</name></member>
+    <member refid="classvrv_1_1_cache_horizontal_layout_functor_1affd16c25018badeb936c32245b700c53" kind="function"><name>HasMismatch</name></member>
   </compound>
   <compound refid="classvrv_1_1_caesura" kind="class"><name>vrv::Caesura</name>
     <member refid="classvrv_1_1_caesura_1a8b10229de00b2804b0eb17d06e98a08e" kind="function"><name>Caesura</name></member>
@@ -5723,7 +5728,7 @@
     <member refid="classvrv_1_1_layer_element_1af14973423c50d4a301799acafee56877" kind="function"><name>SetDrawingXRel</name></member>
     <member refid="classvrv_1_1_layer_element_1a4e488b36c98c828a39acab21f28cb5c9" kind="function"><name>GetDrawingYRel</name></member>
     <member refid="classvrv_1_1_layer_element_1adb18b12c6bfd3cc96d9b310a89b9e9bf" kind="function"><name>SetDrawingYRel</name></member>
-    <member refid="classvrv_1_1_layer_element_1ae54a583a40a40b0074ded9ec1a508bc2" kind="function"><name>CacheLayout</name></member>
+    <member refid="classvrv_1_1_layer_element_1a26c1cf5ce3ed1b7daf200d15b2621413" kind="function"><name>CacheLayout</name></member>
     <member refid="classvrv_1_1_layer_element_1ab4382fa3fc3919d6083a73b37218b6f9" kind="function"><name>ResetCachedLayout</name></member>
     <member refid="classvrv_1_1_layer_element_1adc54f22a36ce0cc382b3f918da0dbb86" kind="function"><name>GetAlignment</name></member>
     <member refid="classvrv_1_1_layer_element_1a89425ca5d01a8969a78df0467f001365" kind="function"><name>GetAlignment</name></member>
@@ -5964,6 +5969,8 @@
     <member refid="classvrv_1_1_measure_1a1824e60c99ec4a759b89cd4b14b6278a" kind="variable"><name>m_drawingFacsX2</name></member>
     <member refid="classvrv_1_1_measure_1a0e9b8f947c5c738f51e30de4d7bf94bf" kind="variable"><name>m_cachedOverflow</name></member>
     <member refid="classvrv_1_1_measure_1a26a94118f64e123ae7d15800b0b128bf" kind="variable"><name>m_cachedWidth</name></member>
+    <member refid="classvrv_1_1_measure_1a8e4a0b10cdbe0b8c1ad584a32c96b91e" kind="variable"><name>m_cachedLabelsWidth</name></member>
+    <member refid="classvrv_1_1_measure_1ac1f4cb3792712203a286f31d72ec1457" kind="variable"><name>m_cachedAbbrLabelsWidth</name></member>
     <member refid="classvrv_1_1_measure_1af78ac7ac33707d073e4355dea1a6097f" kind="variable"><name>m_leftBarLine</name></member>
     <member refid="classvrv_1_1_measure_1a9abdf3a7e0d0df57dfab42e661d89fa2" kind="variable"><name>m_rightBarLine</name></member>
     <member refid="classvrv_1_1_measure_1acf355c81495b01be09494c549195abac" kind="function"><name>Measure</name></member>
@@ -6040,6 +6047,7 @@
     <member refid="classvrv_1_1_measure_1a680391bcbb2cbc1cc3859a22194133e5" kind="variable"><name>m_timestampAligner</name></member>
     <member refid="classvrv_1_1_measure_1a0f66f8a9a11ea45c967fbb796b21d91f" kind="variable"><name>m_drawingXRel</name></member>
     <member refid="classvrv_1_1_measure_1a665f3d9783f81d741ffa3a140bd61485" kind="variable"><name>m_cachedXRel</name></member>
+    <member refid="classvrv_1_1_measure_1a0e20d77a46c6a0c5078cd78cdc4ee811" kind="variable"><name>m_cachedAlignmentXRels</name></member>
     <member refid="classvrv_1_1_measure_1a7eabd2bb00b0175b22842640bdec7cc1" kind="variable"><name>m_measureType</name></member>
     <member refid="classvrv_1_1_measure_1ac1821124d6c31003911336680a8b6fa7" kind="variable"><name>m_index</name></member>
     <member refid="classvrv_1_1_measure_1ac1f791c8055a37be1f1e5cbc1f32bd4f" kind="variable"><name>m_drawingScoreDef</name></member>
@@ -6070,6 +6078,8 @@
     <member refid="classvrv_1_1_measure_1aaea9b1238acf043b2ea503ce946080a3" kind="function"><name>GetWidth</name></member>
     <member refid="classvrv_1_1_measure_1a5402e44aa3fde09beb9251c738a0ae8c" kind="function"><name>GetInnerWidth</name></member>
     <member refid="classvrv_1_1_measure_1a0fefb48a87e3b9ccd5b5f2539cdebee1" kind="function"><name>GetInnerCenterX</name></member>
+    <member refid="classvrv_1_1_measure_1a9bdd2b1e07f4e134963e26fd68347e16" kind="function"><name>CacheSystemLabelsWidths</name></member>
+    <member refid="classvrv_1_1_measure_1a1ef7655383df58644b33abe014efcc6f" kind="function"><name>CacheAlignmentXRels</name></member>
     <member refid="classvrv_1_1_measure_1a97daa859320700155a05dc52c400e007" kind="function"><name>GetDrawingOverflow</name></member>
     <member refid="classvrv_1_1_measure_1a48fc03935905d04e3280bf3bf9812dda" kind="function"><name>GetSectionRestartShift</name></member>
     <member refid="classvrv_1_1_measure_1a16ef77bd775a07e41ea73c73a650ba57" kind="function"><name>GetFirstStaffGrpStaves</name></member>
@@ -8241,7 +8251,7 @@
     <member refid="classvrv_1_1_page_1ae7950a0ffa59d290d0ab6a168ae01f80" kind="function"><name>DeprecateLayout</name></member>
     <member refid="classvrv_1_1_page_1a0c2dafbc00b0f3185a4ee416f019498f" kind="function"><name>LayOutTranscription</name></member>
     <member refid="classvrv_1_1_page_1a81afdc28b7093b3c034b30b9d2177d7a" kind="function"><name>LayOutHorizontally</name></member>
-    <member refid="classvrv_1_1_page_1a4a63bb8ba121e2eb732648fb22795664" kind="function"><name>LayOutHorizontallyWithCache</name></member>
+    <member refid="classvrv_1_1_page_1a4a95076e89c53a7c2c735065dc4c2e7a" kind="function"><name>LayOutHorizontallyWithCache</name></member>
     <member refid="classvrv_1_1_page_1a01e27bb8082d59453406dd7848a8d1b2" kind="function"><name>JustifyHorizontally</name></member>
     <member refid="classvrv_1_1_page_1ab16b3f4c2bcc87738e77032c393d638d" kind="function"><name>LayOutVertically</name></member>
     <member refid="classvrv_1_1_page_1a677cbec6a571326d624fe812a0c432fa" kind="function"><name>JustifyVertically</name></member>
@@ -9238,6 +9248,8 @@
     <member refid="classvrv_1_1_score_def_1a3d31e8b536fe875333510f1061d041dc" kind="function"><name>GetDrawingLabelsWidth</name></member>
     <member refid="classvrv_1_1_score_def_1ae400d4b7d90ed2a72418517976c8a952" kind="function"><name>SetDrawingLabelsWidth</name></member>
     <member refid="classvrv_1_1_score_def_1a5c80fb6ac88e6c281f5e6403a6e74a00" kind="function"><name>ResetDrawingLabelsWidth</name></member>
+    <member refid="classvrv_1_1_score_def_1a5e8b87ae0def2346a76c96a6cf34f127" kind="function"><name>CacheLayout</name></member>
+    <member refid="classvrv_1_1_score_def_1a9e62036dbb16e290fd726991c210cad4" kind="function"><name>ResetCachedLayout</name></member>
     <member refid="classvrv_1_1_score_def_1aa1009f6ee335a5f56b65b64508e49826" kind="function"><name>GetPgFoot</name></member>
     <member refid="classvrv_1_1_score_def_1a0f2c0e86e6ad8a112e863c70d98a7e08" kind="function"><name>GetPgFoot</name></member>
     <member refid="classvrv_1_1_score_def_1ae15e72e794b4e70febeaa86021a419ad" kind="function"><name>GetPgHead</name></member>
@@ -9254,6 +9266,7 @@
     <member refid="classvrv_1_1_score_def_1af51ff1e8fe16c96cdbf75c2c091282e8" kind="variable"><name>m_insertScoreDef</name></member>
     <member refid="classvrv_1_1_score_def_1ac0ea174bd473162a9fcbe68c1a420092" kind="variable"><name>m_drawLabels</name></member>
     <member refid="classvrv_1_1_score_def_1a84f2f55ea03c20bf83d4f315e859b5e3" kind="variable"><name>m_drawingLabelsWidth</name></member>
+    <member refid="classvrv_1_1_score_def_1aa831c825e233b722c0689b2dabaea22a" kind="variable"><name>m_cachedLabelsWidth</name></member>
     <member refid="classvrv_1_1_score_def_1ae0d8b19d8d5193af210853867dff52be" kind="variable"><name>m_customTuning</name></member>
     <member refid="classvrv_1_1_score_def_1ac4149e6904af420a7a2198ac937d1e34" kind="function"><name>CloneReset</name></member>
     <member refid="classvrv_1_1_score_def_1aab715718f3ded112af05499bad59eeca" kind="function"><name>IsSupportedChild</name></member>
@@ -10480,11 +10493,14 @@
     <member refid="classvrv_1_1_tempo_1aafe64751f904f59835b2466df01be387" kind="function"><name>GetDrawingXRelativeToStaff</name></member>
     <member refid="classvrv_1_1_tempo_1a200ef31f40382170d1a3677a4e433f0a" kind="function"><name>SetDrawingXRelative</name></member>
     <member refid="classvrv_1_1_tempo_1a5023d11bb17f205cc194f2bb0414d2a1" kind="function"><name>ResetDrawingXRelative</name></member>
+    <member refid="classvrv_1_1_tempo_1aac183105dadce089ca65a862faf702cf" kind="function"><name>CacheLayout</name></member>
+    <member refid="classvrv_1_1_tempo_1a69713686ab3481f7c9b8cab3d9e2bb97" kind="function"><name>ResetCachedLayout</name></member>
     <member refid="classvrv_1_1_tempo_1ac60cbd7cf8378a737d2126cae007ea32" kind="function"><name>Accept</name></member>
     <member refid="classvrv_1_1_tempo_1a28479fbc914c35fded62316c007d56f0" kind="function"><name>Accept</name></member>
     <member refid="classvrv_1_1_tempo_1a2f256590754b6b742f047dd8b82c9e47" kind="function"><name>AcceptEnd</name></member>
     <member refid="classvrv_1_1_tempo_1ab5c4c6c724007f38279561db35dbc251" kind="function"><name>AcceptEnd</name></member>
     <member refid="classvrv_1_1_tempo_1a08eb9bc992e69f8f7b3c76a65ad39324" kind="variable"><name>m_drawingXRels</name></member>
+    <member refid="classvrv_1_1_tempo_1aad14f50d0479834bb391be30359bef11" kind="variable"><name>m_cachedXRels</name></member>
     <member refid="classvrv_1_1_tempo_1a3f4b92531fce8f7797c069d9a88ffedb" kind="function"><name>IsSupportedChild</name></member>
     <member refid="classvrv_1_1_tempo_1a5c23ed4022b962566560259c7b833377" kind="function"><name>IsExtenderElement</name></member>
     <member refid="classvrv_1_1_tempo_1a52289284c470cd4ea69da888004ee896" kind="function"><name>CalcTempo</name></member>
@@ -11011,6 +11027,10 @@
     <member refid="classvrv_1_1_tuning_1adec0afe66fbcc6fdb9d5cc0054b1e052" kind="function"><name>CalcPitchPos</name></member>
   </compound>
   <compound refid="classvrv_1_1_tuplet" kind="class"><name>vrv::Tuplet</name>
+    <member refid="classvrv_1_1_tuplet_1a1ecac4e10fd456bff482b2b0164c9c22" kind="variable"><name>m_cachedBracketPos</name></member>
+    <member refid="classvrv_1_1_tuplet_1abc8fef41bab469e9385347fd4de5c657" kind="variable"><name>m_cachedNumPos</name></member>
+    <member refid="classvrv_1_1_tuplet_1aadab50b033af9254ba922f21525bdc2e" kind="variable"><name>m_cachedBracketAlignedBeam</name></member>
+    <member refid="classvrv_1_1_tuplet_1a53e2df33d47a8e769e4d369415026289" kind="variable"><name>m_cachedNumAlignedBeam</name></member>
     <member refid="classvrv_1_1_tuplet_1a7e4042b932922d853616c367f899cb7b" kind="function"><name>Tuplet</name></member>
     <member refid="classvrv_1_1_tuplet_1a94b7e5adabfb88c71039658b174eabf8" kind="function"><name>~Tuplet</name></member>
     <member refid="classvrv_1_1_tuplet_1aa4e2c60b352e9707474d375aa0b822d9" kind="function"><name>Clone</name></member>
@@ -11026,6 +11046,8 @@
     <member refid="classvrv_1_1_tuplet_1ac17a98c1f7849fdbfd9805880d6c0d76" kind="function"><name>SetDrawingBracketPos</name></member>
     <member refid="classvrv_1_1_tuplet_1a1a282489f33013ca547cc18c4a615e41" kind="function"><name>GetDrawingNumPos</name></member>
     <member refid="classvrv_1_1_tuplet_1aa9b75651f1068a0d5672790b8c15b127" kind="function"><name>SetDrawingNumPos</name></member>
+    <member refid="classvrv_1_1_tuplet_1a4ca114fc0d0859946f340b099d2c8c48" kind="function"><name>CacheLayout</name></member>
+    <member refid="classvrv_1_1_tuplet_1ab07b67ee582b2631fb11c4e4b7b15e8e" kind="function"><name>ResetCachedLayout</name></member>
     <member refid="classvrv_1_1_tuplet_1a56e9078885966f84298b75303b93db09" kind="function"><name>GetBracketAlignedBeam</name></member>
     <member refid="classvrv_1_1_tuplet_1ae0449f6af184230bf7e9ef8e35bdc9ae" kind="function"><name>GetBracketAlignedBeam</name></member>
     <member refid="classvrv_1_1_tuplet_1addcb699687b8cce875586420b9e8efd4" kind="function"><name>SetBracketAlignedBeam</name></member>
@@ -11056,6 +11078,8 @@
     <member refid="classvrv_1_1_tuplet_1a4fc681cc5988aac3eb351d356b2b2fe4" kind="function"><name>FilterList</name></member>
   </compound>
   <compound refid="classvrv_1_1_tuplet_bracket" kind="class"><name>vrv::TupletBracket</name>
+    <member refid="classvrv_1_1_tuplet_bracket_1ab99b5dc03f346d597c99967466cc9e04" kind="variable"><name>m_cachedXRelLeft</name></member>
+    <member refid="classvrv_1_1_tuplet_bracket_1a4f57dc79a81328d18f10db26ae948946" kind="variable"><name>m_cachedXRelRight</name></member>
     <member refid="classvrv_1_1_tuplet_bracket_1a8b718156e8aea42097a7bc4caf47b055" kind="function"><name>TupletBracket</name></member>
     <member refid="classvrv_1_1_tuplet_bracket_1a651293a322a5c5fcef24d3c1f2e305ac" kind="function"><name>~TupletBracket</name></member>
     <member refid="classvrv_1_1_tuplet_bracket_1a82b5940e92da188eaa80c7c25f785716" kind="function"><name>Reset</name></member>
@@ -11069,6 +11093,8 @@
     <member refid="classvrv_1_1_tuplet_bracket_1a41cd9df5d6eb5cfed62d36f5c6999582" kind="function"><name>SetDrawingYRelLeft</name></member>
     <member refid="classvrv_1_1_tuplet_bracket_1aba76ae70cd5021365a61a0d53dfd86cd" kind="function"><name>GetDrawingYRelRight</name></member>
     <member refid="classvrv_1_1_tuplet_bracket_1ae9b48f1a64581f7092fbf494a55c312e" kind="function"><name>SetDrawingYRelRight</name></member>
+    <member refid="classvrv_1_1_tuplet_bracket_1aa23499f425f7161a4be436f0a27f6d72" kind="function"><name>CacheLayout</name></member>
+    <member refid="classvrv_1_1_tuplet_bracket_1a00761c00e116f874f30406cacc05a534" kind="function"><name>ResetCachedLayout</name></member>
     <member refid="classvrv_1_1_tuplet_bracket_1a5220a6551e42ff96e39fdc60458bfe1b" kind="function"><name>GetDrawingXLeft</name></member>
     <member refid="classvrv_1_1_tuplet_bracket_1a94f45edda53fbdeb00224dc96fc7be3a" kind="function"><name>GetDrawingXRight</name></member>
     <member refid="classvrv_1_1_tuplet_bracket_1a3b1f37823f3ec093a50a904dd116538f" kind="function"><name>GetDrawingYLeft</name></member>
@@ -11097,11 +11123,14 @@
     <member refid="classvrv_1_1_tuplet_num_1a6ca237d7ece046a0e8d2029f873d7842" kind="function"><name>GetAlignedBracket</name></member>
     <member refid="classvrv_1_1_tuplet_num_1a44ed17791de36dc5fdcab413865f09a3" kind="function"><name>GetAlignedBracket</name></member>
     <member refid="classvrv_1_1_tuplet_num_1a82c70ac2d18c8a56976342e7c8dcd0be" kind="function"><name>SetAlignedBracket</name></member>
+    <member refid="classvrv_1_1_tuplet_num_1a98a3d3e00434e759741d3d260e97f015" kind="function"><name>CacheLayout</name></member>
+    <member refid="classvrv_1_1_tuplet_num_1a8c0147b39cbf34a0bcec2442f41ed302" kind="function"><name>ResetCachedLayout</name></member>
     <member refid="classvrv_1_1_tuplet_num_1ac00ff3b54aca6367960fac25fe3e47af" kind="function"><name>Accept</name></member>
     <member refid="classvrv_1_1_tuplet_num_1a2918482cbf926ac5514bec64712cdf1a" kind="function"><name>Accept</name></member>
     <member refid="classvrv_1_1_tuplet_num_1a017cd7309576dcc6d17376062de4d948" kind="function"><name>AcceptEnd</name></member>
     <member refid="classvrv_1_1_tuplet_num_1a6ef0ef97218ff9bc897fcdbf2d131e41" kind="function"><name>AcceptEnd</name></member>
     <member refid="classvrv_1_1_tuplet_num_1a2566dd3ea375f794b0e2140aeb48eebd" kind="variable"><name>m_alignedBracket</name></member>
+    <member refid="classvrv_1_1_tuplet_num_1a382a18e23af14679ea1ffcc90baf3f9a" kind="variable"><name>m_cachedAlignedBracket</name></member>
   </compound>
   <compound refid="classvrv_1_1_turn" kind="class"><name>vrv::Turn</name>
     <member refid="classvrv_1_1_turn_1a3ac89933a5a6030b9b6066b3688b432c" kind="function"><name>Turn</name></member>

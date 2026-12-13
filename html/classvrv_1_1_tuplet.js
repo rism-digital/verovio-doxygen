@@ -10,5 +10,6 @@ var classvrv_1_1_tuplet =
     [ "GetMelodicDirection", "classvrv_1_1_tuplet.html#aaaa1b75edb1da95f21d2e5bc0d31bbc1", null ],
     [ "HasValidTupletNumPosition", "classvrv_1_1_tuplet.html#adf5b38ca4020b4eeb68c8abfbb68cb52", null ],
     [ "IsSupportedChild", "classvrv_1_1_tuplet.html#abf532531c654468cdea005bbf3f2e7bd", null ],
-    [ "Reset", "classvrv_1_1_tuplet.html#aad4c98481dc0f4dc718b9f5ed7bd4b99", null ]
+    [ "Reset", "classvrv_1_1_tuplet.html#aad4c98481dc0f4dc718b9f5ed7bd4b99", null ],
+    [ "ResetCachedLayout", "classvrv_1_1_tuplet.html#ab07b67ee582b2631fb11c4e4b7b15e8e", null ]
 ];

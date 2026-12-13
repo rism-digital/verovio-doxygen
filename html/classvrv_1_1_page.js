@@ -9,7 +9,7 @@ var classvrv_1_1_page =
     [ "JustifyVertically", "classvrv_1_1_page.html#a677cbec6a571326d624fe812a0c432fa", null ],
     [ "LayOut", "classvrv_1_1_page.html#a006e4902c1b476ded557eb86c86242a1", null ],
     [ "LayOutHorizontally", "classvrv_1_1_page.html#a81afdc28b7093b3c034b30b9d2177d7a", null ],
-    [ "LayOutHorizontallyWithCache", "classvrv_1_1_page.html#a4a63bb8ba121e2eb732648fb22795664", null ],
+    [ "LayOutHorizontallyWithCache", "classvrv_1_1_page.html#a4a95076e89c53a7c2c735065dc4c2e7a", null ],
     [ "LayOutPitchPos", "classvrv_1_1_page.html#a801f4b7752db01eb9201e355fe4aa000", null ],
     [ "LayOutTranscription", "classvrv_1_1_page.html#a0c2dafbc00b0f3185a4ee416f019498f", null ],
     [ "LayOutVertically", "classvrv_1_1_page.html#ab16b3f4c2bcc87738e77032c393d638d", null ],

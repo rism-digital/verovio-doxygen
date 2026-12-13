@@ -144,7 +144,12 @@ int&#160;</td><td class="memItemRight" valign="bottom"><b>GetDrawingXRelativeToS
 void&#160;</td><td class="memItemRight" valign="bottom"><b>SetDrawingXRelative</b> (int staffN, int drawingX)</td></tr>
 <tr class="memitem:a5023d11bb17f205cc194f2bb0414d2a1" id="r_a5023d11bb17f205cc194f2bb0414d2a1"><td class="memItemLeft" align="right" valign="top"><a id="a5023d11bb17f205cc194f2bb0414d2a1" name="a5023d11bb17f205cc194f2bb0414d2a1"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>ResetDrawingXRelative</b> ()</td></tr>
-<tr id="pub-methods-3" class="groupHeader"><td colspan="2"><div class="groupHeader"></div></td></tr>
+<tr id="pub-methods-3" class="groupHeader"><td colspan="2"><div class="groupHeader">Save, restore, or clear the cached layout</div></td></tr>
+<tr class="memitem:aac183105dadce089ca65a862faf702cf" id="r_aac183105dadce089ca65a862faf702cf"><td class="memItemLeft" align="right" valign="top"><a id="aac183105dadce089ca65a862faf702cf" name="aac183105dadce089ca65a862faf702cf"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>CacheLayout</b> (bool restore=false)</td></tr>
+<tr class="memitem:a69713686ab3481f7c9b8cab3d9e2bb97" id="r_a69713686ab3481f7c9b8cab3d9e2bb97"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a69713686ab3481f7c9b8cab3d9e2bb97">ResetCachedLayout</a> () override</td></tr>
+<tr class="memdesc:a69713686ab3481f7c9b8cab3d9e2bb97"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clear the layout cache of this object.  <br /></td></tr>
+<tr id="pub-methods-4" class="groupHeader"><td colspan="2"><div class="groupHeader"></div></td></tr>
 <tr class="memitem:ac60cbd7cf8378a737d2126cae007ea32" id="r_ac60cbd7cf8378a737d2126cae007ea32"><td class="memItemLeft" align="right" valign="top">FunctorCode&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac60cbd7cf8378a737d2126cae007ea32">Accept</a> (<a class="el" href="classvrv_1_1_functor.html">Functor</a> &amp;functor) override</td></tr>
 <tr class="memdesc:ac60cbd7cf8378a737d2126cae007ea32"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="classvrv_1_1_interface.html" title="This is a base class for regrouping MEI att classes.">Interface</a> for class functor visitation.  <br /></td></tr>
 <tr class="memitem:a28479fbc914c35fded62316c007d56f0" id="r_a28479fbc914c35fded62316c007d56f0"><td class="memItemLeft" align="right" valign="top">FunctorCode&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a28479fbc914c35fded62316c007d56f0">Accept</a> (<a class="el" href="classvrv_1_1_const_functor.html">ConstFunctor</a> &amp;functor) const override</td></tr>
@@ -564,8 +569,6 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>LogDebugTree</b> (int
 <tr class="memitem:ae79b9324168608f36cb71c8ca4174220 inherit pub_methods_classvrv_1_1_bounding_box" id="r_ae79b9324168608f36cb71c8ca4174220"><td class="memItemLeft" align="right" valign="top">
 virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>ResetBoundingBox</b> ()</td></tr>
 <tr class="memdesc:ae79b9324168608f36cb71c8ca4174220 inherit pub_methods_classvrv_1_1_bounding_box"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reset the bounding box values. <br /></td></tr>
-<tr class="memitem:a0cc7ab61a187c93dcf3359bbd567c409 inherit pub_methods_classvrv_1_1_bounding_box" id="r_a0cc7ab61a187c93dcf3359bbd567c409"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classvrv_1_1_bounding_box.html#a0cc7ab61a187c93dcf3359bbd567c409">ResetCachedLayout</a> ()</td></tr>
-<tr class="memdesc:a0cc7ab61a187c93dcf3359bbd567c409 inherit pub_methods_classvrv_1_1_bounding_box"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clear the layout cache of this object.  <br /></td></tr>
 <tr class="memitem:a52ac837dc797c5f292c98ddb3f43a098 inherit pub_methods_classvrv_1_1_bounding_box" id="r_a52ac837dc797c5f292c98ddb3f43a098"><td class="memItemLeft" align="right" valign="top">
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>Encloses</b> (const <a class="el" href="classvrv_1_1_point.html">Point</a> point) const</td></tr>
 <tr class="memdesc:a52ac837dc797c5f292c98ddb3f43a098 inherit pub_methods_classvrv_1_1_bounding_box"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return true if the bounding box encloses the point. <br /></td></tr>
@@ -1364,6 +1367,35 @@ std::string&#160;</td><td class="memItemRight" valign="bottom"><b>m_startID</b><
 <p>The method is virtual, so <em>always</em> call the parent in the method overriding it. </p>
 
 <p>Reimplemented from <a class="el" href="classvrv_1_1_control_element.html#ada5a97dab22c9ea6f7eff3dbfc4cd7ea">vrv::ControlElement</a>.</p>
+
+</div>
+</div>
+<a id="a69713686ab3481f7c9b8cab3d9e2bb97" name="a69713686ab3481f7c9b8cab3d9e2bb97"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a69713686ab3481f7c9b8cab3d9e2bb97">&#9670;&#160;</a></span>ResetCachedLayout()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void vrv::Tempo::ResetCachedLayout </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Clear the layout cache of this object. </p>
+
+<p>Reimplemented from <a class="el" href="classvrv_1_1_bounding_box.html#a0cc7ab61a187c93dcf3359bbd567c409">vrv::BoundingBox</a>.</p>
 
 </div>
 </div>

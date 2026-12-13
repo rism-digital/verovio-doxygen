@@ -171,6 +171,10 @@ int&#160;</td><td class="memItemRight" valign="bottom"><b>GetInnerWidth</b> () c
 <tr class="memitem:a0fefb48a87e3b9ccd5b5f2539cdebee1" id="r_a0fefb48a87e3b9ccd5b5f2539cdebee1"><td class="memItemLeft" align="right" valign="top"><a id="a0fefb48a87e3b9ccd5b5f2539cdebee1" name="a0fefb48a87e3b9ccd5b5f2539cdebee1"></a>
 int&#160;</td><td class="memItemRight" valign="bottom"><b>GetInnerCenterX</b> () const</td></tr>
 <tr class="memdesc:a0fefb48a87e3b9ccd5b5f2539cdebee1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the center x of the inner of the measure. <br /></td></tr>
+<tr class="memitem:a9bdd2b1e07f4e134963e26fd68347e16" id="r_a9bdd2b1e07f4e134963e26fd68347e16"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9bdd2b1e07f4e134963e26fd68347e16">CacheSystemLabelsWidths</a> (<a class="el" href="classvrv_1_1_system.html">System</a> *system, bool restore=false)</td></tr>
+<tr class="memdesc:a9bdd2b1e07f4e134963e26fd68347e16"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cache or restore the labels widths of the system the measure is the first of.  <br /></td></tr>
+<tr class="memitem:a1ef7655383df58644b33abe014efcc6f" id="r_a1ef7655383df58644b33abe014efcc6f"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1ef7655383df58644b33abe014efcc6f">CacheAlignmentXRels</a> (bool restore=false)</td></tr>
+<tr class="memdesc:a1ef7655383df58644b33abe014efcc6f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cache or restore the positions of the alignments of the measure.  <br /></td></tr>
 <tr class="memitem:a97daa859320700155a05dc52c400e007" id="r_a97daa859320700155a05dc52c400e007"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a97daa859320700155a05dc52c400e007">GetDrawingOverflow</a> ()</td></tr>
 <tr class="memdesc:a97daa859320700155a05dc52c400e007"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the right overflow of the control events in the measure.  <br /></td></tr>
 <tr class="memitem:a48fc03935905d04e3280bf3bf9812dda" id="r_a48fc03935905d04e3280bf3bf9812dda"><td class="memItemLeft" align="right" valign="top"><a id="a48fc03935905d04e3280bf3bf9812dda" name="a48fc03935905d04e3280bf3bf9812dda"></a>
@@ -905,11 +909,19 @@ Protected Attributes</h2></td></tr>
 <tr class="memitem:a665f3d9783f81d741ffa3a140bd61485" id="r_a665f3d9783f81d741ffa3a140bd61485"><td class="memItemLeft" align="right" valign="top"><a id="a665f3d9783f81d741ffa3a140bd61485" name="a665f3d9783f81d741ffa3a140bd61485"></a>
 int&#160;</td><td class="memItemRight" valign="bottom"><b>m_cachedXRel</b></td></tr>
 <tr class="memdesc:a665f3d9783f81d741ffa3a140bd61485"><td class="mdescLeft">&#160;</td><td class="mdescRight">The cached value for m_drawingXRel for caching horizontal layout. <br /></td></tr>
+<tr class="memitem:a0e20d77a46c6a0c5078cd78cdc4ee811" id="r_a0e20d77a46c6a0c5078cd78cdc4ee811"><td class="memItemLeft" align="right" valign="top"><a id="a0e20d77a46c6a0c5078cd78cdc4ee811" name="a0e20d77a46c6a0c5078cd78cdc4ee811"></a>
+std::vector&lt; int &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_cachedAlignmentXRels</b></td></tr>
+<tr class="memdesc:a0e20d77a46c6a0c5078cd78cdc4ee811"><td class="mdescLeft">&#160;</td><td class="mdescRight">The cached positions of the alignments (and of their grace alignments) in order. <br /></td></tr>
 <tr id="pro-attribs-0" class="groupHeader"><td colspan="2"><div class="groupHeader">Cached values of overflow and width for caching the horizontal layout</div></td></tr>
 <tr class="memitem:a0e9b8f947c5c738f51e30de4d7bf94bf" id="r_a0e9b8f947c5c738f51e30de4d7bf94bf"><td class="memItemLeft" align="right" valign="top"><a id="a0e9b8f947c5c738f51e30de4d7bf94bf" name="a0e9b8f947c5c738f51e30de4d7bf94bf"></a>
 int&#160;</td><td class="memItemRight" valign="bottom"><b>m_cachedOverflow</b></td></tr>
 <tr class="memitem:a26a94118f64e123ae7d15800b0b128bf" id="r_a26a94118f64e123ae7d15800b0b128bf"><td class="memItemLeft" align="right" valign="top"><a id="a26a94118f64e123ae7d15800b0b128bf" name="a26a94118f64e123ae7d15800b0b128bf"></a>
 int&#160;</td><td class="memItemRight" valign="bottom"><b>m_cachedWidth</b></td></tr>
+<tr id="pro-attribs-1" class="groupHeader"><td colspan="2"><div class="groupHeader">Cached labels widths of the system for caching the horizontal layout</div></td></tr>
+<tr class="memitem:a8e4a0b10cdbe0b8c1ad584a32c96b91e" id="r_a8e4a0b10cdbe0b8c1ad584a32c96b91e"><td class="memItemLeft" align="right" valign="top"><a id="a8e4a0b10cdbe0b8c1ad584a32c96b91e" name="a8e4a0b10cdbe0b8c1ad584a32c96b91e"></a>
+int&#160;</td><td class="memItemRight" valign="bottom"><b>m_cachedLabelsWidth</b></td></tr>
+<tr class="memitem:ac1f4cb3792712203a286f31d72ec1457" id="r_ac1f4cb3792712203a286f31d72ec1457"><td class="memItemLeft" align="right" valign="top"><a id="ac1f4cb3792712203a286f31d72ec1457" name="ac1f4cb3792712203a286f31d72ec1457"></a>
+int&#160;</td><td class="memItemRight" valign="bottom"><b>m_cachedAbbrLabelsWidth</b></td></tr>
 <tr class="inherit_header pro_attribs_classvrv_1_1_bounding_box"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pro_attribs_classvrv_1_1_bounding_box')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Protected Attributes inherited from <a class="el" href="classvrv_1_1_bounding_box.html">vrv::BoundingBox</a></td></tr>
 <tr class="memitem:a4961ebaf8f99abe31ee894345cd84a16 inherit pro_attribs_classvrv_1_1_bounding_box" id="r_a4961ebaf8f99abe31ee894345cd84a16"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classvrv_1_1_bounding_box.html#a4961ebaf8f99abe31ee894345cd84a16">m_cachedDrawingX</a></td></tr>
 <tr class="memdesc:a4961ebaf8f99abe31ee894345cd84a16 inherit pro_attribs_classvrv_1_1_bounding_box"><td class="mdescLeft">&#160;</td><td class="mdescRight">The cached version of the drawingX and drawingY values.  <br /></td></tr>
@@ -1144,6 +1156,50 @@ static int&#160;</td><td class="memItemRight" valign="bottom"><b>RectBottomOverl
 <p>Additional check when adding a child. </p>
 
 <p>Reimplemented from <a class="el" href="classvrv_1_1_object.html#a4a7dac5e21e6c8d7bf7810bfa1655644">vrv::Object</a>.</p>
+
+</div>
+</div>
+<a id="a1ef7655383df58644b33abe014efcc6f" name="a1ef7655383df58644b33abe014efcc6f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1ef7655383df58644b33abe014efcc6f">&#9670;&#160;</a></span>CacheAlignmentXRels()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool vrv::Measure::CacheAlignmentXRels </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>restore</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Cache or restore the positions of the alignments of the measure. </p>
+<p>Return false if they cannot be restored because the alignments are not the same. </p>
+
+</div>
+</div>
+<a id="a9bdd2b1e07f4e134963e26fd68347e16" name="a9bdd2b1e07f4e134963e26fd68347e16"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9bdd2b1e07f4e134963e26fd68347e16">&#9670;&#160;</a></span>CacheSystemLabelsWidths()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void vrv::Measure::CacheSystemLabelsWidths </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classvrv_1_1_system.html">System</a> *</td>          <td class="paramname"><span class="paramname"><em>system</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>restore</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Cache or restore the labels widths of the system the measure is the first of. </p>
+<p>They are kept on the measure because the system is created again for each layout. </p>
 
 </div>
 </div>
