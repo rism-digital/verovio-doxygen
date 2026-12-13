@@ -2068,7 +2068,7 @@
 <codeline lineno="723"><highlight class="normal"><sp/><sp/><sp/><sp/>m_doc-&gt;SetType(Raw);</highlight></codeline>
 <codeline lineno="724"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>The<sp/>mdiv</highlight><highlight class="normal"></highlight></codeline>
 <codeline lineno="725"><highlight class="normal"><sp/><sp/><sp/><sp/>Mdiv<sp/>*mdiv<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>Mdiv();</highlight></codeline>
-<codeline lineno="726"><highlight class="normal"><sp/><sp/><sp/><sp/>mdiv-&gt;m_visibility<sp/>=<sp/>Visible;</highlight></codeline>
+<codeline lineno="726"><highlight class="normal"><sp/><sp/><sp/><sp/>mdiv-&gt;SetVisibility(Visible);</highlight></codeline>
 <codeline lineno="727"><highlight class="normal"><sp/><sp/><sp/><sp/>m_doc-&gt;AddChild(mdiv);</highlight></codeline>
 <codeline lineno="728"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>The<sp/>score</highlight><highlight class="normal"></highlight></codeline>
 <codeline lineno="729"><highlight class="normal"><sp/><sp/><sp/><sp/>Score<sp/>*score<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>Score();</highlight></codeline>
@@ -2361,7 +2361,7 @@
 <codeline lineno="1016"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(it<sp/>=<sp/>staff.begin();<sp/>it<sp/>&lt;<sp/>staff.end();<sp/>++it)<sp/>{</highlight></codeline>
 <codeline lineno="1017"><highlight class="normal"></highlight></codeline>
 <codeline lineno="1018"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>m_staff<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>Staff(1);</highlight></codeline>
-<codeline lineno="1019"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>m_measure<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>Measure(</highlight><highlight class="keyword">true</highlight><highlight class="normal">,<sp/>measure_count);</highlight></codeline>
+<codeline lineno="1019"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>m_measure<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>Measure(MEASURED,<sp/>measure_count);</highlight></codeline>
 <codeline lineno="1020"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>m_layer<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>Layer();</highlight></codeline>
 <codeline lineno="1021"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>m_layer-&gt;SetN(1);</highlight></codeline>
 <codeline lineno="1022"><highlight class="normal"></highlight></codeline>
@@ -3087,7 +3087,7 @@
 <codeline lineno="1755"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>key-&gt;SetSig({<sp/>alt_nr,<sp/>alterationType<sp/>});</highlight></codeline>
 <codeline lineno="1756"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
 <codeline lineno="1757"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(cancel)<sp/>{</highlight></codeline>
-<codeline lineno="1758"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>key-&gt;SetSigShowchange(BOOLEAN_true);</highlight></codeline>
+<codeline lineno="1758"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>key-&gt;SetCancelaccid(CANCELACCID_before);</highlight></codeline>
 <codeline lineno="1759"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
 <codeline lineno="1760"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
 <codeline lineno="1761"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/>{</highlight></codeline>
@@ -3465,7 +3465,7 @@
 <codeline lineno="2135"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>PAEInput::addLayerElement(LayerElement<sp/>*element)</highlight></codeline>
 <codeline lineno="2136"><highlight class="normal">{</highlight></codeline>
 <codeline lineno="2137"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(m_nested_objects.size()<sp/>&gt;<sp/>0)<sp/>{</highlight></codeline>
-<codeline lineno="2138"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(!m_nested_objects.back()-&gt;IsSupportedChild(element))<sp/>{</highlight></codeline>
+<codeline lineno="2138"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(!m_nested_objects.back()-&gt;IsSupportedChild(element-&gt;GetClassId()))<sp/>{</highlight></codeline>
 <codeline lineno="2139"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">delete</highlight><highlight class="normal"><sp/>element;</highlight></codeline>
 <codeline lineno="2140"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>element<sp/>=<sp/>NULL;</highlight></codeline>
 <codeline lineno="2141"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
