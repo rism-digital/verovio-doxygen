@@ -1,5 +1,6 @@
 var NAVTREEINDEX10 =
 {
+"scoreorpartelement_8h_source.html":[2,0,0,0,218],
 "scoringupfunctor_8h_source.html":[2,0,0,0,219],
 "section_8h_source.html":[2,0,0,0,220],
 "setscoredeffunctor_8h_source.html":[2,0,0,0,221],

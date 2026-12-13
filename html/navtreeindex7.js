@@ -1,5 +1,6 @@
 var NAVTREEINDEX7 =
 {
+"classvrv_1_1_score_def_optimize_functor.html":[1,0,1,402],
 "classvrv_1_1_score_def_optimize_functor.html#a6781d82c5f9be22a3f2cc3c078017bc8":[1,0,1,402,0],
 "classvrv_1_1_score_def_set_current_functor.html":[1,0,1,401],
 "classvrv_1_1_score_def_set_current_functor.html#a8b72c1f11fb3c26d5f856419c22cf49b":[1,0,1,401,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX7 =
 "classvrv_1_1_system_aligner.html#ab6b0e36e540076316ca9c3e242a400a7":[1,0,1,460,8],
 "classvrv_1_1_system_aligner.html#ac94f769510d0d5fa8b6228f13fc5cc58":[1,0,1,460,7],
 "classvrv_1_1_system_aligner.html#acb530599a3c9d0ba25439d795b3764ce":[1,0,1,460,3],
-"classvrv_1_1_system_aligner.html#ad0e06e496695311765d23f27e0f69131":[1,0,1,460,15],
-"classvrv_1_1_system_aligner.html#af23ac88b55c4dfcd4e7d038e1eef6196":[1,0,1,460,4]
+"classvrv_1_1_system_aligner.html#ad0e06e496695311765d23f27e0f69131":[1,0,1,460,15]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX2 =
 {
+"classvrv_1_1_device_context.html#add3f8f7311be33418da67be3ff905847":[1,0,1,128,4],
 "classvrv_1_1_device_context.html#afd76f01c9742de3d4a0446f905b1003b":[1,0,1,128,7],
 "classvrv_1_1_diatonic_sort.html":[1,0,1,306],
 "classvrv_1_1_dir.html":[1,0,1,135],
@@ -248,6 +249,5 @@ var NAVTREEINDEX2 =
 "classvrv_1_1_find_all_const_by_comparison_functor.html":[1,0,1,189],
 "classvrv_1_1_find_all_const_by_comparison_functor.html#adcee6716fdf1c6b09f97e2ec24e2cb25":[1,0,1,189,0],
 "classvrv_1_1_find_all_referenced_objects_functor.html":[1,0,1,196],
-"classvrv_1_1_find_all_referenced_objects_functor.html#a567784b7a92bb6d41608a86db9033def":[1,0,1,196,0],
-"classvrv_1_1_find_all_referring_objects_functor.html":[1,0,1,197]
+"classvrv_1_1_find_all_referenced_objects_functor.html#a567784b7a92bb6d41608a86db9033def":[1,0,1,196,0]
 };
