@@ -152,6 +152,7 @@ var classvrv_1_1_object =
     [ "IsReferenceObject", "classvrv_1_1_object.html#ad507cfd401ea330cca65a4891b90da80", null ],
     [ "IsRunningElement", "classvrv_1_1_object.html#a5b19179d87ef32147c3d513fa735c07f", null ],
     [ "IsScoreDefElement", "classvrv_1_1_object.html#a774acf3d4a93bd2e94451eeb1b883273", null ],
+    [ "IsScoreOrPartElement", "classvrv_1_1_object.html#a9565179fdb27eb1cc34a4416b613cf41", null ],
     [ "IsSupportedChild", "classvrv_1_1_object.html#a20139d6b0a596877d4819989e2553797", null ],
     [ "IsSystemElement", "classvrv_1_1_object.html#a334a7956ff32ade0704f4afdd74f37a6", null ],
     [ "IsTextElement", "classvrv_1_1_object.html#a958bf53eb4117b0438aa5ddb9264c1c8", null ],
@@ -185,5 +186,6 @@ var classvrv_1_1_object =
     [ "SortChildren", "classvrv_1_1_object.html#aa8caf0942b1ff1c02f6f8e879397ca21", null ],
     [ "StableSort", "classvrv_1_1_object.html#ac97807a0dabfdf0d1d483f7f3e9427f9", null ],
     [ "SwapID", "classvrv_1_1_object.html#a3c91cd86fa79d2b64ae677f2b2a64e9d", null ],
+    [ "SwapWith", "classvrv_1_1_object.html#aa95ccb7c37643258c833c0da8a41c89a", null ],
     [ "m_unsupported", "classvrv_1_1_object.html#a74ae0995caefb72a71445ba43fce0652", null ]
 ];
