@@ -1,20 +1,10 @@
 var classvrv_1_1_f_trem =
 [
-    [ "FTrem", "classvrv_1_1_f_trem.html#a2e94b52906ab3fbb73cf1a6199e6211d", null ],
-    [ "~FTrem", "classvrv_1_1_f_trem.html#a9d63ea01c6f5b613c608424b9d68ccad", null ],
-    [ "Accept", "classvrv_1_1_f_trem.html#aa75cfd1bd779730114f2fdc1a2715860", null ],
     [ "Accept", "classvrv_1_1_f_trem.html#adebfbfc1775f5fd0802dbabcec0db348", null ],
-    [ "AcceptEnd", "classvrv_1_1_f_trem.html#afb55b3839e8b5dbf7c9fc658b62c654f", null ],
-    [ "AcceptEnd", "classvrv_1_1_f_trem.html#a9947ec9defad39fdc0f20ba3bdc53b38", null ],
-    [ "Clone", "classvrv_1_1_f_trem.html#a7056acec088c63ea655f91e440c7ed18", null ],
+    [ "Clone", "classvrv_1_1_f_trem.html#a291b166c2758a92a682edf71f9d65b4d", null ],
     [ "FilterList", "classvrv_1_1_f_trem.html#abbe78501ed51f8dab707a01de18d4f0f", null ],
-    [ "GetAdditionalBeamCount", "classvrv_1_1_f_trem.html#a270a3423f2b04333eb277f23fec99046", null ],
-    [ "GetBeamDrawingInterface", "classvrv_1_1_f_trem.html#ac44e5eb1879a78d13820177149682da0", null ],
-    [ "GetBeamDrawingInterface", "classvrv_1_1_f_trem.html#a91ffc3abac21dff662a99434eaa8264d", null ],
-    [ "GetClassName", "classvrv_1_1_f_trem.html#a6acfbd5f9e4ae5b3e15a86b541c4e3e8", null ],
-    [ "GetElementCoords", "classvrv_1_1_f_trem.html#abe34526b692174e71058933cbd6a13f7", null ],
-    [ "GetFloatingBeamCount", "classvrv_1_1_f_trem.html#acd5a1a4e0505f99639607998d30ed30d", null ],
+    [ "GetAdditionalBeamCount", "classvrv_1_1_f_trem.html#a03ec01e6c59dbf4ee2481c7d310d2a33", null ],
+    [ "GetFloatingBeamCount", "classvrv_1_1_f_trem.html#a86301ee414e541919a44763f7b7232f4", null ],
     [ "IsSupportedChild", "classvrv_1_1_f_trem.html#a13c67f9454e012ac9cd9c3ecc63c3c8d", null ],
-    [ "Reset", "classvrv_1_1_f_trem.html#a1c3715067dc8befc17b4172c76d3d3dc", null ],
-    [ "m_beamSegment", "classvrv_1_1_f_trem.html#a2d92c62158abae23f39aa4656b20a509", null ]
+    [ "Reset", "classvrv_1_1_f_trem.html#a1c3715067dc8befc17b4172c76d3d3dc", null ]
 ];

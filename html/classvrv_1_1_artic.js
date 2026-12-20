@@ -1,28 +1,13 @@
 var classvrv_1_1_artic =
 [
-    [ "Artic", "classvrv_1_1_artic.html#aaa00075555eb6279bf17ef2bfa967f98", null ],
-    [ "~Artic", "classvrv_1_1_artic.html#a3c96bf603ee31f3ea031f4a8a2ac0584", null ],
-    [ "Accept", "classvrv_1_1_artic.html#abd948ab81a3171d16814864d7abf0994", null ],
     [ "Accept", "classvrv_1_1_artic.html#a7fffbc2490595b2a1a5954ee9df0d17c", null ],
-    [ "AcceptEnd", "classvrv_1_1_artic.html#a35b8544d49c6c40041c92e1e6852ae33", null ],
-    [ "AcceptEnd", "classvrv_1_1_artic.html#ab77bf2dbcb30b5bac5fcd2feab7c13a5", null ],
-    [ "AddSlurPositioner", "classvrv_1_1_artic.html#a898c16e5f1bb2d34999f2cf2344167ea", null ],
     [ "AlwaysAbove", "classvrv_1_1_artic.html#abf36f6c00ec9ce1ecac1374327ef94a4", null ],
-    [ "Clone", "classvrv_1_1_artic.html#a7bc5e4dd59701e7d8c3ea8fb24a3ceb4", null ],
-    [ "GetAllArtics", "classvrv_1_1_artic.html#aeb46e15699edb5d500c44a77ae5d06e5", null ],
-    [ "GetArticFirst", "classvrv_1_1_artic.html#aebafe014185c3b1357258d06f358a172", null ],
+    [ "Clone", "classvrv_1_1_artic.html#a2921f4f2019f4e71df52407cd282496c", null ],
     [ "GetArticGlyph", "classvrv_1_1_artic.html#ab9ba4a1a9d3d415a89932337486776e2", null ],
-    [ "GetClassName", "classvrv_1_1_artic.html#a0fe5df1b0413217ee7d62f2072e2c564", null ],
     [ "GetDrawingPlace", "classvrv_1_1_artic.html#a318062fc0b6c2ffbb2986c3f1d90c26a", null ],
-    [ "GetEnclosingGlyphs", "classvrv_1_1_artic.html#a73e669c5cc97e083ab85e4f973edb14e", null ],
-    [ "GetOffsetInterface", "classvrv_1_1_artic.html#a39f3fc2ad1a71685653941a8e802eaa7", null ],
-    [ "GetOffsetInterface", "classvrv_1_1_artic.html#a8355d4b630b2eb9cd26b586e3fe291af", null ],
+    [ "GetEnclosingGlyphs", "classvrv_1_1_artic.html#ade2336351b362c604ed8559f88248804", null ],
     [ "HasToBeAligned", "classvrv_1_1_artic.html#ad2b79005c4219c56132710a33c63797c", null ],
     [ "IsInsideArtic", "classvrv_1_1_artic.html#ad60930fde904d55bc6b45c022f9a0886", null ],
-    [ "IsOutsideArtic", "classvrv_1_1_artic.html#a71697eeca9129013c0fc4cf92ec7ddf6", null ],
     [ "IsRelativeToStaff", "classvrv_1_1_artic.html#a7d98b5d8964b7b768cc3627b0860c276", null ],
-    [ "Reset", "classvrv_1_1_artic.html#aa81d87ff6bc9f849b4c695340c488ad3", null ],
-    [ "SetDrawingPlace", "classvrv_1_1_artic.html#a323540965f65e837ab258b67ba2efc30", null ],
-    [ "m_endSlurPositioners", "classvrv_1_1_artic.html#a2b72f25fa8bc491faae7a148faa62d94", null ],
-    [ "m_startSlurPositioners", "classvrv_1_1_artic.html#aeb7492d88bdab31de3f09ffb6adbff05", null ]
+    [ "Reset", "classvrv_1_1_artic.html#aa81d87ff6bc9f849b4c695340c488ad3", null ]
 ];

@@ -1,16 +1,19 @@
 var searchData=
 [
-  ['gabcinput_1553',['GABCInput',['../classvrv_1_1_g_a_b_c_input.html',1,'vrv']]],
-  ['generatefeaturesfunctor_1554',['GenerateFeaturesFunctor',['../classvrv_1_1_generate_features_functor.html',1,'vrv']]],
-  ['generatemidifunctor_1555',['GenerateMIDIFunctor',['../classvrv_1_1_generate_m_i_d_i_functor.html',1,'vrv']]],
-  ['generatetimemapfunctor_1556',['GenerateTimemapFunctor',['../classvrv_1_1_generate_timemap_functor.html',1,'vrv']]],
-  ['genericlayerelement_1557',['GenericLayerElement',['../classvrv_1_1_generic_layer_element.html',1,'vrv']]],
-  ['getalignmentleftrightfunctor_1558',['GetAlignmentLeftRightFunctor',['../classvrv_1_1_get_alignment_left_right_functor.html',1,'vrv']]],
-  ['getrelativelayerelementfunctor_1559',['GetRelativeLayerElementFunctor',['../classvrv_1_1_get_relative_layer_element_functor.html',1,'vrv']]],
-  ['gliss_1560',['Gliss',['../classvrv_1_1_gliss.html',1,'vrv']]],
-  ['glyph_1561',['Glyph',['../classvrv_1_1_glyph.html',1,'vrv']]],
-  ['gracealigner_1562',['GraceAligner',['../classvrv_1_1_grace_aligner.html',1,'vrv']]],
-  ['gracegrp_1563',['GraceGrp',['../classvrv_1_1_grace_grp.html',1,'vrv']]],
-  ['graphic_1564',['Graphic',['../classvrv_1_1_graphic.html',1,'vrv']]],
-  ['grpsym_1565',['GrpSym',['../classvrv_1_1_grp_sym.html',1,'vrv']]]
+  ['gabcinput_0',['GABCInput',['../classvrv_1_1_g_a_b_c_input.html',1,'vrv']]],
+  ['generatefeaturesfunctor_1',['GenerateFeaturesFunctor',['../classvrv_1_1_generate_features_functor.html',1,'vrv']]],
+  ['generatemidifunctor_2',['GenerateMIDIFunctor',['../classvrv_1_1_generate_m_i_d_i_functor.html',1,'vrv']]],
+  ['generatetimemapfunctor_3',['GenerateTimemapFunctor',['../classvrv_1_1_generate_timemap_functor.html',1,'vrv']]],
+  ['genericlayerelement_4',['GenericLayerElement',['../classvrv_1_1_generic_layer_element.html',1,'vrv']]],
+  ['getalignmentleftrightfunctor_5',['GetAlignmentLeftRightFunctor',['../classvrv_1_1_get_alignment_left_right_functor.html',1,'vrv']]],
+  ['getrelativelayerelementfunctor_6',['GetRelativeLayerElementFunctor',['../classvrv_1_1_get_relative_layer_element_functor.html',1,'vrv']]],
+  ['gliss_7',['Gliss',['../classvrv_1_1_gliss.html',1,'vrv']]],
+  ['glyph_8',['Glyph',['../classvrv_1_1_glyph.html',1,'vrv']]],
+  ['glyphanchor_9',['GlyphAnchor',['../structvrv_1_1_font_store_1_1_glyph_anchor.html',1,'vrv::FontStore']]],
+  ['glyphmetrics_10',['GlyphMetrics',['../structvrv_1_1_font_store_1_1_glyph_metrics.html',1,'vrv::FontStore']]],
+  ['glyphplacement_11',['GlyphPlacement',['../structvrv_1_1_font_store_1_1_glyph_placement.html',1,'vrv::FontStore']]],
+  ['gracealigner_12',['GraceAligner',['../classvrv_1_1_grace_aligner.html',1,'vrv']]],
+  ['gracegrp_13',['GraceGrp',['../classvrv_1_1_grace_grp.html',1,'vrv']]],
+  ['graphic_14',['Graphic',['../classvrv_1_1_graphic.html',1,'vrv']]],
+  ['grpsym_15',['GrpSym',['../classvrv_1_1_grp_sym.html',1,'vrv']]]
 ];

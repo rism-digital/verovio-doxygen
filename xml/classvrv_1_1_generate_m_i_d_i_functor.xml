@@ -1,19 +1,20 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.1" xml:lang="en-US">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
   <compounddef id="classvrv_1_1_generate_m_i_d_i_functor" kind="class" language="C++" prot="public">
     <compoundname>vrv::GenerateMIDIFunctor</compoundname>
     <basecompoundref refid="classvrv_1_1_const_functor" prot="public" virt="non-virtual">vrv::ConstFunctor</basecompoundref>
     <includes refid="midifunctor_8h" local="no">midifunctor.h</includes>
-      <sectiondef kind="user-defined">
+    <sectiondef kind="user-defined">
       <header>Constructors, destructors</header>
-      <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1a617e84b45aaba84310de0fbe98685a0a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1aa7811ee6b1ea0536ed3e016209c1f556" prot="public" static="no" const="no" explicit="yes" inline="no" virt="non-virtual">
         <type></type>
         <definition>vrv::GenerateMIDIFunctor::GenerateMIDIFunctor</definition>
-        <argsstring>(smf::MidiFile *midiFile)</argsstring>
+        <argsstring>(MIDIBuilder &amp;midiBuilder)</argsstring>
         <name>GenerateMIDIFunctor</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::GenerateMIDIFunctor</qualifiedname>
         <param>
-          <type>smf::MidiFile *</type>
-          <declname>midiFile</declname>
+          <type><ref refid="classvrv_1_1_m_i_d_i_builder" kindref="compound">MIDIBuilder</ref> &amp;</type>
+          <declname>midiBuilder</declname>
         </param>
         <briefdescription>
         </briefdescription>
@@ -21,43 +22,46 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="355" column="5"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="352" column="14"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1a990baf6a4555d98826e29ff490e05315" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type></type>
         <definition>virtual vrv::GenerateMIDIFunctor::~GenerateMIDIFunctor</definition>
         <argsstring>()=default</argsstring>
         <name>~GenerateMIDIFunctor</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::~GenerateMIDIFunctor</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="356" column="13"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="353" column="13"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
-      <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1acdeddb46c5a3b7549942f5f57de91455" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+    </sectiondef>
+    <sectiondef kind="user-defined">
+      <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1aad43c18455c261618ce331370fd263cd" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>std::set&lt; int &gt;</type>
-        <definition>std::set&lt;int&gt; vrv::GenerateMIDIFunctor::GetTempoEventTicks</definition>
+        <definition>std::set&lt; int &gt; vrv::GenerateMIDIFunctor::GetTempoEventTicks</definition>
         <argsstring>() const</argsstring>
         <name>GetTempoEventTicks</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::GetTempoEventTicks</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="368" column="14" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="368" bodyend="368"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="365" column="14" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="365" bodyend="365"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
+    </sectiondef>
+    <sectiondef kind="user-defined">
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1aea48fa5537739578692cb1cbff0901d7" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::GenerateMIDIFunctor::SetChannel</definition>
         <argsstring>(int channel)</argsstring>
         <name>SetChannel</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::SetChannel</qualifiedname>
         <param>
           <type>int</type>
           <declname>channel</declname>
@@ -68,13 +72,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="375" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="375" bodyend="375"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="372" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="372" bodyend="372"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1ad9a3f41bf1e6a529218e3b1a9a6a457b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::GenerateMIDIFunctor::SetControlEvents</definition>
         <argsstring>(bool controlEvents)</argsstring>
         <name>SetControlEvents</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::SetControlEvents</qualifiedname>
         <param>
           <type>bool</type>
           <declname>controlEvents</declname>
@@ -85,13 +90,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="376" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="376" bodyend="376"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="373" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="373" bodyend="373"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1a7b78bb3b04296eabe0c996fe2cc87f3d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::GenerateMIDIFunctor::SetNoCue</definition>
         <argsstring>(bool noCue)</argsstring>
         <name>SetNoCue</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::SetNoCue</qualifiedname>
         <param>
           <type>bool</type>
           <declname>noCue</declname>
@@ -102,13 +108,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="377" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="377" bodyend="377"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="374" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="374" bodyend="374"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1ac596b3b6165edbf2509f9187c310793d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::GenerateMIDIFunctor::SetCurrentTempo</definition>
         <argsstring>(double tempo)</argsstring>
         <name>SetCurrentTempo</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::SetCurrentTempo</qualifiedname>
         <param>
           <type>double</type>
           <declname>tempo</declname>
@@ -119,13 +126,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="378" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="378" bodyend="378"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="375" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="375" bodyend="375"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1a7043b4083488d75551a7b77ae5f69463" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::GenerateMIDIFunctor::SetDeferredNotes</definition>
         <argsstring>(const std::map&lt; const Note *, double &gt; &amp;deferredNotes)</argsstring>
         <name>SetDeferredNotes</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::SetDeferredNotes</qualifiedname>
         <param>
           <type>const std::map&lt; const <ref refid="classvrv_1_1_note" kindref="compound">Note</ref> *, double &gt; &amp;</type>
           <declname>deferredNotes</declname>
@@ -136,13 +144,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="379" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="379" bodyend="379"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="376" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="376" bodyend="376"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1ad7572d7650ab02386cc9592ac02fb2d5" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::GenerateMIDIFunctor::SetLayerN</definition>
         <argsstring>(int layerN)</argsstring>
         <name>SetLayerN</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::SetLayerN</qualifiedname>
         <param>
           <type>int</type>
           <declname>layerN</declname>
@@ -153,13 +162,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="380" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="380" bodyend="380"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="377" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="377" bodyend="377"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1a68b205341bbc045a6c024ba7b155d1ef" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::GenerateMIDIFunctor::SetOctaves</definition>
         <argsstring>(const std::list&lt; OctaveInfo &gt; &amp;octaves)</argsstring>
         <name>SetOctaves</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::SetOctaves</qualifiedname>
         <param>
           <type>const std::list&lt; <ref refid="structvrv_1_1_octave_info" kindref="compound">OctaveInfo</ref> &gt; &amp;</type>
           <declname>octaves</declname>
@@ -170,13 +180,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="381" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="381" bodyend="381"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="378" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="378" bodyend="378"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1a900912f9ea5bfed0066006eae0928d84" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::GenerateMIDIFunctor::SetStaffN</definition>
         <argsstring>(int staffN)</argsstring>
         <name>SetStaffN</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::SetStaffN</qualifiedname>
         <param>
           <type>int</type>
           <declname>staffN</declname>
@@ -187,13 +198,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="382" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="382" bodyend="382"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="379" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="379" bodyend="379"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1a0dab2fed0ed9583d590e2700a38f2275" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::GenerateMIDIFunctor::SetTempoEventTicks</definition>
         <argsstring>(const std::set&lt; int &gt; &amp;ticks)</argsstring>
         <name>SetTempoEventTicks</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::SetTempoEventTicks</qualifiedname>
         <param>
           <type>const std::set&lt; int &gt; &amp;</type>
           <declname>ticks</declname>
@@ -204,13 +216,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="383" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="383" bodyend="383"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="380" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="380" bodyend="380"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1a714dc56a556ff18e6c02cc9bfbd2a4da" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::GenerateMIDIFunctor::SetTrack</definition>
         <argsstring>(int track)</argsstring>
         <name>SetTrack</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::SetTrack</qualifiedname>
         <param>
           <type>int</type>
           <declname>track</declname>
@@ -221,13 +234,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="384" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="384" bodyend="384"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="381" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="381" bodyend="381"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1a7f2e0703ba37c501295578bef97f1437" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::GenerateMIDIFunctor::SetTransSemi</definition>
         <argsstring>(int transSemi)</argsstring>
         <name>SetTransSemi</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::SetTransSemi</qualifiedname>
         <param>
           <type>int</type>
           <declname>transSemi</declname>
@@ -238,13 +252,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="385" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="385" bodyend="385"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="382" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="382" bodyend="382"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1a4226c11912a2a5bbfbcf7df86aeaed41" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::GenerateMIDIFunctor::SetInstrDef</definition>
         <argsstring>(const InstrDef *instrDef)</argsstring>
         <name>SetInstrDef</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::SetInstrDef</qualifiedname>
         <param>
           <type>const <ref refid="classvrv_1_1_instr_def" kindref="compound">InstrDef</ref> *</type>
           <declname>instrDef</declname>
@@ -255,13 +270,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="386" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="386" bodyend="386"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="383" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="383" bodyend="383"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1a70d586fb14aef14361683ffce1ff8648" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::GenerateMIDIFunctor::SetCustomTuning</definition>
         <argsstring>(CustomTuning *customTuning)</argsstring>
         <name>SetCustomTuning</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::SetCustomTuning</qualifiedname>
         <param>
           <type><ref refid="classvrv_1_1_custom_tuning" kindref="compound">CustomTuning</ref> *</type>
           <declname>customTuning</declname>
@@ -272,15 +288,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="387" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="387" bodyend="387"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="384" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="384" bodyend="384"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
+    </sectiondef>
+    <sectiondef kind="user-defined">
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1a9cfd3b0c985473faa1d979420071ba51" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>FunctorCode</type>
         <definition>FunctorCode vrv::GenerateMIDIFunctor::VisitBeatRpt</definition>
         <argsstring>(const BeatRpt *beatRpt) override</argsstring>
         <name>VisitBeatRpt</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::VisitBeatRpt</qualifiedname>
         <reimplements refid="classvrv_1_1_const_functor_interface_1a5cbb5e17ac9ceb544e3060cd05f261ac">VisitBeatRpt</reimplements>
         <param>
           <type>const <ref refid="classvrv_1_1_beat_rpt" kindref="compound">BeatRpt</ref> *</type>
@@ -292,13 +309,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="394" column="17"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="391" column="17"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1ae0c994cf7bf977bd0fab9005c06deadb" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>FunctorCode</type>
         <definition>FunctorCode vrv::GenerateMIDIFunctor::VisitBTrem</definition>
         <argsstring>(const BTrem *bTrem) override</argsstring>
         <name>VisitBTrem</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::VisitBTrem</qualifiedname>
         <reimplements refid="classvrv_1_1_const_functor_interface_1a120bebbb9caadb709b723998b21a6fa7">VisitBTrem</reimplements>
         <param>
           <type>const <ref refid="classvrv_1_1_b_trem" kindref="compound">BTrem</ref> *</type>
@@ -310,13 +328,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="395" column="17"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="392" column="17"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1a2796790f82a1d7af48dde4cab62554e8" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>FunctorCode</type>
         <definition>FunctorCode vrv::GenerateMIDIFunctor::VisitChord</definition>
         <argsstring>(const Chord *chord) override</argsstring>
         <name>VisitChord</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::VisitChord</qualifiedname>
         <reimplements refid="classvrv_1_1_const_functor_interface_1a9996adc1b14f8459d4d9938839db36fa">VisitChord</reimplements>
         <param>
           <type>const <ref refid="classvrv_1_1_chord" kindref="compound">Chord</ref> *</type>
@@ -328,13 +347,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="396" column="17"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="393" column="17"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1ad7f38c38eab2d5e32a71f38ec65fc2db" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>FunctorCode</type>
         <definition>FunctorCode vrv::GenerateMIDIFunctor::VisitFTrem</definition>
         <argsstring>(const FTrem *fTrem) override</argsstring>
         <name>VisitFTrem</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::VisitFTrem</qualifiedname>
         <reimplements refid="classvrv_1_1_const_functor_interface_1aa759cb0049f658013fb28959fc64487f">VisitFTrem</reimplements>
         <param>
           <type>const <ref refid="classvrv_1_1_f_trem" kindref="compound">FTrem</ref> *</type>
@@ -346,13 +366,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="397" column="17"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="394" column="17"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1acaf7529dbdc1c15ac211fbadabbf593c" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>FunctorCode</type>
         <definition>FunctorCode vrv::GenerateMIDIFunctor::VisitHalfmRpt</definition>
         <argsstring>(const HalfmRpt *halfmRpt) override</argsstring>
         <name>VisitHalfmRpt</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::VisitHalfmRpt</qualifiedname>
         <reimplements refid="classvrv_1_1_const_functor_interface_1a86cfcc0df913d9d494904b67493af0d8">VisitHalfmRpt</reimplements>
         <param>
           <type>const <ref refid="classvrv_1_1_halfm_rpt" kindref="compound">HalfmRpt</ref> *</type>
@@ -364,13 +385,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="398" column="17"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="395" column="17"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1a3a0a534e746d05019adf60936c13f284" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>FunctorCode</type>
         <definition>FunctorCode vrv::GenerateMIDIFunctor::VisitLayer</definition>
         <argsstring>(const Layer *layer) override</argsstring>
         <name>VisitLayer</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::VisitLayer</qualifiedname>
         <reimplements refid="classvrv_1_1_const_functor_interface_1a268ff4222edc04fa36947c3dde571be0">VisitLayer</reimplements>
         <param>
           <type>const <ref refid="classvrv_1_1_layer" kindref="compound">Layer</ref> *</type>
@@ -382,13 +404,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="399" column="17"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="396" column="17"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1acd2adef624da7f3ecd0ce6278a86b695" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>FunctorCode</type>
         <definition>FunctorCode vrv::GenerateMIDIFunctor::VisitLayerEnd</definition>
         <argsstring>(const Layer *layer) override</argsstring>
         <name>VisitLayerEnd</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::VisitLayerEnd</qualifiedname>
         <reimplements refid="classvrv_1_1_const_functor_interface_1a8e0906a84f69313310837d10411c60bc">VisitLayerEnd</reimplements>
         <param>
           <type>const <ref refid="classvrv_1_1_layer" kindref="compound">Layer</ref> *</type>
@@ -400,13 +423,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="400" column="17"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="397" column="17"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1aaa1173247ba47d15ba3f08f1f5024257" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>FunctorCode</type>
         <definition>FunctorCode vrv::GenerateMIDIFunctor::VisitLayerElement</definition>
         <argsstring>(const LayerElement *layerElement) override</argsstring>
         <name>VisitLayerElement</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::VisitLayerElement</qualifiedname>
         <reimplements refid="classvrv_1_1_const_functor_interface_1a6d0bfa9dfbfa28700194b85bf68691ea">VisitLayerElement</reimplements>
         <param>
           <type>const <ref refid="classvrv_1_1_layer_element" kindref="compound">LayerElement</ref> *</type>
@@ -418,13 +442,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="401" column="17"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="398" column="17"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1af9525d0751da871c9542776620ccea3a" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>FunctorCode</type>
         <definition>FunctorCode vrv::GenerateMIDIFunctor::VisitMeasure</definition>
         <argsstring>(const Measure *measure) override</argsstring>
         <name>VisitMeasure</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::VisitMeasure</qualifiedname>
         <reimplements refid="classvrv_1_1_const_functor_interface_1a80ceef66fa08cfa71a1c3aa1a301dc55">VisitMeasure</reimplements>
         <param>
           <type>const <ref refid="classvrv_1_1_measure" kindref="compound">Measure</ref> *</type>
@@ -436,13 +461,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="402" column="17"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="399" column="17"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1ae439b288c10c90bafc3d586b27f0e2f4" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>FunctorCode</type>
         <definition>FunctorCode vrv::GenerateMIDIFunctor::VisitMRpt</definition>
         <argsstring>(const MRpt *mRpt) override</argsstring>
         <name>VisitMRpt</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::VisitMRpt</qualifiedname>
         <reimplements refid="classvrv_1_1_const_functor_interface_1a135e1e5b552c3e04cac9199e5a303049">VisitMRpt</reimplements>
         <param>
           <type>const <ref refid="classvrv_1_1_m_rpt" kindref="compound">MRpt</ref> *</type>
@@ -454,13 +480,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="403" column="17"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="400" column="17"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1a9c343b9921f6c137372a326b82266d49" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>FunctorCode</type>
         <definition>FunctorCode vrv::GenerateMIDIFunctor::VisitNote</definition>
         <argsstring>(const Note *note) override</argsstring>
         <name>VisitNote</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::VisitNote</qualifiedname>
         <reimplements refid="classvrv_1_1_const_functor_interface_1a5ff9fa354f62e1851eac2fa19ee533d0">VisitNote</reimplements>
         <param>
           <type>const <ref refid="classvrv_1_1_note" kindref="compound">Note</ref> *</type>
@@ -472,13 +499,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="404" column="17"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="401" column="17"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1ab53a0e6fcb1270824afec74b7582e289" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>FunctorCode</type>
         <definition>FunctorCode vrv::GenerateMIDIFunctor::VisitPedal</definition>
         <argsstring>(const Pedal *pedal) override</argsstring>
         <name>VisitPedal</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::VisitPedal</qualifiedname>
         <reimplements refid="classvrv_1_1_const_functor_interface_1a841a895c6bd540c58f207373dd25fbdf">VisitPedal</reimplements>
         <param>
           <type>const <ref refid="classvrv_1_1_pedal" kindref="compound">Pedal</ref> *</type>
@@ -490,13 +518,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="405" column="17"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="402" column="17"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1aeecb9a0b6924dfb2e402194a76c79983" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>FunctorCode</type>
         <definition>FunctorCode vrv::GenerateMIDIFunctor::VisitScoreDef</definition>
         <argsstring>(const ScoreDef *scoreDef) override</argsstring>
         <name>VisitScoreDef</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::VisitScoreDef</qualifiedname>
         <reimplements refid="classvrv_1_1_const_functor_interface_1a888f185b391eae0111da5d77f5d1be65">VisitScoreDef</reimplements>
         <param>
           <type>const <ref refid="classvrv_1_1_score_def" kindref="compound">ScoreDef</ref> *</type>
@@ -508,13 +537,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="406" column="17"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="403" column="17"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1ad64e5c7c1d3d5066bc89f7eca273d5ff" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>FunctorCode</type>
         <definition>FunctorCode vrv::GenerateMIDIFunctor::VisitStaff</definition>
         <argsstring>(const Staff *staff) override</argsstring>
         <name>VisitStaff</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::VisitStaff</qualifiedname>
         <reimplements refid="classvrv_1_1_const_functor_interface_1a1fb83c09082644089fc202a930850df5">VisitStaff</reimplements>
         <param>
           <type>const <ref refid="classvrv_1_1_staff" kindref="compound">Staff</ref> *</type>
@@ -526,13 +556,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="407" column="17"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="404" column="17"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1a7fed84392a2f5b5e536eb9e67f88c4db" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>FunctorCode</type>
         <definition>FunctorCode vrv::GenerateMIDIFunctor::VisitStaffDef</definition>
         <argsstring>(const StaffDef *staffDef) override</argsstring>
         <name>VisitStaffDef</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::VisitStaffDef</qualifiedname>
         <reimplements refid="classvrv_1_1_const_functor_interface_1a7afbe756ea0ce51f0b7e837a70adb56b">VisitStaffDef</reimplements>
         <param>
           <type>const <ref refid="classvrv_1_1_staff_def" kindref="compound">StaffDef</ref> *</type>
@@ -544,13 +575,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="408" column="17"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="405" column="17"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1af2a310d5a8b223a14212653e5d743c42" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>FunctorCode</type>
         <definition>FunctorCode vrv::GenerateMIDIFunctor::VisitSyl</definition>
         <argsstring>(const Syl *syl) override</argsstring>
         <name>VisitSyl</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::VisitSyl</qualifiedname>
         <reimplements refid="classvrv_1_1_const_functor_interface_1ac61661cf298337f9f49a445a3899076b">VisitSyl</reimplements>
         <param>
           <type>const <ref refid="classvrv_1_1_syl" kindref="compound">Syl</ref> *</type>
@@ -562,13 +594,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="409" column="17"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="406" column="17"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1a09ba41e2178aadb04767e4d5968f4f48" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>FunctorCode</type>
         <definition>FunctorCode vrv::GenerateMIDIFunctor::VisitVolta</definition>
         <argsstring>(const Volta *volta) override</argsstring>
         <name>VisitVolta</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::VisitVolta</qualifiedname>
         <reimplements refid="classvrv_1_1_const_functor_interface_1a62395b982629968f3640ee0fda1f4d2a">VisitVolta</reimplements>
         <param>
           <type>const <ref refid="classvrv_1_1_volta" kindref="compound">Volta</ref> *</type>
@@ -580,13 +613,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="410" column="17"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="407" column="17"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1ad00be743bbbf6049cda0680970befa50" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>FunctorCode</type>
         <definition>FunctorCode vrv::GenerateMIDIFunctor::VisitRefrain</definition>
         <argsstring>(const Refrain *refrain) override</argsstring>
         <name>VisitRefrain</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::VisitRefrain</qualifiedname>
         <reimplements refid="classvrv_1_1_const_functor_interface_1a8cf3115f3ca211d4c4da714902b994db">VisitRefrain</reimplements>
         <param>
           <type>const <ref refid="classvrv_1_1_refrain" kindref="compound">Refrain</ref> *</type>
@@ -598,13 +632,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="411" column="17"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="408" column="17"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1af25624f2debba6f30fe9e3a5c6b4ae81" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>FunctorCode</type>
         <definition>FunctorCode vrv::GenerateMIDIFunctor::VisitVerse</definition>
         <argsstring>(const Verse *verse) override</argsstring>
         <name>VisitVerse</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::VisitVerse</qualifiedname>
         <reimplements refid="classvrv_1_1_const_functor_interface_1a7b7d126286e24eb2497c1d7a13fa7dba">VisitVerse</reimplements>
         <param>
           <type>const <ref refid="classvrv_1_1_verse" kindref="compound">Verse</ref> *</type>
@@ -616,67 +651,111 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="412" column="17"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="409" column="17"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-attrib">
-      <memberdef kind="variable" id="classvrv_1_1_generate_m_i_d_i_functor_1a59771032e58f4ebf6c64186eaec25b42" prot="private" static="no" mutable="no">
-        <type>smf::MidiFile *</type>
-        <definition>smf::MidiFile* vrv::GenerateMIDIFunctor::m_midiFile</definition>
-        <argsstring></argsstring>
-        <name>m_midiFile</name>
+    </sectiondef>
+    <sectiondef kind="user-defined">
+      <header>Add events to the current track and channel</header>
+      <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1a3198e636021da67790050d943c2ed280" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void vrv::GenerateMIDIFunctor::AddNoteOn</definition>
+        <argsstring>(const Note *note, int tick, int pitch, int velocity)</argsstring>
+        <name>AddNoteOn</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::AddNoteOn</qualifiedname>
+        <param>
+          <type>const <ref refid="classvrv_1_1_note" kindref="compound">Note</ref> *</type>
+          <declname>note</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>tick</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pitch</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>velocity</declname>
+        </param>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="437" column="19" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="437" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="429" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1a44e7b9a2155929d9e4cc12e2e6780a2d" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void vrv::GenerateMIDIFunctor::AddNoteOff</definition>
+        <argsstring>(int tick, int pitch)</argsstring>
+        <name>AddNoteOff</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::AddNoteOff</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>tick</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pitch</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="430" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1abef8096ec6a9f9965655ce1fb3981a4e" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void vrv::GenerateMIDIFunctor::AddControlChange</definition>
+        <argsstring>(int tick, int controller, int value)</argsstring>
+        <name>AddControlChange</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::AddControlChange</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>tick</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>controller</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="431" column="10"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classvrv_1_1_generate_m_i_d_i_functor_1a3e8171fccbccbc37bf482e163b44add0" prot="private" static="no" mutable="no">
+        <type><ref refid="classvrv_1_1_m_i_d_i_builder" kindref="compound">MIDIBuilder</ref> &amp;</type>
+        <definition>MIDIBuilder&amp; vrv::GenerateMIDIFunctor::m_midiBuilder</definition>
+        <argsstring></argsstring>
+        <name>m_midiBuilder</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::m_midiBuilder</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="443" column="17" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="443" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classvrv_1_1_generate_m_i_d_i_functor_1a1f2cab4f3fa078166b2b9e297668dbd9" prot="private" static="no" mutable="no">
         <type>int</type>
         <definition>int vrv::GenerateMIDIFunctor::m_midiTrack</definition>
         <argsstring></argsstring>
         <name>m_midiTrack</name>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="439" column="9" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="439" bodyend="-1"/>
-      </memberdef>
-      <memberdef kind="variable" id="classvrv_1_1_generate_m_i_d_i_functor_1a558bf33246199fd7b9a1ee4021a24231" prot="private" static="no" mutable="no">
-        <type>int</type>
-        <definition>int vrv::GenerateMIDIFunctor::m_midiChannel</definition>
-        <argsstring></argsstring>
-        <name>m_midiChannel</name>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="441" column="9" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="441" bodyend="-1"/>
-      </memberdef>
-      <memberdef kind="variable" id="classvrv_1_1_generate_m_i_d_i_functor_1a33b35df1051c8dc3cdef5239f646bb49" prot="private" static="no" mutable="no">
-        <type>double</type>
-        <definition>double vrv::GenerateMIDIFunctor::m_totalTime</definition>
-        <argsstring></argsstring>
-        <name>m_totalTime</name>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="443" column="12" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="443" bodyend="-1"/>
-      </memberdef>
-      <memberdef kind="variable" id="classvrv_1_1_generate_m_i_d_i_functor_1ad9a547ddb940c24e2d545f4afc707ffe" prot="private" static="no" mutable="no">
-        <type>int</type>
-        <definition>int vrv::GenerateMIDIFunctor::m_staffN</definition>
-        <argsstring></argsstring>
-        <name>m_staffN</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::m_midiTrack</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -685,11 +764,12 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="445" column="9" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="445" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="classvrv_1_1_generate_m_i_d_i_functor_1a9458ccefdcc06e4be5a3f82f7c5fe58d" prot="private" static="no" mutable="no">
+      <memberdef kind="variable" id="classvrv_1_1_generate_m_i_d_i_functor_1a558bf33246199fd7b9a1ee4021a24231" prot="private" static="no" mutable="no">
         <type>int</type>
-        <definition>int vrv::GenerateMIDIFunctor::m_layerN</definition>
+        <definition>int vrv::GenerateMIDIFunctor::m_midiChannel</definition>
         <argsstring></argsstring>
-        <name>m_layerN</name>
+        <name>m_midiChannel</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::m_midiChannel</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -698,24 +778,26 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="447" column="9" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="447" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="classvrv_1_1_generate_m_i_d_i_functor_1ab6c8795b24d1ab0af8148e89a2d8596f" prot="private" static="no" mutable="no">
-        <type>int</type>
-        <definition>int vrv::GenerateMIDIFunctor::m_transSemi</definition>
+      <memberdef kind="variable" id="classvrv_1_1_generate_m_i_d_i_functor_1a33b35df1051c8dc3cdef5239f646bb49" prot="private" static="no" mutable="no">
+        <type>double</type>
+        <definition>double vrv::GenerateMIDIFunctor::m_totalTime</definition>
         <argsstring></argsstring>
-        <name>m_transSemi</name>
+        <name>m_totalTime</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::m_totalTime</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="449" column="9" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="449" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="449" column="12" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="449" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="classvrv_1_1_generate_m_i_d_i_functor_1a3d3a09c007677b0cfb3bfee6b7984bd2" prot="private" static="no" mutable="no">
+      <memberdef kind="variable" id="classvrv_1_1_generate_m_i_d_i_functor_1ad9a547ddb940c24e2d545f4afc707ffe" prot="private" static="no" mutable="no">
         <type>int</type>
-        <definition>int vrv::GenerateMIDIFunctor::m_octaveShift</definition>
+        <definition>int vrv::GenerateMIDIFunctor::m_staffN</definition>
         <argsstring></argsstring>
-        <name>m_octaveShift</name>
+        <name>m_staffN</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::m_staffN</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -724,63 +806,68 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="451" column="9" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="451" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="classvrv_1_1_generate_m_i_d_i_functor_1a46e5863dbea7e9352ffc2cf4b8cefd01" prot="private" static="no" mutable="no">
-        <type>double</type>
-        <definition>double vrv::GenerateMIDIFunctor::m_currentTempo</definition>
+      <memberdef kind="variable" id="classvrv_1_1_generate_m_i_d_i_functor_1a9458ccefdcc06e4be5a3f82f7c5fe58d" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int vrv::GenerateMIDIFunctor::m_layerN</definition>
         <argsstring></argsstring>
-        <name>m_currentTempo</name>
+        <name>m_layerN</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::m_layerN</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="453" column="12" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="453" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="453" column="9" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="453" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classvrv_1_1_generate_m_i_d_i_functor_1ab6c8795b24d1ab0af8148e89a2d8596f" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int vrv::GenerateMIDIFunctor::m_transSemi</definition>
+        <argsstring></argsstring>
+        <name>m_transSemi</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::m_transSemi</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="455" column="9" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="455" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classvrv_1_1_generate_m_i_d_i_functor_1a3d3a09c007677b0cfb3bfee6b7984bd2" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int vrv::GenerateMIDIFunctor::m_octaveShift</definition>
+        <argsstring></argsstring>
+        <name>m_octaveShift</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::m_octaveShift</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="457" column="9" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="457" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classvrv_1_1_generate_m_i_d_i_functor_1a46e5863dbea7e9352ffc2cf4b8cefd01" prot="private" static="no" mutable="no">
+        <type>double</type>
+        <definition>double vrv::GenerateMIDIFunctor::m_currentTempo</definition>
+        <argsstring></argsstring>
+        <name>m_currentTempo</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::m_currentTempo</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="459" column="12" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="459" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classvrv_1_1_generate_m_i_d_i_functor_1a432d9fe6aa188a69941729ce9bdbd22e" prot="private" static="no" mutable="no">
         <type>std::set&lt; int &gt;</type>
         <definition>std::set&lt;int&gt; vrv::GenerateMIDIFunctor::m_tempoEventTicks</definition>
         <argsstring></argsstring>
         <name>m_tempoEventTicks</name>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="456" column="14" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="456" bodyend="-1"/>
-      </memberdef>
-      <memberdef kind="variable" id="classvrv_1_1_generate_m_i_d_i_functor_1a93dafffb08620ea4b470e4238353a6b8" prot="private" static="no" mutable="no">
-        <type>const <ref refid="classvrv_1_1_note" kindref="compound">Note</ref> *</type>
-        <definition>const Note* vrv::GenerateMIDIFunctor::m_lastNote</definition>
-        <argsstring></argsstring>
-        <name>m_lastNote</name>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="458" column="16" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="458" bodyend="-1"/>
-      </memberdef>
-      <memberdef kind="variable" id="classvrv_1_1_generate_m_i_d_i_functor_1a78b8c230a5e252cb0c4f5b03db3f4918" prot="private" static="no" mutable="no">
-        <type>std::map&lt; const <ref refid="classvrv_1_1_note" kindref="compound">Note</ref> *, MIDINoteSequence &gt;</type>
-        <definition>std::map&lt;const Note *, MIDINoteSequence&gt; vrv::GenerateMIDIFunctor::m_expandedNotes</definition>
-        <argsstring></argsstring>
-        <name>m_expandedNotes</name>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="460" column="14" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="460" bodyend="-1"/>
-      </memberdef>
-      <memberdef kind="variable" id="classvrv_1_1_generate_m_i_d_i_functor_1ae548afa6b75b22582ee55bac004921a3" prot="private" static="no" mutable="no">
-        <type>std::map&lt; const <ref refid="classvrv_1_1_note" kindref="compound">Note</ref> *, double &gt;</type>
-        <definition>std::map&lt;const Note *, double&gt; vrv::GenerateMIDIFunctor::m_deferredNotes</definition>
-        <argsstring></argsstring>
-        <name>m_deferredNotes</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::m_tempoEventTicks</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -789,91 +876,140 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="462" column="14" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="462" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="classvrv_1_1_generate_m_i_d_i_functor_1acf58d487bc0498aa8c42e4c6c738f5ea" prot="private" static="no" mutable="no">
-        <type>std::list&lt; <ref refid="structvrv_1_1_octave_info" kindref="compound">OctaveInfo</ref> &gt;</type>
-        <definition>std::list&lt;OctaveInfo&gt; vrv::GenerateMIDIFunctor::m_octaves</definition>
+      <memberdef kind="variable" id="classvrv_1_1_generate_m_i_d_i_functor_1a93dafffb08620ea4b470e4238353a6b8" prot="private" static="no" mutable="no">
+        <type>const <ref refid="classvrv_1_1_note" kindref="compound">Note</ref> *</type>
+        <definition>const Note* vrv::GenerateMIDIFunctor::m_lastNote</definition>
         <argsstring></argsstring>
-        <name>m_octaves</name>
+        <name>m_lastNote</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::m_lastNote</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="464" column="15" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="464" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="464" column="16" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="464" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classvrv_1_1_generate_m_i_d_i_functor_1a78b8c230a5e252cb0c4f5b03db3f4918" prot="private" static="no" mutable="no">
+        <type>std::map&lt; const <ref refid="classvrv_1_1_note" kindref="compound">Note</ref> *, MIDINoteSequence &gt;</type>
+        <definition>std::map&lt;const Note *, MIDINoteSequence&gt; vrv::GenerateMIDIFunctor::m_expandedNotes</definition>
+        <argsstring></argsstring>
+        <name>m_expandedNotes</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::m_expandedNotes</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="466" column="14" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="466" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classvrv_1_1_generate_m_i_d_i_functor_1ae548afa6b75b22582ee55bac004921a3" prot="private" static="no" mutable="no">
+        <type>std::map&lt; const <ref refid="classvrv_1_1_note" kindref="compound">Note</ref> *, double &gt;</type>
+        <definition>std::map&lt;const Note *, double&gt; vrv::GenerateMIDIFunctor::m_deferredNotes</definition>
+        <argsstring></argsstring>
+        <name>m_deferredNotes</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::m_deferredNotes</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="468" column="14" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="468" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classvrv_1_1_generate_m_i_d_i_functor_1acf58d487bc0498aa8c42e4c6c738f5ea" prot="private" static="no" mutable="no">
+        <type>std::list&lt; <ref refid="structvrv_1_1_octave_info" kindref="compound">OctaveInfo</ref> &gt;</type>
+        <definition>std::list&lt;OctaveInfo&gt; vrv::GenerateMIDIFunctor::m_octaves</definition>
+        <argsstring></argsstring>
+        <name>m_octaves</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::m_octaves</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="470" column="15" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="470" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classvrv_1_1_generate_m_i_d_i_functor_1ab7323da33e32e7db0fa2ccd498d59f7f" prot="private" static="no" mutable="no">
         <type>bool</type>
         <definition>bool vrv::GenerateMIDIFunctor::m_noCue</definition>
         <argsstring></argsstring>
         <name>m_noCue</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::m_noCue</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="466" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="466" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="472" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="472" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classvrv_1_1_generate_m_i_d_i_functor_1ac697758889ce3dfe3d021b14a4acf0de" prot="private" static="no" mutable="no">
         <type>std::vector&lt; <ref refid="structvrv_1_1_m_i_d_i_held_note" kindref="compound">MIDIHeldNote</ref> &gt;</type>
         <definition>std::vector&lt;MIDIHeldNote&gt; vrv::GenerateMIDIFunctor::m_heldNotes</definition>
         <argsstring></argsstring>
         <name>m_heldNotes</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::m_heldNotes</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="468" column="17" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="468" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="474" column="17" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="474" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classvrv_1_1_generate_m_i_d_i_functor_1aeb427279457a947113473511f1132fef" prot="private" static="no" mutable="no">
         <type>bool</type>
         <definition>bool vrv::GenerateMIDIFunctor::m_controlEvents</definition>
         <argsstring></argsstring>
         <name>m_controlEvents</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::m_controlEvents</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="470" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="470" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="476" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="476" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classvrv_1_1_generate_m_i_d_i_functor_1aa6dcb60db84e13f02f5bfe42ebfe44b4" prot="private" static="no" mutable="no">
         <type>const <ref refid="classvrv_1_1_instr_def" kindref="compound">InstrDef</ref> *</type>
         <definition>const InstrDef* vrv::GenerateMIDIFunctor::m_instrDef</definition>
         <argsstring></argsstring>
         <name>m_instrDef</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::m_instrDef</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="472" column="20" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="472" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="478" column="20" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="478" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classvrv_1_1_generate_m_i_d_i_functor_1a939fdfef920189db16483577adb28f5b" prot="private" static="no" mutable="no">
         <type><ref refid="classvrv_1_1_custom_tuning" kindref="compound">CustomTuning</ref> *</type>
         <definition>CustomTuning* vrv::GenerateMIDIFunctor::m_customTuning</definition>
         <argsstring></argsstring>
         <name>m_customTuning</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::m_customTuning</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="474" column="18" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="474" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="480" column="18" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="480" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1a45df2245c7a83928c30cc3b11727e89c" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="virtual">
         <type>bool</type>
         <definition>bool vrv::GenerateMIDIFunctor::ImplementsEndInterface</definition>
         <argsstring>() const override</argsstring>
         <name>ImplementsEndInterface</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::ImplementsEndInterface</qualifiedname>
         <reimplements refid="classvrv_1_1_functor_base_1a0cc9af470047efc125f52ebab16adcac">ImplementsEndInterface</reimplements>
         <briefdescription>
 <para>Return true if the functor implements the end interface. </para>
@@ -882,15 +1018,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="362" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="362" bodyend="362"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="359" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="359" bodyend="359"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-func">
+    </sectiondef>
+    <sectiondef kind="private-func">
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1aec1f724f12d2f1f1371d810bd4922189" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::GenerateMIDIFunctor::DeferMIDINote</definition>
         <argsstring>(const Note *refNote, double shift, bool includeChordSiblings)</argsstring>
         <name>DeferMIDINote</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::DeferMIDINote</qualifiedname>
         <param>
           <type>const <ref refid="classvrv_1_1_note" kindref="compound">Note</ref> *</type>
           <declname>refNote</declname>
@@ -910,13 +1047,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="421" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="418" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1a84d160b8f6a677f7c0a63739daa9a2c5" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::GenerateMIDIFunctor::HandleOctave</definition>
         <argsstring>(const LayerElement *layerElement)</argsstring>
         <name>HandleOctave</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::HandleOctave</qualifiedname>
         <param>
           <type>const <ref refid="classvrv_1_1_layer_element" kindref="compound">LayerElement</ref> *</type>
           <declname>layerElement</declname>
@@ -928,13 +1066,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="426" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="423" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_generate_m_i_d_i_functor_1af770723188bc8aefa181a77af8447964" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>int</type>
         <definition>int vrv::GenerateMIDIFunctor::GetMIDIPitch</definition>
         <argsstring>(const Note *note)</argsstring>
         <name>GetMIDIPitch</name>
+        <qualifiedname>vrv::GenerateMIDIFunctor::GetMIDIPitch</qualifiedname>
         <param>
           <type>const <ref refid="classvrv_1_1_note" kindref="compound">Note</ref> *</type>
           <declname>note</declname>
@@ -946,19 +1085,15 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="431" column="9"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="437" column="9"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
-<para>This class performs the export to a MidiFile. </para>
+<para>This class turns notation and playback timing into events for <ref refid="classvrv_1_1_m_i_d_i_builder" kindref="compound">MIDIBuilder</ref>. </para>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
-      <node id="3">
-        <label>vrv::FunctorBase</label>
-        <link refid="classvrv_1_1_functor_base"/>
-      </node>
       <node id="2">
         <label>vrv::ConstFunctor</label>
         <link refid="classvrv_1_1_const_functor"/>
@@ -970,6 +1105,10 @@
       <node id="4">
         <label>vrv::ConstFunctorInterface</label>
         <link refid="classvrv_1_1_const_functor_interface"/>
+      </node>
+      <node id="3">
+        <label>vrv::FunctorBase</label>
+        <link refid="classvrv_1_1_functor_base"/>
       </node>
       <node id="1">
         <label>vrv::GenerateMIDIFunctor</label>
@@ -979,10 +1118,6 @@
       </node>
     </inheritancegraph>
     <collaborationgraph>
-      <node id="3">
-        <label>vrv::FunctorBase</label>
-        <link refid="classvrv_1_1_functor_base"/>
-      </node>
       <node id="2">
         <label>vrv::ConstFunctor</label>
         <link refid="classvrv_1_1_const_functor"/>
@@ -995,6 +1130,10 @@
         <label>vrv::ConstFunctorInterface</label>
         <link refid="classvrv_1_1_const_functor_interface"/>
       </node>
+      <node id="3">
+        <label>vrv::FunctorBase</label>
+        <link refid="classvrv_1_1_functor_base"/>
+      </node>
       <node id="1">
         <label>vrv::GenerateMIDIFunctor</label>
         <link refid="classvrv_1_1_generate_m_i_d_i_functor"/>
@@ -1002,18 +1141,21 @@
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="349" column="1" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="349" bodyend="475"/>
+    <location file="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" line="346" column="1" bodyfile="/home/runner/work/verovio/verovio/include/vrv/midifunctor.h" bodystart="346" bodyend="481"/>
     <listofallmembers>
+      <member refid="classvrv_1_1_generate_m_i_d_i_functor_1abef8096ec6a9f9965655ce1fb3981a4e" prot="private" virt="non-virtual"><scope>vrv::GenerateMIDIFunctor</scope><name>AddControlChange</name></member>
+      <member refid="classvrv_1_1_generate_m_i_d_i_functor_1a44e7b9a2155929d9e4cc12e2e6780a2d" prot="private" virt="non-virtual"><scope>vrv::GenerateMIDIFunctor</scope><name>AddNoteOff</name></member>
+      <member refid="classvrv_1_1_generate_m_i_d_i_functor_1a3198e636021da67790050d943c2ed280" prot="private" virt="non-virtual"><scope>vrv::GenerateMIDIFunctor</scope><name>AddNoteOn</name></member>
       <member refid="classvrv_1_1_const_functor_1aaf04971778c20255ca3f215065ad537d" prot="public" virt="non-virtual"><scope>vrv::GenerateMIDIFunctor</scope><name>ConstFunctor</name></member>
       <member refid="classvrv_1_1_const_functor_interface_1aeb2d49c2d44c4f028f82bbf69e2ee52f" prot="public" virt="non-virtual"><scope>vrv::GenerateMIDIFunctor</scope><name>ConstFunctorInterface</name></member>
       <member refid="classvrv_1_1_generate_m_i_d_i_functor_1aec1f724f12d2f1f1371d810bd4922189" prot="private" virt="non-virtual"><scope>vrv::GenerateMIDIFunctor</scope><name>DeferMIDINote</name></member>
       <member refid="classvrv_1_1_functor_base_1a45d9ca7642da874e18b1d20a086fa015" prot="public" virt="non-virtual"><scope>vrv::GenerateMIDIFunctor</scope><name>FunctorBase</name></member>
-      <member refid="classvrv_1_1_generate_m_i_d_i_functor_1a617e84b45aaba84310de0fbe98685a0a" prot="public" virt="non-virtual"><scope>vrv::GenerateMIDIFunctor</scope><name>GenerateMIDIFunctor</name></member>
+      <member refid="classvrv_1_1_generate_m_i_d_i_functor_1aa7811ee6b1ea0536ed3e016209c1f556" prot="public" virt="non-virtual"><scope>vrv::GenerateMIDIFunctor</scope><name>GenerateMIDIFunctor</name></member>
       <member refid="classvrv_1_1_functor_base_1a7ed4d14dc996ffe7a86231566fd9e06b" prot="public" virt="non-virtual"><scope>vrv::GenerateMIDIFunctor</scope><name>GetCode</name></member>
       <member refid="classvrv_1_1_functor_base_1a1dc2bd77ebadb86695b34484c72d3d6a" prot="public" virt="non-virtual"><scope>vrv::GenerateMIDIFunctor</scope><name>GetDirection</name></member>
-      <member refid="classvrv_1_1_functor_base_1abd2a529c6eb36f4fe29ef14792766433" prot="public" virt="non-virtual"><scope>vrv::GenerateMIDIFunctor</scope><name>GetFilters</name></member>
+      <member refid="classvrv_1_1_functor_base_1a00809a2a64dbe984162ea81b903c3e29" prot="public" virt="non-virtual"><scope>vrv::GenerateMIDIFunctor</scope><name>GetFilters</name></member>
       <member refid="classvrv_1_1_generate_m_i_d_i_functor_1af770723188bc8aefa181a77af8447964" prot="private" virt="non-virtual"><scope>vrv::GenerateMIDIFunctor</scope><name>GetMIDIPitch</name></member>
-      <member refid="classvrv_1_1_generate_m_i_d_i_functor_1acdeddb46c5a3b7549942f5f57de91455" prot="public" virt="non-virtual"><scope>vrv::GenerateMIDIFunctor</scope><name>GetTempoEventTicks</name></member>
+      <member refid="classvrv_1_1_generate_m_i_d_i_functor_1aad43c18455c261618ce331370fd263cd" prot="public" virt="non-virtual"><scope>vrv::GenerateMIDIFunctor</scope><name>GetTempoEventTicks</name></member>
       <member refid="classvrv_1_1_generate_m_i_d_i_functor_1a84d160b8f6a677f7c0a63739daa9a2c5" prot="private" virt="non-virtual"><scope>vrv::GenerateMIDIFunctor</scope><name>HandleOctave</name></member>
       <member refid="classvrv_1_1_generate_m_i_d_i_functor_1a45df2245c7a83928c30cc3b11727e89c" prot="public" virt="virtual"><scope>vrv::GenerateMIDIFunctor</scope><name>ImplementsEndInterface</name></member>
       <member refid="classvrv_1_1_generate_m_i_d_i_functor_1aeb427279457a947113473511f1132fef" prot="private" virt="non-virtual"><scope>vrv::GenerateMIDIFunctor</scope><name>m_controlEvents</name></member>
@@ -1025,8 +1167,8 @@
       <member refid="classvrv_1_1_generate_m_i_d_i_functor_1aa6dcb60db84e13f02f5bfe42ebfe44b4" prot="private" virt="non-virtual"><scope>vrv::GenerateMIDIFunctor</scope><name>m_instrDef</name></member>
       <member refid="classvrv_1_1_generate_m_i_d_i_functor_1a93dafffb08620ea4b470e4238353a6b8" prot="private" virt="non-virtual"><scope>vrv::GenerateMIDIFunctor</scope><name>m_lastNote</name></member>
       <member refid="classvrv_1_1_generate_m_i_d_i_functor_1a9458ccefdcc06e4be5a3f82f7c5fe58d" prot="private" virt="non-virtual"><scope>vrv::GenerateMIDIFunctor</scope><name>m_layerN</name></member>
+      <member refid="classvrv_1_1_generate_m_i_d_i_functor_1a3e8171fccbccbc37bf482e163b44add0" prot="private" virt="non-virtual"><scope>vrv::GenerateMIDIFunctor</scope><name>m_midiBuilder</name></member>
       <member refid="classvrv_1_1_generate_m_i_d_i_functor_1a558bf33246199fd7b9a1ee4021a24231" prot="private" virt="non-virtual"><scope>vrv::GenerateMIDIFunctor</scope><name>m_midiChannel</name></member>
-      <member refid="classvrv_1_1_generate_m_i_d_i_functor_1a59771032e58f4ebf6c64186eaec25b42" prot="private" virt="non-virtual"><scope>vrv::GenerateMIDIFunctor</scope><name>m_midiFile</name></member>
       <member refid="classvrv_1_1_generate_m_i_d_i_functor_1a1f2cab4f3fa078166b2b9e297668dbd9" prot="private" virt="non-virtual"><scope>vrv::GenerateMIDIFunctor</scope><name>m_midiTrack</name></member>
       <member refid="classvrv_1_1_generate_m_i_d_i_functor_1ab7323da33e32e7db0fa2ccd498d59f7f" prot="private" virt="non-virtual"><scope>vrv::GenerateMIDIFunctor</scope><name>m_noCue</name></member>
       <member refid="classvrv_1_1_generate_m_i_d_i_functor_1acf58d487bc0498aa8c42e4c6c738f5ea" prot="private" virt="non-virtual"><scope>vrv::GenerateMIDIFunctor</scope><name>m_octaves</name></member>
@@ -1043,7 +1185,7 @@
       <member refid="classvrv_1_1_generate_m_i_d_i_functor_1a70d586fb14aef14361683ffce1ff8648" prot="public" virt="non-virtual"><scope>vrv::GenerateMIDIFunctor</scope><name>SetCustomTuning</name></member>
       <member refid="classvrv_1_1_generate_m_i_d_i_functor_1a7043b4083488d75551a7b77ae5f69463" prot="public" virt="non-virtual"><scope>vrv::GenerateMIDIFunctor</scope><name>SetDeferredNotes</name></member>
       <member refid="classvrv_1_1_functor_base_1a1626c36afa525748588b3de2d4312907" prot="public" virt="non-virtual"><scope>vrv::GenerateMIDIFunctor</scope><name>SetDirection</name></member>
-      <member refid="classvrv_1_1_functor_base_1a459bb10918c10c82573d644054c18d13" prot="public" virt="non-virtual"><scope>vrv::GenerateMIDIFunctor</scope><name>SetFilters</name></member>
+      <member refid="classvrv_1_1_functor_base_1a6b5f023edfde699ead8ae3f8cc4245ea" prot="public" virt="non-virtual"><scope>vrv::GenerateMIDIFunctor</scope><name>SetFilters</name></member>
       <member refid="classvrv_1_1_generate_m_i_d_i_functor_1a4226c11912a2a5bbfbcf7df86aeaed41" prot="public" virt="non-virtual"><scope>vrv::GenerateMIDIFunctor</scope><name>SetInstrDef</name></member>
       <member refid="classvrv_1_1_generate_m_i_d_i_functor_1ad7572d7650ab02386cc9592ac02fb2d5" prot="public" virt="non-virtual"><scope>vrv::GenerateMIDIFunctor</scope><name>SetLayerN</name></member>
       <member refid="classvrv_1_1_generate_m_i_d_i_functor_1a7b78bb3b04296eabe0c996fe2cc87f3d" prot="public" virt="non-virtual"><scope>vrv::GenerateMIDIFunctor</scope><name>SetNoCue</name></member>

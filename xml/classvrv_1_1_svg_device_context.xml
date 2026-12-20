@@ -1,17 +1,19 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.1" xml:lang="en-US">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
   <compounddef id="classvrv_1_1_svg_device_context" kind="class" language="C++" prot="public">
     <compoundname>vrv::SvgDeviceContext</compoundname>
     <basecompoundref refid="classvrv_1_1_device_context" prot="public" virt="non-virtual">vrv::DeviceContext</basecompoundref>
     <includes refid="svgdevicecontext_8h" local="no">svgdevicecontext.h</includes>
     <innerclass refid="classvrv_1_1_svg_device_context_1_1_glyph_ref" prot="private">vrv::SvgDeviceContext::GlyphRef</innerclass>
-      <sectiondef kind="user-defined">
+    <innerclass refid="structvrv_1_1_svg_device_context_1_1_floating_span_graphic" prot="private">vrv::SvgDeviceContext::FloatingSpanGraphic</innerclass>
+    <sectiondef kind="user-defined">
       <header>Constructors, destructors, and other standard methods</header>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a727ac745356e3376007c8c0490c9871f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>vrv::SvgDeviceContext::SvgDeviceContext</definition>
         <argsstring>(const std::string &amp;docId)</argsstring>
         <name>SvgDeviceContext</name>
+        <qualifiedname>vrv::SvgDeviceContext::SvgDeviceContext</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>docId</declname>
@@ -22,29 +24,31 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="45" column="5"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="48" column="5"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1aa9b9c3d319fb507ad296bad981e60653" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type></type>
         <definition>virtual vrv::SvgDeviceContext::~SvgDeviceContext</definition>
         <argsstring>()</argsstring>
         <name>~SvgDeviceContext</name>
+        <qualifiedname>vrv::SvgDeviceContext::~SvgDeviceContext</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="46" column="13"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="49" column="13"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
+    </sectiondef>
+    <sectiondef kind="user-defined">
       <header>Setters</header>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a6ba071c2501fa15906176e0da11788d3" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::SetBackground</definition>
         <argsstring>(int color, int style=PEN_SOLID) override</argsstring>
         <name>SetBackground</name>
+        <qualifiedname>vrv::SvgDeviceContext::SetBackground</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1a1bca735ef649a3806752537b73bf1a0f">SetBackground</reimplements>
         <param>
           <type>int</type>
@@ -61,13 +65,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="53" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="56" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a5c4303b611cc28d0de11f0fb77c83b6d" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::SetBackgroundImage</definition>
         <argsstring>(void *image, double opacity=1.0) override</argsstring>
         <name>SetBackgroundImage</name>
+        <qualifiedname>vrv::SvgDeviceContext::SetBackgroundImage</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1aedf032effd9e08abb64a17169b6cb7d5">SetBackgroundImage</reimplements>
         <param>
           <type>void *</type>
@@ -84,13 +89,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="54" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="57" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1afa69899094b909d493b56bbf4f8c00c6" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::SetBackgroundMode</definition>
         <argsstring>(int mode) override</argsstring>
         <name>SetBackgroundMode</name>
+        <qualifiedname>vrv::SvgDeviceContext::SetBackgroundMode</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1a46aef1188cd1823643eea1e0777dfad8">SetBackgroundMode</reimplements>
         <param>
           <type>int</type>
@@ -102,13 +108,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="55" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="58" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a808bd2c543af0b56bc0ab0742c32e5db" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::SetTextForeground</definition>
         <argsstring>(int color) override</argsstring>
         <name>SetTextForeground</name>
+        <qualifiedname>vrv::SvgDeviceContext::SetTextForeground</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1a95a0bb7642fd4a0eb13ce7ee77ffce1d">SetTextForeground</reimplements>
         <param>
           <type>int</type>
@@ -120,13 +127,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="56" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="59" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1acc066c9f753fe702c0f05f1729ea7876" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::SetTextBackground</definition>
         <argsstring>(int color) override</argsstring>
         <name>SetTextBackground</name>
+        <qualifiedname>vrv::SvgDeviceContext::SetTextBackground</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1a7397354df257baf35d171203344a3117">SetTextBackground</reimplements>
         <param>
           <type>int</type>
@@ -138,13 +146,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="57" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="60" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a8c4cde127ca5c0f65d4151d8ba7dbec5" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::SetLogicalOrigin</definition>
         <argsstring>(int x, int y) override</argsstring>
         <name>SetLogicalOrigin</name>
+        <qualifiedname>vrv::SvgDeviceContext::SetLogicalOrigin</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1a2286132c081552b93386928d21965d07">SetLogicalOrigin</reimplements>
         <param>
           <type>int</type>
@@ -160,16 +169,17 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="58" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="61" column="10"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
+    </sectiondef>
+    <sectiondef kind="user-defined">
       <header>Getters</header>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1abfd6840cd5d0da3d098847a5640ac5f7" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type><ref refid="classvrv_1_1_point" kindref="compound">Point</ref></type>
         <definition>Point vrv::SvgDeviceContext::GetLogicalOrigin</definition>
         <argsstring>() override</argsstring>
         <name>GetLogicalOrigin</name>
+        <qualifiedname>vrv::SvgDeviceContext::GetLogicalOrigin</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1acd3e197405059bd037ce7a245dfbb7ad">GetLogicalOrigin</reimplements>
         <briefdescription>
         </briefdescription>
@@ -177,13 +187,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="65" column="11"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="68" column="11"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a49eb15ae209f1ab05b072c5fb9589d3a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>std::string</type>
         <definition>std::string vrv::SvgDeviceContext::GetStringSVG</definition>
         <argsstring>(bool xml_declaration=false)</argsstring>
         <name>GetStringSVG</name>
+        <qualifiedname>vrv::SvgDeviceContext::GetStringSVG</qualifiedname>
         <param>
           <type>bool</type>
           <declname>xml_declaration</declname>
@@ -197,16 +208,17 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="72" column="17"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="75" column="17"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
+    </sectiondef>
+    <sectiondef kind="user-defined">
       <header>Drawing methods</header>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a831b2cca25a8a75dbd12979785548ba0" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::DrawQuadBezierPath</definition>
         <argsstring>(Point bezier[3]) override</argsstring>
         <name>DrawQuadBezierPath</name>
+        <qualifiedname>vrv::SvgDeviceContext::DrawQuadBezierPath</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1a4b621e5329b416cab0916266ba22d0d9">DrawQuadBezierPath</reimplements>
         <param>
           <type><ref refid="classvrv_1_1_point" kindref="compound">Point</ref></type>
@@ -219,13 +231,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="78" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="81" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1adaf6de814ecb90dda2cc9a7951001958" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::DrawCubicBezierPath</definition>
         <argsstring>(Point bezier[4]) override</argsstring>
         <name>DrawCubicBezierPath</name>
+        <qualifiedname>vrv::SvgDeviceContext::DrawCubicBezierPath</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1a29617eda120d75359d3cebb63c6cc010">DrawCubicBezierPath</reimplements>
         <param>
           <type><ref refid="classvrv_1_1_point" kindref="compound">Point</ref></type>
@@ -238,13 +251,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="79" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="82" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1af1898bfdc5d179afcbec9456634c932d" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::DrawCubicBezierPathFilled</definition>
         <argsstring>(Point bezier1[4], Point bezier2[4]) override</argsstring>
         <name>DrawCubicBezierPathFilled</name>
+        <qualifiedname>vrv::SvgDeviceContext::DrawCubicBezierPathFilled</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1a072ece33800a03573d5bcc0e7d9f95a2">DrawCubicBezierPathFilled</reimplements>
         <param>
           <type><ref refid="classvrv_1_1_point" kindref="compound">Point</ref></type>
@@ -262,13 +276,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="80" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="83" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a3d798973e011a86f18c476c85ef8d2d7" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::DrawBentParallelogramFilled</definition>
         <argsstring>(Point side[4], int height) override</argsstring>
         <name>DrawBentParallelogramFilled</name>
+        <qualifiedname>vrv::SvgDeviceContext::DrawBentParallelogramFilled</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1a375e79e59ec1633787bc6d2cf3fa2a58">DrawBentParallelogramFilled</reimplements>
         <param>
           <type><ref refid="classvrv_1_1_point" kindref="compound">Point</ref></type>
@@ -285,13 +300,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="81" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="84" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a3e964a005f023ff73635593ac1288ca4" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::DrawCircle</definition>
         <argsstring>(int x, int y, int radius) override</argsstring>
         <name>DrawCircle</name>
+        <qualifiedname>vrv::SvgDeviceContext::DrawCircle</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1af0f4325b56f2fe5945b4828aec0a068e">DrawCircle</reimplements>
         <param>
           <type>int</type>
@@ -311,13 +327,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="82" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="85" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a529662dd7b2d84d74c36d0d02efc2fe4" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::DrawEllipse</definition>
         <argsstring>(int x, int y, int width, int height) override</argsstring>
         <name>DrawEllipse</name>
+        <qualifiedname>vrv::SvgDeviceContext::DrawEllipse</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1a51f6a313deb1d2d1e3d80aa9d130d8d3">DrawEllipse</reimplements>
         <param>
           <type>int</type>
@@ -341,13 +358,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="83" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="86" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1ad8e628ec63c6a7c3fb93cc9f2ea2d465" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::DrawEllipticArc</definition>
         <argsstring>(int x, int y, int width, int height, double start, double end) override</argsstring>
         <name>DrawEllipticArc</name>
+        <qualifiedname>vrv::SvgDeviceContext::DrawEllipticArc</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1a65439d6b8329cd53c0ef6d94b938625f">DrawEllipticArc</reimplements>
         <param>
           <type>int</type>
@@ -379,13 +397,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="84" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="87" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1abdd9a2a2379508112c59f3848e798e11" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::DrawLine</definition>
         <argsstring>(int x1, int y1, int x2, int y2) override</argsstring>
         <name>DrawLine</name>
+        <qualifiedname>vrv::SvgDeviceContext::DrawLine</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1abde674b2f83fce3508a757d46327840b">DrawLine</reimplements>
         <param>
           <type>int</type>
@@ -409,13 +428,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="85" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="88" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1aca1c51449667f06d603ad846a2bbd3f7" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::DrawPolyline</definition>
         <argsstring>(int n, Point points[], bool close) override</argsstring>
         <name>DrawPolyline</name>
+        <qualifiedname>vrv::SvgDeviceContext::DrawPolyline</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1aee2648b6e07a084f2f279d6d8483799e">DrawPolyline</reimplements>
         <param>
           <type>int</type>
@@ -436,13 +456,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="86" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="89" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1ad88b71d53272a80881598fdffd8ba7af" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::DrawPolygon</definition>
         <argsstring>(int n, Point points[]) override</argsstring>
         <name>DrawPolygon</name>
+        <qualifiedname>vrv::SvgDeviceContext::DrawPolygon</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1a69c0c06e3a07a20adc71a4f38e0e96c1">DrawPolygon</reimplements>
         <param>
           <type>int</type>
@@ -459,13 +480,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="87" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="90" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1abc409bb01a54758e755fdefbcd55ac74" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::DrawRectangle</definition>
         <argsstring>(int x, int y, int width, int height) override</argsstring>
         <name>DrawRectangle</name>
+        <qualifiedname>vrv::SvgDeviceContext::DrawRectangle</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1acefb308c1eec39621ece1a33e5ec6cfc">DrawRectangle</reimplements>
         <param>
           <type>int</type>
@@ -489,13 +511,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="88" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="91" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1ac4bbc65fbdf314bf7d8150cdcd2b84d4" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::DrawRotatedText</definition>
         <argsstring>(const std::string &amp;text, int x, int y, double angle) override</argsstring>
         <name>DrawRotatedText</name>
+        <qualifiedname>vrv::SvgDeviceContext::DrawRotatedText</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1a1e17b9e5546e0f0cba1db5aee91d8aa0">DrawRotatedText</reimplements>
         <param>
           <type>const std::string &amp;</type>
@@ -519,13 +542,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="89" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="92" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a63fb322b5382384cab8b784a5318ade9" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::DrawRoundedRectangle</definition>
         <argsstring>(int x, int y, int width, int height, int radius) override</argsstring>
         <name>DrawRoundedRectangle</name>
+        <qualifiedname>vrv::SvgDeviceContext::DrawRoundedRectangle</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1af2b653a984a2da914664f19376e1e706">DrawRoundedRectangle</reimplements>
         <param>
           <type>int</type>
@@ -553,13 +577,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="90" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="93" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a5a1276fd6b78197f8430b0c7a02eb4be" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::DrawText</definition>
         <argsstring>(const std::string &amp;text, const std::u32string &amp;wtext=U&quot;&quot;, int x=VRV_UNSET, int y=VRV_UNSET, int width=VRV_UNSET, int height=VRV_UNSET) override</argsstring>
         <name>DrawText</name>
+        <qualifiedname>vrv::SvgDeviceContext::DrawText</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1a81290df4e0ecb2a5c34cc4e07b14a528">DrawText</reimplements>
         <param>
           <type>const std::string &amp;</type>
@@ -596,13 +621,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="91" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="94" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a39c5cefcde73bdea9179e39f8a6a6f19" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::DrawMusicText</definition>
         <argsstring>(const std::u32string &amp;text, int x, int y, bool setSmuflGlyph=false) override</argsstring>
         <name>DrawMusicText</name>
+        <qualifiedname>vrv::SvgDeviceContext::DrawMusicText</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1a6f3aafcece5167e51b3e09140153820e">DrawMusicText</reimplements>
         <param>
           <type>const std::u32string &amp;</type>
@@ -627,13 +653,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="93" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="96" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1ad7c3d96f0a2aa3446c9fbd4ce282d43f" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::DrawSpline</definition>
         <argsstring>(int n, Point points[]) override</argsstring>
         <name>DrawSpline</name>
+        <qualifiedname>vrv::SvgDeviceContext::DrawSpline</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1a610036a7413ea52b0ce8905d04ecb23d">DrawSpline</reimplements>
         <param>
           <type>int</type>
@@ -650,13 +677,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="94" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="97" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a4705b98e132f5675a093b9bb824eb35a" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::DrawGraphicUri</definition>
         <argsstring>(int x, int y, int width, int height, const std::string &amp;uri) override</argsstring>
         <name>DrawGraphicUri</name>
+        <qualifiedname>vrv::SvgDeviceContext::DrawGraphicUri</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1a6a9d1ffc5b9412f67efb9609ef9fe72b">DrawGraphicUri</reimplements>
         <param>
           <type>int</type>
@@ -684,13 +712,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="95" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="98" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a9b499f80817f838c388edc2d29bc4c0d" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::DrawSvgShape</definition>
         <argsstring>(int x, int y, int width, int height, double scale, pugi::xml_node svg) override</argsstring>
         <name>DrawSvgShape</name>
+        <qualifiedname>vrv::SvgDeviceContext::DrawSvgShape</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1a3dae59996d2832c38e29b42630e3ad75">DrawSvgShape</reimplements>
         <param>
           <type>int</type>
@@ -722,13 +751,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="96" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="99" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1afa2ec47ec28c1a161d090de6e0fc6165" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::DrawBackgroundImage</definition>
         <argsstring>(int x=0, int y=0) override</argsstring>
         <name>DrawBackgroundImage</name>
+        <qualifiedname>vrv::SvgDeviceContext::DrawBackgroundImage</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1a6d7152c1b0fcc3814a81de6620ff7aee">DrawBackgroundImage</reimplements>
         <param>
           <type>int</type>
@@ -746,16 +776,17 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="97" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="100" column="10"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
+    </sectiondef>
+    <sectiondef kind="user-defined">
       <header>Method for starting and ending a text</header>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a56a3cfdba6f0b45523557c0d886db23c" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::StartText</definition>
         <argsstring>(int x, int y, data_HORIZONTALALIGNMENT alignment=HORIZONTALALIGNMENT_left) override</argsstring>
         <name>StartText</name>
+        <qualifiedname>vrv::SvgDeviceContext::StartText</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1a6d5986ed4e3e78abed237ba60dd2f483">StartText</reimplements>
         <param>
           <type>int</type>
@@ -776,13 +807,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="104" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="107" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a85c3f19fc88c23fe1cfa4d9d168ad24c" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::EndText</definition>
         <argsstring>() override</argsstring>
         <name>EndText</name>
+        <qualifiedname>vrv::SvgDeviceContext::EndText</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1aa977011b286f098f24371f3c598bcfc8">EndText</reimplements>
         <briefdescription>
         </briefdescription>
@@ -790,16 +822,17 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="105" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="108" column="10"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
+    </sectiondef>
+    <sectiondef kind="user-defined">
       <header>Move a text to the specified position, for example when starting a new line.</header>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a6906aaca37890d3807c1ade7084a21fe" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::MoveTextTo</definition>
         <argsstring>(int x, int y, data_HORIZONTALALIGNMENT alignment) override</argsstring>
         <name>MoveTextTo</name>
+        <qualifiedname>vrv::SvgDeviceContext::MoveTextTo</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1a6c3c986752d435a388780f314d335939">MoveTextTo</reimplements>
         <param>
           <type>int</type>
@@ -819,13 +852,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="111" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="114" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a034be55fae0715655548c65a8f67cdda" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::MoveTextVerticallyTo</definition>
         <argsstring>(int y) override</argsstring>
         <name>MoveTextVerticallyTo</name>
+        <qualifiedname>vrv::SvgDeviceContext::MoveTextVerticallyTo</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1add0856316cf43862d392c7e49deb6097">MoveTextVerticallyTo</reimplements>
         <param>
           <type>int</type>
@@ -837,16 +871,17 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="112" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="115" column="10"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
+    </sectiondef>
+    <sectiondef kind="user-defined">
       <header>Method for starting and ending a graphic</header>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1af004f015646e8aaeb637504b932cf0cd" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::StartGraphic</definition>
         <argsstring>(Object *object, const std::string &amp;gClass, const std::string &amp;gId, GraphicID graphicID=PRIMARY, bool prepend=false) override</argsstring>
         <name>StartGraphic</name>
+        <qualifiedname>vrv::SvgDeviceContext::StartGraphic</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1a97c8cd2944b57b1acc64653b531df0d7">StartGraphic</reimplements>
         <param>
           <type><ref refid="classvrv_1_1_object" kindref="compound">Object</ref> *</type>
@@ -876,13 +911,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="124" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="127" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a16eced8fcf0d3d3d04f1666429a45062" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::EndGraphic</definition>
         <argsstring>(Object *object, View *view) override</argsstring>
         <name>EndGraphic</name>
+        <qualifiedname>vrv::SvgDeviceContext::EndGraphic</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1af40102f26edf1fd7386c6aa8ade0a0df">EndGraphic</reimplements>
         <param>
           <type><ref refid="classvrv_1_1_object" kindref="compound">Object</ref> *</type>
@@ -898,13 +934,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="126" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="129" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1aa6570014062a3eab57cfeafac933edbe" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::AddGraphicClass</definition>
         <argsstring>(const std::string &amp;className) override</argsstring>
         <name>AddGraphicClass</name>
+        <qualifiedname>vrv::SvgDeviceContext::AddGraphicClass</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1a4422597c8053fbb494dc53cf8981d5d4">AddGraphicClass</reimplements>
         <param>
           <type>const std::string &amp;</type>
@@ -916,16 +953,17 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="127" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="130" column="10"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
+    </sectiondef>
+    <sectiondef kind="user-defined">
       <header>Method for starting and ending a graphic custom graphic that do not correspond to an Object</header>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a8fd57d6656b607b95b96739bdfb6a128" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::StartCustomGraphic</definition>
         <argsstring>(const std::string &amp;name, std::string gClass=&quot;&quot;, std::string gId=&quot;&quot;) override</argsstring>
         <name>StartCustomGraphic</name>
+        <qualifiedname>vrv::SvgDeviceContext::StartCustomGraphic</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1ab429e6accdbb87c0a0c7bc088711b6d3">StartCustomGraphic</reimplements>
         <param>
           <type>const std::string &amp;</type>
@@ -947,13 +985,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="134" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="141" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1ad5bbd67aeec1b31c48ffeeaa4c02f12c" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::EndCustomGraphic</definition>
         <argsstring>() override</argsstring>
         <name>EndCustomGraphic</name>
+        <qualifiedname>vrv::SvgDeviceContext::EndCustomGraphic</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1a5aa27f5f2cfae5422eeffd5c9b18b102">EndCustomGraphic</reimplements>
         <briefdescription>
         </briefdescription>
@@ -961,16 +1000,17 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="135" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="142" column="10"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
+    </sectiondef>
+    <sectiondef kind="user-defined">
       <header>Methods for re-starting and ending a graphic for objects drawn in separate steps</header>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a15e6d5ffe8946ec3371c5e363b06fe3c" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::ResumeGraphic</definition>
         <argsstring>(Object *object, std::string gId) override</argsstring>
         <name>ResumeGraphic</name>
+        <qualifiedname>vrv::SvgDeviceContext::ResumeGraphic</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1affffa33bbf157001a8e6f87a0fe48ebe">ResumeGraphic</reimplements>
         <param>
           <type><ref refid="classvrv_1_1_object" kindref="compound">Object</ref> *</type>
@@ -986,13 +1026,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="152" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="159" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a4725cccebdad6e2add2b59a9e50a39d4" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::EndResumedGraphic</definition>
         <argsstring>(Object *object, View *view) override</argsstring>
         <name>EndResumedGraphic</name>
+        <qualifiedname>vrv::SvgDeviceContext::EndResumedGraphic</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1a9aad87bed3410036d7ad35e556f4aa69">EndResumedGraphic</reimplements>
         <param>
           <type><ref refid="classvrv_1_1_object" kindref="compound">Object</ref> *</type>
@@ -1008,16 +1049,17 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="153" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="160" column="10"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
+    </sectiondef>
+    <sectiondef kind="user-defined">
       <header>Method for starting and ending a text (&lt;tspan&gt;) text graphic</header>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1ad4cd0f57880e1d39f4d27f2920855827" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::StartTextGraphic</definition>
         <argsstring>(Object *object, const std::string &amp;gClass, const std::string &amp;gId) override</argsstring>
         <name>StartTextGraphic</name>
+        <qualifiedname>vrv::SvgDeviceContext::StartTextGraphic</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1aa72c2cf73b8c937c87bf56c5b0267e92">StartTextGraphic</reimplements>
         <param>
           <type><ref refid="classvrv_1_1_object" kindref="compound">Object</ref> *</type>
@@ -1037,13 +1079,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="160" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="167" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a8136fc784d6fb5ae5d1006f55800ee3a" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::EndTextGraphic</definition>
         <argsstring>(Object *object, View *view) override</argsstring>
         <name>EndTextGraphic</name>
+        <qualifiedname>vrv::SvgDeviceContext::EndTextGraphic</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1a00aa64395ad2f5854f87dca59db6a9ef">EndTextGraphic</reimplements>
         <param>
           <type><ref refid="classvrv_1_1_object" kindref="compound">Object</ref> *</type>
@@ -1059,16 +1102,17 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="161" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="168" column="10"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
+    </sectiondef>
+    <sectiondef kind="user-defined">
       <header>Method for rotating a graphic (clockwise).</header>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1adc3f1ba3ed171d9eb388f268bc8c1f4a" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::RotateGraphic</definition>
         <argsstring>(Point const &amp;orig, double angle) override</argsstring>
         <name>RotateGraphic</name>
+        <qualifiedname>vrv::SvgDeviceContext::RotateGraphic</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1a4e4441d51b1054301bf4f256878f6364">RotateGraphic</reimplements>
         <param>
           <type><ref refid="classvrv_1_1_point" kindref="compound">Point</ref> const &amp;</type>
@@ -1084,16 +1128,17 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="168" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="175" column="10"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
+    </sectiondef>
+    <sectiondef kind="user-defined">
       <header>Method for starting and ending page</header>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a25df7dabeece7afc21b9e35a3ab97710" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::StartPage</definition>
         <argsstring>() override</argsstring>
         <name>StartPage</name>
+        <qualifiedname>vrv::SvgDeviceContext::StartPage</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1a67e396a9032ff8f17abb70adb03180c9">StartPage</reimplements>
         <briefdescription>
         </briefdescription>
@@ -1101,13 +1146,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="175" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="182" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1afef3eca51c26e35fe3f72d12e2d43840" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::EndPage</definition>
         <argsstring>() override</argsstring>
         <name>EndPage</name>
+        <qualifiedname>vrv::SvgDeviceContext::EndPage</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1abc900bbc5f67f4a122eea48a80d17673">EndPage</reimplements>
         <briefdescription>
         </briefdescription>
@@ -1115,16 +1161,17 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="176" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="183" column="10"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
+    </sectiondef>
+    <sectiondef kind="user-defined">
       <header>Method for adding description element</header>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a1104b099bf2419013d2c790e0e4ac292" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::AddDescription</definition>
         <argsstring>(const std::string &amp;text) override</argsstring>
         <name>AddDescription</name>
+        <qualifiedname>vrv::SvgDeviceContext::AddDescription</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1aededb30ba44efb6c40ff3b2570d7868c">AddDescription</reimplements>
         <param>
           <type>const std::string &amp;</type>
@@ -1136,15 +1183,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="183" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="190" column="10"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
+    </sectiondef>
+    <sectiondef kind="user-defined">
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1ae8ccd1ac1be92568a27e76a4c1e3e5ac" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::AppendStrokeLineCap</definition>
         <argsstring>(pugi::xml_node node, const Pen &amp;pen)</argsstring>
         <name>AppendStrokeLineCap</name>
+        <qualifiedname>vrv::SvgDeviceContext::AppendStrokeLineCap</qualifiedname>
         <param>
           <type>pugi::xml_node</type>
           <declname>node</declname>
@@ -1160,13 +1208,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="334" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="362" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a5acf2f6b77c54c0ad6dc57f1a6aab206" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::AppendStrokeLineJoin</definition>
         <argsstring>(pugi::xml_node node, const Pen &amp;pen)</argsstring>
         <name>AppendStrokeLineJoin</name>
+        <qualifiedname>vrv::SvgDeviceContext::AppendStrokeLineJoin</qualifiedname>
         <param>
           <type>pugi::xml_node</type>
           <declname>node</declname>
@@ -1181,13 +1230,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="335" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="363" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a396f5dbd47acc0900cc12b6afec02408" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::AppendStrokeDashArray</definition>
         <argsstring>(pugi::xml_node node, const Pen &amp;pen)</argsstring>
         <name>AppendStrokeDashArray</name>
+        <qualifiedname>vrv::SvgDeviceContext::AppendStrokeDashArray</qualifiedname>
         <param>
           <type>pugi::xml_node</type>
           <declname>node</declname>
@@ -1202,15 +1252,93 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="336" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="364" column="10"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-attrib">
+    </sectiondef>
+    <sectiondef kind="user-defined">
+      <header>Text output as SVG text or as glyph paths, depending on m_textAsPaths</header>
+      <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a9d2e282acbbe5d87c2440477090d2a80" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void vrv::SvgDeviceContext::DrawTextAsTspan</definition>
+        <argsstring>(const std::u32string &amp;wtext, int x, int y, int width, int height)</argsstring>
+        <name>DrawTextAsTspan</name>
+        <qualifiedname>vrv::SvgDeviceContext::DrawTextAsTspan</qualifiedname>
+        <param>
+          <type>const std::u32string &amp;</type>
+          <declname>wtext</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>width</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>height</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="376" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a1804ebbd42fb8211901c565576104f46" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void vrv::SvgDeviceContext::DrawTextAsPaths</definition>
+        <argsstring>(const std::u32string &amp;wtext, int x, int y)</argsstring>
+        <name>DrawTextAsPaths</name>
+        <qualifiedname>vrv::SvgDeviceContext::DrawTextAsPaths</qualifiedname>
+        <param>
+          <type>const std::u32string &amp;</type>
+          <declname>wtext</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>y</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="377" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a0f325fcdaacc5a3f778cc80060d41697" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void vrv::SvgDeviceContext::FinishTextLine</definition>
+        <argsstring>()</argsstring>
+        <name>FinishTextLine</name>
+        <qualifiedname>vrv::SvgDeviceContext::FinishTextLine</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="378" column="10"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
       <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1af84feb2682aac7ee6fce6f4fe847ed61" prot="private" static="no" mutable="no">
         <type>bool</type>
         <definition>bool vrv::SvgDeviceContext::m_vrvTextFont</definition>
         <argsstring></argsstring>
         <name>m_vrvTextFont</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_vrvTextFont</qualifiedname>
         <briefdescription>
 <para><ref refid="classvrv_1_1_flag" kindref="compound">Flag</ref> for indicating if the music font is currently used as text font. </para>
         </briefdescription>
@@ -1219,13 +1347,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="352" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="352" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="398" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="398" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1a09123acea6322a086d28186023186600" prot="private" static="no" mutable="no">
         <type>bool</type>
         <definition>bool vrv::SvgDeviceContext::m_vrvTextFontFallback</definition>
         <argsstring></argsstring>
         <name>m_vrvTextFontFallback</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_vrvTextFontFallback</qualifiedname>
         <briefdescription>
 <para><ref refid="classvrv_1_1_flag" kindref="compound">Flag</ref> indicating we need a fallback font for the music Glyphs. </para>
         </briefdescription>
@@ -1233,235 +1362,28 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="357" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="357" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="403" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="403" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1a2f1fa4c78eafb0e13e1b7977dc7e0955" prot="private" static="no" mutable="no">
         <type>std::ostringstream</type>
         <definition>std::ostringstream vrv::SvgDeviceContext::m_outdata</definition>
         <argsstring></argsstring>
         <name>m_outdata</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_outdata</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="363" column="24" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="363" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="409" column="24" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="409" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1ab1fab10d547c9871ec5dbf3cf769cf3a" prot="private" static="no" mutable="no">
         <type>bool</type>
         <definition>bool vrv::SvgDeviceContext::m_committed</definition>
         <argsstring></argsstring>
         <name>m_committed</name>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="365" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="365" bodyend="-1"/>
-      </memberdef>
-      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1a607b8c5c9764ded03c3c4289eee5eb41" prot="private" static="no" mutable="no">
-        <type>int</type>
-        <definition>int vrv::SvgDeviceContext::m_originX</definition>
-        <argsstring></argsstring>
-        <name>m_originX</name>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="366" column="9" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="366" bodyend="-1"/>
-      </memberdef>
-      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1ac6160e09f01b8dc6c63e38436e58cb8f" prot="private" static="no" mutable="no">
-        <type>int</type>
-        <definition>int vrv::SvgDeviceContext::m_originY</definition>
-        <argsstring></argsstring>
-        <name>m_originY</name>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="366" column="19" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="366" bodyend="-1"/>
-      </memberdef>
-      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1a1f5cfe815974f2fc2a847ae700cb1b32" prot="private" static="no" mutable="no">
-        <type>int</type>
-        <definition>int vrv::SvgDeviceContext::m_textY</definition>
-        <argsstring></argsstring>
-        <name>m_textY</name>
-        <briefdescription>
-<para>Current text baseline, used to express vertical moves as relative SVG dy values. </para>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="368" column="9" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="368" bodyend="-1"/>
-      </memberdef>
-      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1a314938d5ead841249007bd5c8b0e5549" prot="private" static="no" mutable="no">
-        <type>std::vector&lt; std::pair&lt; const <ref refid="classvrv_1_1_glyph" kindref="compound">Glyph</ref> *, GlyphRef &gt; &gt;</type>
-        <definition>std::vector&lt;std::pair&lt;const Glyph *, GlyphRef&gt; &gt; vrv::SvgDeviceContext::m_smuflGlyphs</definition>
-        <argsstring></argsstring>
-        <name>m_smuflGlyphs</name>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="390" column="17" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="390" bodyend="-1"/>
-      </memberdef>
-      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1ab64ad09f8bc1f99122d16261c787d808" prot="private" static="no" mutable="no">
-        <type>std::map&lt; std::string, int &gt;</type>
-        <definition>std::map&lt;std::string, int&gt; vrv::SvgDeviceContext::m_glyphCodeFontCounter</definition>
-        <argsstring></argsstring>
-        <name>m_glyphCodeFontCounter</name>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="391" column="14" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="391" bodyend="-1"/>
-      </memberdef>
-      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1ab1774bf1ce232d707d57432cf32a552c" prot="private" static="no" mutable="no">
-        <type>pugi::xml_document</type>
-        <definition>pugi::xml_document vrv::SvgDeviceContext::m_svgDoc</definition>
-        <argsstring></argsstring>
-        <name>m_svgDoc</name>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="394" column="24" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="394" bodyend="-1"/>
-      </memberdef>
-      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1a6bb969dc2bab4b2dc9861377a5924f1f" prot="private" static="no" mutable="no">
-        <type>pugi::xml_node</type>
-        <definition>pugi::xml_node vrv::SvgDeviceContext::m_svgNode</definition>
-        <argsstring></argsstring>
-        <name>m_svgNode</name>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="395" column="20" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="395" bodyend="-1"/>
-      </memberdef>
-      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1a9b82e2625b53dcd637d53b0b8a397a96" prot="private" static="no" mutable="no">
-        <type>pugi::xml_node</type>
-        <definition>pugi::xml_node vrv::SvgDeviceContext::m_pageNode</definition>
-        <argsstring></argsstring>
-        <name>m_pageNode</name>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="396" column="20" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="396" bodyend="-1"/>
-      </memberdef>
-      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1a79fab8345d12d615353d646d0fbc4977" prot="private" static="no" mutable="no">
-        <type>pugi::xml_node</type>
-        <definition>pugi::xml_node vrv::SvgDeviceContext::m_currentNode</definition>
-        <argsstring></argsstring>
-        <name>m_currentNode</name>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="397" column="20" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="397" bodyend="-1"/>
-      </memberdef>
-      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1ab31fe6357db3d17a24c70852a152aeb9" prot="private" static="no" mutable="no">
-        <type>std::list&lt; pugi::xml_node &gt;</type>
-        <definition>std::list&lt;pugi::xml_node&gt; vrv::SvgDeviceContext::m_svgNodeStack</definition>
-        <argsstring></argsstring>
-        <name>m_svgNodeStack</name>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="398" column="15" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="398" bodyend="-1"/>
-      </memberdef>
-      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1a0c4a124f95be1529a2d6392253c70023" prot="private" static="no" mutable="no">
-        <type>bool</type>
-        <definition>bool vrv::SvgDeviceContext::m_mmOutput</definition>
-        <argsstring></argsstring>
-        <name>m_mmOutput</name>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="401" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="401" bodyend="-1"/>
-      </memberdef>
-      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1ae076153409413acb47bb96c956887c94" prot="private" static="no" mutable="no">
-        <type>bool</type>
-        <definition>bool vrv::SvgDeviceContext::m_showHidden</definition>
-        <argsstring></argsstring>
-        <name>m_showHidden</name>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="403" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="403" bodyend="-1"/>
-      </memberdef>
-      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1a89043a67354672f664125a38335bb1a7" prot="private" static="no" mutable="no">
-        <type>bool</type>
-        <definition>bool vrv::SvgDeviceContext::m_facsimile</definition>
-        <argsstring></argsstring>
-        <name>m_facsimile</name>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="405" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="405" bodyend="-1"/>
-      </memberdef>
-      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1a1c1d608fa0fdc30475554b89a0c7a5b5" prot="private" static="no" mutable="no">
-        <type>bool</type>
-        <definition>bool vrv::SvgDeviceContext::m_useLiberation</definition>
-        <argsstring></argsstring>
-        <name>m_useLiberation</name>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="407" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="407" bodyend="-1"/>
-      </memberdef>
-      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1aeecbb65f37519370932e63cd3bfffe4b" prot="private" static="no" mutable="no">
-        <type>bool</type>
-        <definition>bool vrv::SvgDeviceContext::m_svgBoundingBoxes</definition>
-        <argsstring></argsstring>
-        <name>m_svgBoundingBoxes</name>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="409" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="409" bodyend="-1"/>
-      </memberdef>
-      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1ab12ac974a85bad184611cd9279a9fb7a" prot="private" static="no" mutable="no">
-        <type>bool</type>
-        <definition>bool vrv::SvgDeviceContext::m_svgContentBoundingBoxes</definition>
-        <argsstring></argsstring>
-        <name>m_svgContentBoundingBoxes</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_committed</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -1470,143 +1392,520 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="411" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="411" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1a88f621fa5b159ddfc8c5ed63583c0a40" prot="private" static="no" mutable="no">
-        <type>bool</type>
-        <definition>bool vrv::SvgDeviceContext::m_svgViewBox</definition>
+      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1a607b8c5c9764ded03c3c4289eee5eb41" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int vrv::SvgDeviceContext::m_originX</definition>
         <argsstring></argsstring>
-        <name>m_svgViewBox</name>
+        <name>m_originX</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_originX</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="413" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="413" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="412" column="9" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="412" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1ac6160e09f01b8dc6c63e38436e58cb8f" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int vrv::SvgDeviceContext::m_originY</definition>
+        <argsstring></argsstring>
+        <name>m_originY</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_originY</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="412" column="19" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="412" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1a1f5cfe815974f2fc2a847ae700cb1b32" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int vrv::SvgDeviceContext::m_textY</definition>
+        <argsstring></argsstring>
+        <name>m_textY</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_textY</qualifiedname>
+        <briefdescription>
+<para>Current text baseline, used to express vertical moves as relative SVG dy values. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="414" column="9" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="414" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1ab4e044e2e4c9c0cd7333aabb6e4dac2d" prot="private" static="no" mutable="no">
+        <type>std::map&lt; std::string, std::set&lt; Resources::FaceStyle &gt; &gt;</type>
+        <definition>std::map&lt;std::string, std::set&lt;Resources::FaceStyle&gt; &gt; vrv::SvgDeviceContext::m_textFontFaces</definition>
+        <argsstring></argsstring>
+        <name>m_textFontFaces</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_textFontFaces</qualifiedname>
+        <briefdescription>
+<para>The text font families used, with the faces used, for embedding them in Commit(). </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="416" column="14" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="416" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1a3ce0387fd9f1fabe27422b2c0bd93214" prot="private" static="no" mutable="no">
+        <type>double</type>
+        <definition>double vrv::SvgDeviceContext::m_textCursorX</definition>
+        <argsstring></argsstring>
+        <name>m_textCursorX</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_textCursorX</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="418" column="12" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="418" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1a47eff5d8353d5b636e1be09305e892f1" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int vrv::SvgDeviceContext::m_textCursorY</definition>
+        <argsstring></argsstring>
+        <name>m_textCursorY</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_textCursorY</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="419" column="9" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="419" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1a6b16711546ac5d5a752d044a8d1bad5f" prot="private" static="no" mutable="no">
+        <type>double</type>
+        <definition>double vrv::SvgDeviceContext::m_textLineWidth</definition>
+        <argsstring></argsstring>
+        <name>m_textLineWidth</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_textLineWidth</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="420" column="12" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="420" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1afb9a7ad2526788102cafefb31b124213" prot="private" static="no" mutable="no">
+        <type>data_HORIZONTALALIGNMENT</type>
+        <definition>data_HORIZONTALALIGNMENT vrv::SvgDeviceContext::m_textAlignment</definition>
+        <argsstring></argsstring>
+        <name>m_textAlignment</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_textAlignment</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="421" column="30" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="421" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1a1dba36c24e206c83c064b2c84f30b7a5" prot="private" static="no" mutable="no">
+        <type>pugi::xml_node</type>
+        <definition>pugi::xml_node vrv::SvgDeviceContext::m_textLineNode</definition>
+        <argsstring></argsstring>
+        <name>m_textLineNode</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_textLineNode</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="422" column="20" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="422" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1a314938d5ead841249007bd5c8b0e5549" prot="private" static="no" mutable="no">
+        <type>std::vector&lt; std::pair&lt; const <ref refid="classvrv_1_1_glyph" kindref="compound">Glyph</ref> *, GlyphRef &gt; &gt;</type>
+        <definition>std::vector&lt;std::pair&lt;const Glyph *, GlyphRef&gt; &gt; vrv::SvgDeviceContext::m_smuflGlyphs</definition>
+        <argsstring></argsstring>
+        <name>m_smuflGlyphs</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_smuflGlyphs</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="444" column="17" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="444" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1ab64ad09f8bc1f99122d16261c787d808" prot="private" static="no" mutable="no">
+        <type>std::map&lt; std::string, int &gt;</type>
+        <definition>std::map&lt;std::string, int&gt; vrv::SvgDeviceContext::m_glyphCodeFontCounter</definition>
+        <argsstring></argsstring>
+        <name>m_glyphCodeFontCounter</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_glyphCodeFontCounter</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="445" column="14" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="445" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1ab1774bf1ce232d707d57432cf32a552c" prot="private" static="no" mutable="no">
+        <type>pugi::xml_document</type>
+        <definition>pugi::xml_document vrv::SvgDeviceContext::m_svgDoc</definition>
+        <argsstring></argsstring>
+        <name>m_svgDoc</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_svgDoc</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="448" column="24" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="448" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1a6bb969dc2bab4b2dc9861377a5924f1f" prot="private" static="no" mutable="no">
+        <type>pugi::xml_node</type>
+        <definition>pugi::xml_node vrv::SvgDeviceContext::m_svgNode</definition>
+        <argsstring></argsstring>
+        <name>m_svgNode</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_svgNode</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="449" column="20" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="449" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1a9b82e2625b53dcd637d53b0b8a397a96" prot="private" static="no" mutable="no">
+        <type>pugi::xml_node</type>
+        <definition>pugi::xml_node vrv::SvgDeviceContext::m_pageNode</definition>
+        <argsstring></argsstring>
+        <name>m_pageNode</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_pageNode</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="450" column="20" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="450" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1a79fab8345d12d615353d646d0fbc4977" prot="private" static="no" mutable="no">
+        <type>pugi::xml_node</type>
+        <definition>pugi::xml_node vrv::SvgDeviceContext::m_currentNode</definition>
+        <argsstring></argsstring>
+        <name>m_currentNode</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_currentNode</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="451" column="20" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="451" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1ab31fe6357db3d17a24c70852a152aeb9" prot="private" static="no" mutable="no">
+        <type>std::list&lt; pugi::xml_node &gt;</type>
+        <definition>std::list&lt;pugi::xml_node&gt; vrv::SvgDeviceContext::m_svgNodeStack</definition>
+        <argsstring></argsstring>
+        <name>m_svgNodeStack</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_svgNodeStack</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="452" column="15" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="452" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1ab822e7d9e232d42b57aa2d361c256b62" prot="private" static="no" mutable="no">
+        <type>std::map&lt; const <ref refid="classvrv_1_1_object" kindref="compound">Object</ref> *, pugi::xml_node &gt;</type>
+        <definition>std::map&lt;const Object *, pugi::xml_node&gt; vrv::SvgDeviceContext::m_graphicPlaceholders</definition>
+        <argsstring></argsstring>
+        <name>m_graphicPlaceholders</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_graphicPlaceholders</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="454" column="14" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="454" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1a6236849675c89929b5fc8f7790c32f6b" prot="private" static="no" mutable="no">
+        <type>std::map&lt; pugi::xml_node, FloatingSpanGraphic &gt;</type>
+        <definition>std::map&lt;pugi::xml_node, FloatingSpanGraphic&gt; vrv::SvgDeviceContext::m_floatingSpanGraphics</definition>
+        <argsstring></argsstring>
+        <name>m_floatingSpanGraphics</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_floatingSpanGraphics</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="460" column="14" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="460" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1a0c4a124f95be1529a2d6392253c70023" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool vrv::SvgDeviceContext::m_mmOutput</definition>
+        <argsstring></argsstring>
+        <name>m_mmOutput</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_mmOutput</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="463" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="463" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1ae076153409413acb47bb96c956887c94" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool vrv::SvgDeviceContext::m_showHidden</definition>
+        <argsstring></argsstring>
+        <name>m_showHidden</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_showHidden</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="465" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="465" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1a89043a67354672f664125a38335bb1a7" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool vrv::SvgDeviceContext::m_facsimile</definition>
+        <argsstring></argsstring>
+        <name>m_facsimile</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_facsimile</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="467" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="467" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1aeecbb65f37519370932e63cd3bfffe4b" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool vrv::SvgDeviceContext::m_svgBoundingBoxes</definition>
+        <argsstring></argsstring>
+        <name>m_svgBoundingBoxes</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_svgBoundingBoxes</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="469" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="469" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1ab12ac974a85bad184611cd9279a9fb7a" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool vrv::SvgDeviceContext::m_svgContentBoundingBoxes</definition>
+        <argsstring></argsstring>
+        <name>m_svgContentBoundingBoxes</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_svgContentBoundingBoxes</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="471" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="471" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1a2a86922c045d4054e1f1c9aea564c033" prot="private" static="no" mutable="no">
+        <type>std::set&lt; pugi::xml_node &gt;</type>
+        <definition>std::set&lt;pugi::xml_node&gt; vrv::SvgDeviceContext::m_boundingBoxNodes</definition>
+        <argsstring></argsstring>
+        <name>m_boundingBoxNodes</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_boundingBoxNodes</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="473" column="14" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="473" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1a88f621fa5b159ddfc8c5ed63583c0a40" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool vrv::SvgDeviceContext::m_svgViewBox</definition>
+        <argsstring></argsstring>
+        <name>m_svgViewBox</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_svgViewBox</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="475" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="475" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1a2c965223da045c62c00022bdc4bf8995" prot="private" static="no" mutable="no">
         <type>bool</type>
         <definition>bool vrv::SvgDeviceContext::m_html5</definition>
         <argsstring></argsstring>
         <name>m_html5</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_html5</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="415" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="415" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="477" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="477" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1a1bab58ca676db44ed4bacc143f039311" prot="private" static="no" mutable="no">
         <type>std::string</type>
         <definition>std::string vrv::SvgDeviceContext::m_css</definition>
         <argsstring></argsstring>
         <name>m_css</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_css</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="417" column="17" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="417" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="479" column="17" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="479" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1a1f6ffea4b845e159ade0bee1128efae2" prot="private" static="no" mutable="no">
         <type>std::multimap&lt; ClassId, std::string &gt;</type>
         <definition>std::multimap&lt;ClassId, std::string&gt; vrv::SvgDeviceContext::m_svgAdditionalAttributes</definition>
         <argsstring></argsstring>
         <name>m_svgAdditionalAttributes</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_svgAdditionalAttributes</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="419" column="19" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="419" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="481" column="19" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="481" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1a4d021b7be99fb6f19e3592761e578b6d" prot="private" static="no" mutable="no">
         <type>bool</type>
         <definition>bool vrv::SvgDeviceContext::m_formatRaw</definition>
         <argsstring></argsstring>
         <name>m_formatRaw</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_formatRaw</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="421" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="421" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="483" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="483" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1ac4284235e0e28ed932cfb8a7bd7fc9e9" prot="private" static="no" mutable="no">
         <type>bool</type>
         <definition>bool vrv::SvgDeviceContext::m_removeXlink</definition>
         <argsstring></argsstring>
         <name>m_removeXlink</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_removeXlink</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="423" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="423" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="485" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="485" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1ad6f5e5e9d2f6a58a113c1ffd4d2beccd" prot="private" static="no" mutable="no">
         <type>int</type>
         <definition>int vrv::SvgDeviceContext::m_indent</definition>
         <argsstring></argsstring>
         <name>m_indent</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_indent</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="425" column="9" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="425" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="487" column="9" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="487" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1a95699ee3b09839de430a3c546d03c12f" prot="private" static="no" mutable="no">
         <type>std::string</type>
         <definition>std::string vrv::SvgDeviceContext::m_glyphPostfixId</definition>
         <argsstring></argsstring>
         <name>m_glyphPostfixId</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_glyphPostfixId</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="427" column="17" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="427" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="489" column="17" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="489" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1a4cc67c7989c254ae30aa2a9955217267" prot="private" static="no" mutable="no">
         <type>option_SMUFLTEXTFONT</type>
         <definition>option_SMUFLTEXTFONT vrv::SvgDeviceContext::m_smuflTextFont</definition>
         <argsstring></argsstring>
         <name>m_smuflTextFont</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_smuflTextFont</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="429" column="26" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="429" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="491" column="26" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="491" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1a45287b1356a8ac6944a78096ef083b25" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool vrv::SvgDeviceContext::m_textEmbedFont</definition>
+        <argsstring></argsstring>
+        <name>m_textEmbedFont</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_textEmbedFont</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="493" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="493" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1a103a0745d2b08c0214d72930965612a1" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool vrv::SvgDeviceContext::m_textAsPaths</definition>
+        <argsstring></argsstring>
+        <name>m_textAsPaths</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_textAsPaths</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="495" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="495" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classvrv_1_1_svg_device_context_1afee663261898ba2445f1482ed73ce470" prot="private" static="no" mutable="no">
         <type>std::string</type>
         <definition>std::string vrv::SvgDeviceContext::m_docId</definition>
         <argsstring></argsstring>
         <name>m_docId</name>
+        <qualifiedname>vrv::SvgDeviceContext::m_docId</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="431" column="17" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="431" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="497" column="17" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="497" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1ab0a402361306d2957ab9be9ba2c24393" prot="public" static="no" const="no" explicit="no" inline="yes" virt="virtual">
         <type>bool</type>
         <definition>bool vrv::SvgDeviceContext::ApplyOffset</definition>
         <argsstring>() override</argsstring>
         <name>ApplyOffset</name>
+        <qualifiedname>vrv::SvgDeviceContext::ApplyOffset</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1a3e1c874b1a3f037f6dfda23e7c2647b9">ApplyOffset</reimplements>
         <briefdescription>
 <para>Indicate if offset should be applied. </para>
@@ -1615,13 +1914,70 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="118" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="118" bodyend="118"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="121" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="121" bodyend="121"/>
+      </memberdef>
+      <memberdef kind="function" id="classvrv_1_1_svg_device_context_1ad36227b979263a884e07fd451fc9370f" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void vrv::SvgDeviceContext::CreateGraphicPlaceholder</definition>
+        <argsstring>(Object *object, const std::string &amp;gClass, const std::string &amp;gId, View *view) override</argsstring>
+        <name>CreateGraphicPlaceholder</name>
+        <qualifiedname>vrv::SvgDeviceContext::CreateGraphicPlaceholder</qualifiedname>
+        <reimplements refid="classvrv_1_1_device_context_1a3599bd1688724bfa4a11ead025694eee">CreateGraphicPlaceholder</reimplements>
+        <param>
+          <type><ref refid="classvrv_1_1_object" kindref="compound">Object</ref> *</type>
+          <declname>object</declname>
+        </param>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>gClass</declname>
+        </param>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>gId</declname>
+        </param>
+        <param>
+          <type><ref refid="classvrv_1_1_view" kindref="compound">View</ref> *</type>
+          <declname>view</declname>
+        </param>
+        <briefdescription>
+<para>Create an empty graphic that will be resumed when the object is drawn. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="133" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a823718d6c5303bd32e0c53b444b66837" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void vrv::SvgDeviceContext::DrawGraphicBoundingBox</definition>
+        <argsstring>(Object *object, View *view) override</argsstring>
+        <name>DrawGraphicBoundingBox</name>
+        <qualifiedname>vrv::SvgDeviceContext::DrawGraphicBoundingBox</qualifiedname>
+        <reimplements refid="classvrv_1_1_device_context_1a8abe8142c1ea3e57e729e0e2e2d8b793">DrawGraphicBoundingBox</reimplements>
+        <param>
+          <type><ref refid="classvrv_1_1_object" kindref="compound">Object</ref> *</type>
+          <declname>object</declname>
+        </param>
+        <param>
+          <type><ref refid="classvrv_1_1_view" kindref="compound">View</ref> *</type>
+          <declname>view</declname>
+        </param>
+        <briefdescription>
+<para>Emit the current bounds when several positioners draw into the same graphic. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="135" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1ae747f2e0c21d2d1d777e8c429a909649" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::SetCustomGraphicColor</definition>
         <argsstring>(const std::string &amp;color) override</argsstring>
         <name>SetCustomGraphicColor</name>
+        <qualifiedname>vrv::SvgDeviceContext::SetCustomGraphicColor</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1a135649ef93deb35278b06dbc541b24d5">SetCustomGraphicColor</reimplements>
         <param>
           <type>const std::string &amp;</type>
@@ -1634,13 +1990,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="141" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="148" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1ad4787278c4b3bd9fc2ab8d72162223e5" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::SetCustomGraphicAttributes</definition>
         <argsstring>(const std::string &amp;data, const std::string &amp;value) override</argsstring>
         <name>SetCustomGraphicAttributes</name>
+        <qualifiedname>vrv::SvgDeviceContext::SetCustomGraphicAttributes</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1a38235e843ab93fa1fe79ec8af24e1f45">SetCustomGraphicAttributes</reimplements>
         <param>
           <type>const std::string &amp;</type>
@@ -1657,13 +2014,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="146" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="153" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1aa978c5f1995e03c72f491407086894eb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::AppendIdAndClass</definition>
         <argsstring>(const std::string &amp;gId, const std::string &amp;baseClass, const std::string &amp;addedClasses, GraphicID graphicID=PRIMARY)</argsstring>
         <name>AppendIdAndClass</name>
+        <qualifiedname>vrv::SvgDeviceContext::AppendIdAndClass</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>gId</declname>
@@ -1688,13 +2046,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="189" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="196" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a2f56ce603bd94fea5f23d21fa7117799" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::AppendAdditionalAttributes</definition>
         <argsstring>(Object *object)</argsstring>
         <name>AppendAdditionalAttributes</name>
+        <qualifiedname>vrv::SvgDeviceContext::AppendAdditionalAttributes</qualifiedname>
         <param>
           <type><ref refid="classvrv_1_1_object" kindref="compound">Object</ref> *</type>
           <declname>object</declname>
@@ -1706,46 +2065,65 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="195" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="202" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a9982cebfe646f247292b295840b7bb94" prot="public" static="no" const="no" explicit="no" inline="yes" virt="virtual">
         <type>bool</type>
         <definition>bool vrv::SvgDeviceContext::UseGlobalStyling</definition>
         <argsstring>() override</argsstring>
         <name>UseGlobalStyling</name>
+        <qualifiedname>vrv::SvgDeviceContext::UseGlobalStyling</qualifiedname>
         <reimplements refid="classvrv_1_1_device_context_1afd76f01c9742de3d4a0446f905b1003b">UseGlobalStyling</reimplements>
         <briefdescription>
-<para>In SVG use global styling but not with mm output (for pdf generation) </para>
+<para>In SVG use global styling but not with mm output (for pdf generation). </para>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="200" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="200" bodyend="200"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="207" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="207" bodyend="207"/>
+      </memberdef>
+      <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a91818dc3adf0df0716443849df390966" prot="public" static="no" const="no" explicit="no" inline="yes" virt="virtual">
+        <type>bool</type>
+        <definition>bool vrv::SvgDeviceContext::UseGlobalTextStyling</definition>
+        <argsstring>() override</argsstring>
+        <name>UseGlobalTextStyling</name>
+        <qualifiedname>vrv::SvgDeviceContext::UseGlobalTextStyling</qualifiedname>
+        <reimplements refid="classvrv_1_1_device_context_1aaf646e9fdd2ae01f7983605892ebcabe">UseGlobalTextStyling</reimplements>
+        <briefdescription>
+<para><ref refid="classvrv_1_1_text" kindref="compound">Text</ref> styles cannot be left to CSS when text is rendered as paths, and are needed for embedding the faces used. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="212" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="212" bodyend="212"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a57ff509fb8c71c3fd48092ba269cc159" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::SetMMOutput</definition>
         <argsstring>(bool mmOutput)</argsstring>
         <name>SetMMOutput</name>
+        <qualifiedname>vrv::SvgDeviceContext::SetMMOutput</qualifiedname>
         <param>
           <type>bool</type>
           <declname>mmOutput</declname>
         </param>
         <briefdescription>
-<para>Setting mm output flag (false by default) </para>
+<para>Setting mm output flag (false by default). </para>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="205" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="205" bodyend="205"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="217" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="217" bodyend="217"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a8b65f0e3f8f263b8c2d241e602c085f8" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::SetFacsimile</definition>
         <argsstring>(bool facsimile)</argsstring>
         <name>SetFacsimile</name>
+        <qualifiedname>vrv::SvgDeviceContext::SetFacsimile</qualifiedname>
         <param>
           <type>bool</type>
           <declname>facsimile</declname>
@@ -1756,152 +2134,142 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="207" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="207" bodyend="207"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="219" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="219" bodyend="219"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1aa924b39defc555046d658c2abe70d0d9" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::SvgDeviceContext::GetFacsimile</definition>
         <argsstring>()</argsstring>
         <name>GetFacsimile</name>
+        <qualifiedname>vrv::SvgDeviceContext::GetFacsimile</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="208" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="208" bodyend="208"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="220" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="220" bodyend="220"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1ace2cce516db295705b684cb761d1abf8" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::SetShowHidden</definition>
         <argsstring>(bool showHidden)</argsstring>
         <name>SetShowHidden</name>
+        <qualifiedname>vrv::SvgDeviceContext::SetShowHidden</qualifiedname>
         <param>
           <type>bool</type>
           <declname>showHidden</declname>
         </param>
         <briefdescription>
-<para>Setting show hidden flag (false by default) </para>
+<para>Setting show hidden flag (false by default). </para>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="213" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="213" bodyend="213"/>
-      </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a5c2758eb5a508b7ff8c7b359bd1f77e5" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
-        <type>void</type>
-        <definition>void vrv::SvgDeviceContext::SetUseLiberation</definition>
-        <argsstring>(bool useLiberation)</argsstring>
-        <name>SetUseLiberation</name>
-        <param>
-          <type>bool</type>
-          <declname>useLiberation</declname>
-        </param>
-        <briefdescription>
-<para>Setting use Liberation flag (false by default) </para>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="218" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="218" bodyend="218"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="225" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="225" bodyend="225"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1ae59f5620c868167fef4915c0dfe30618" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::SetSvgBoundingBoxes</definition>
         <argsstring>(bool svgBoundingBoxes)</argsstring>
         <name>SetSvgBoundingBoxes</name>
+        <qualifiedname>vrv::SvgDeviceContext::SetSvgBoundingBoxes</qualifiedname>
         <param>
           <type>bool</type>
           <declname>svgBoundingBoxes</declname>
         </param>
         <briefdescription>
-<para>Setting m_svgBoudingBoxes flag (false by default) </para>
+<para>Setting m_svgBoudingBoxes flag (false by default). </para>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="223" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="223" bodyend="223"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="230" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="230" bodyend="230"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a1c297f45536115b38383cff255fa1c5a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::SetSvgContentBoundingBoxes</definition>
         <argsstring>(bool svgContentBoundingBoxes)</argsstring>
         <name>SetSvgContentBoundingBoxes</name>
+        <qualifiedname>vrv::SvgDeviceContext::SetSvgContentBoundingBoxes</qualifiedname>
         <param>
           <type>bool</type>
           <declname>svgContentBoundingBoxes</declname>
         </param>
         <briefdescription>
-<para>Setting m_svgContentBoundingBoxes flag (false by default) </para>
+<para>Setting m_svgContentBoundingBoxes flag (false by default). </para>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="228" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="228" bodyend="231"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="235" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="235" bodyend="238"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a257b967c96a5cb94022707269a92e2f4" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::SetSvgViewBox</definition>
         <argsstring>(bool svgViewBox)</argsstring>
         <name>SetSvgViewBox</name>
+        <qualifiedname>vrv::SvgDeviceContext::SetSvgViewBox</qualifiedname>
         <param>
           <type>bool</type>
           <declname>svgViewBox</declname>
         </param>
         <briefdescription>
-<para>Setting m_svgViewBox flag (false by default) </para>
+<para>Setting m_svgViewBox flag (false by default). </para>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="236" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="236" bodyend="236"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="243" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="243" bodyend="243"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1adc6379479221d18e869b45fe29c563fe" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::SetHtml5</definition>
         <argsstring>(bool html5)</argsstring>
         <name>SetHtml5</name>
+        <qualifiedname>vrv::SvgDeviceContext::SetHtml5</qualifiedname>
         <param>
           <type>bool</type>
           <declname>html5</declname>
         </param>
         <briefdescription>
-<para>Setting m_html5 flag (false by default) </para>
+<para>Setting m_html5 flag (false by default). </para>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="241" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="241" bodyend="241"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="248" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="248" bodyend="248"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a28e178314d34a9d0876b23aa9972067c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::SetIndent</definition>
         <argsstring>(int indent)</argsstring>
         <name>SetIndent</name>
+        <qualifiedname>vrv::SvgDeviceContext::SetIndent</qualifiedname>
         <param>
           <type>int</type>
           <declname>indent</declname>
         </param>
         <briefdescription>
-<para>Setter for indent of the SVG (default is 3, -1 for tabs) </para>
+<para>Setter for indent of the SVG (default is 3, -1 for tabs). </para>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="246" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="246" bodyend="246"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="253" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="253" bodyend="253"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1aab1bed2bb0017a81a2feb4682c95c93c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::SetFormatRaw</definition>
         <argsstring>(bool rawFormat)</argsstring>
         <name>SetFormatRaw</name>
+        <qualifiedname>vrv::SvgDeviceContext::SetFormatRaw</qualifiedname>
         <param>
           <type>bool</type>
           <declname>rawFormat</declname>
@@ -1913,13 +2281,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="251" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="251" bodyend="251"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="258" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="258" bodyend="258"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1aabe3f920bbeacd0463372165d9f6a7e2" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::SetRemoveXlink</definition>
         <argsstring>(bool removeXlink)</argsstring>
         <name>SetRemoveXlink</name>
+        <qualifiedname>vrv::SvgDeviceContext::SetRemoveXlink</qualifiedname>
         <param>
           <type>bool</type>
           <declname>removeXlink</declname>
@@ -1931,13 +2300,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="256" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="256" bodyend="256"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="263" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="263" bodyend="263"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a25f3ff45496487556c367df1f167819c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::SetCss</definition>
         <argsstring>(const std::string &amp;css)</argsstring>
         <name>SetCss</name>
+        <qualifiedname>vrv::SvgDeviceContext::SetCss</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>css</declname>
@@ -1949,31 +2319,33 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="261" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="261" bodyend="265"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="268" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="268" bodyend="272"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1aa8aeaa9724dec8881fb302854c98b519" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::SetAdditionalAttributes</definition>
         <argsstring>(const std::vector&lt; std::string &gt; &amp;additionalAttributes)</argsstring>
         <name>SetAdditionalAttributes</name>
+        <qualifiedname>vrv::SvgDeviceContext::SetAdditionalAttributes</qualifiedname>
         <param>
           <type>const std::vector&lt; std::string &gt; &amp;</type>
           <declname>additionalAttributes</declname>
         </param>
         <briefdescription>
-<para>Copies additional attributes of defined elements to the SVG, each string in the form &quot;elementName@attribute&quot; (e.g., &quot;note@pname&quot;) </para>
+<para>Copies additional attributes of defined elements to the SVG, each string in the form &quot;elementName@attribute&quot; (e.g., &quot;note@pname&quot;). </para>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="271" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="271" bodyend="279"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="278" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="278" bodyend="286"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a278107f59bd0aa308352e1319fa05161" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::SetSmuflTextFont</definition>
         <argsstring>(option_SMUFLTEXTFONT smuflTextFont)</argsstring>
         <name>SetSmuflTextFont</name>
+        <qualifiedname>vrv::SvgDeviceContext::SetSmuflTextFont</qualifiedname>
         <param>
           <type>option_SMUFLTEXTFONT</type>
           <declname>smuflTextFont</declname>
@@ -1985,15 +2357,54 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="284" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="284" bodyend="284"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="291" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="291" bodyend="291"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-func">
+      <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a2b329795c6187baeeddc831782e1918e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void vrv::SvgDeviceContext::SetTextEmbedFont</definition>
+        <argsstring>(bool textEmbedFont)</argsstring>
+        <name>SetTextEmbedFont</name>
+        <qualifiedname>vrv::SvgDeviceContext::SetTextEmbedFont</qualifiedname>
+        <param>
+          <type>bool</type>
+          <declname>textEmbedFont</declname>
+        </param>
+        <briefdescription>
+<para>Setting the flag for embedding the text fonts used (false by default). </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="296" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="296" bodyend="296"/>
+      </memberdef>
+      <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a606793969633cdac6c7fc30ee530d6e1" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void vrv::SvgDeviceContext::SetTextAsPaths</definition>
+        <argsstring>(bool textAsPaths)</argsstring>
+        <name>SetTextAsPaths</name>
+        <qualifiedname>vrv::SvgDeviceContext::SetTextAsPaths</qualifiedname>
+        <param>
+          <type>bool</type>
+          <declname>textAsPaths</declname>
+        </param>
+        <briefdescription>
+<para>Setting the flag for rendering text as glyph paths instead of SVG text (false by default). </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="301" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="301" bodyend="301"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a98b9adbbd2c5998c9e219fbc51a89700" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool vrv::SvgDeviceContext::CopyFileToStream</definition>
         <argsstring>(const std::string &amp;filename, std::ostream &amp;dest)</argsstring>
         <name>CopyFileToStream</name>
+        <qualifiedname>vrv::SvgDeviceContext::CopyFileToStream</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>filename</declname>
@@ -2010,35 +2421,46 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="291" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="308" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a9c5ad4036cfe9cefc1e9cedd34eefd96" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a11e7011b60f320821c7ac3e6394c7f08" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
-        <definition>void vrv::SvgDeviceContext::DrawSvgBoundingBox</definition>
-        <argsstring>(Object *object, View *view)</argsstring>
-        <name>DrawSvgBoundingBox</name>
+        <definition>void vrv::SvgDeviceContext::StartBoundingBoxGraphic</definition>
+        <argsstring>(Object *object, const std::string &amp;gClass, const std::string &amp;gId, bool forSegment)</argsstring>
+        <name>StartBoundingBoxGraphic</name>
+        <qualifiedname>vrv::SvgDeviceContext::StartBoundingBoxGraphic</qualifiedname>
         <param>
           <type><ref refid="classvrv_1_1_object" kindref="compound">Object</ref> *</type>
           <declname>object</declname>
         </param>
         <param>
-          <type><ref refid="classvrv_1_1_view" kindref="compound">View</ref> *</type>
-          <declname>view</declname>
+          <type>const std::string &amp;</type>
+          <declname>gClass</declname>
+        </param>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>gId</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>forSegment</declname>
         </param>
         <briefdescription>
-<para>Internal method for drawing debug SVG bounding box. </para>
+<para>Internal method for starting the group of an SVG bounding box. </para>
         </briefdescription>
         <detaileddescription>
+<para>The group is never added within a text element and does not include the &lt;title&gt; of the object. </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="296" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="314" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1ad54ccf427dc297c450a39ae1bbf3ddf4" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::DrawSvgBoundingBoxRectangle</definition>
         <argsstring>(int x, int y, int width, int height)</argsstring>
         <name>DrawSvgBoundingBoxRectangle</name>
+        <qualifiedname>vrv::SvgDeviceContext::DrawSvgBoundingBoxRectangle</qualifiedname>
         <param>
           <type>int</type>
           <declname>x</declname>
@@ -2062,13 +2484,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="301" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="319" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a7abe1801d138c3b4c28bf0df55c27f1c" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::VrvTextFont</definition>
         <argsstring>()</argsstring>
         <name>VrvTextFont</name>
+        <qualifiedname>vrv::SvgDeviceContext::VrvTextFont</qualifiedname>
         <briefdescription>
 <para>Change the flag for indicating the use of the music font as text font. </para>
         </briefdescription>
@@ -2076,13 +2499,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="306" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="306" bodyend="306"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="324" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="324" bodyend="324"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1acd44e950a2c3446f70a4a13cc90eb17d" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::VrvTextFontFallback</definition>
         <argsstring>()</argsstring>
         <name>VrvTextFontFallback</name>
+        <qualifiedname>vrv::SvgDeviceContext::VrvTextFontFallback</qualifiedname>
         <briefdescription>
 <para>Change the flag for indicating the use of the fallback music font as text font. </para>
         </briefdescription>
@@ -2090,20 +2514,17 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="311" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="311" bodyend="311"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="329" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="329" bodyend="329"/>
       </memberdef>
-      <memberdef kind="function" id="classvrv_1_1_svg_device_context_1aadb63bf11317e6153369ef3baffc8df6" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="classvrv_1_1_svg_device_context_1ada36594a6b6559e3539676b7a59946c6" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
-        <definition>void vrv::SvgDeviceContext::IncludeTextFont</definition>
-        <argsstring>(const std::string &amp;fontname, const Resources *resources)</argsstring>
-        <name>IncludeTextFont</name>
+        <definition>void vrv::SvgDeviceContext::IncludeMusicTextFont</definition>
+        <argsstring>(const std::string &amp;fontname)</argsstring>
+        <name>IncludeMusicTextFont</name>
+        <qualifiedname>vrv::SvgDeviceContext::IncludeMusicTextFont</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>fontname</declname>
-        </param>
-        <param>
-          <type>const <ref refid="classvrv_1_1_resources" kindref="compound">Resources</ref> *</type>
-          <declname>resources</declname>
         </param>
         <briefdescription>
 <para>Include the smufl text font either embedded or linked depending on m_smuflTextFont. </para>
@@ -2112,13 +2533,65 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="316" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="334" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a97411121152fedc75369481a7be4446e" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void vrv::SvgDeviceContext::IncludeTextFontFaces</definition>
+        <argsstring>(const std::string &amp;family, const std::set&lt; Resources::FaceStyle &gt; &amp;faceStyles)</argsstring>
+        <name>IncludeTextFontFaces</name>
+        <qualifiedname>vrv::SvgDeviceContext::IncludeTextFontFaces</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>family</declname>
+        </param>
+        <param>
+          <type>const std::set&lt; Resources::FaceStyle &gt; &amp;</type>
+          <declname>faceStyles</declname>
+        </param>
+        <briefdescription>
+<para>Include the registered faces of a text font family used as base64 @font-face rules. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="339" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classvrv_1_1_svg_device_context_1adbac6a0ca1a7bcc96a233df806db25e7" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void vrv::SvgDeviceContext::AppendFontFace</definition>
+        <argsstring>(const std::string &amp;family, const FontStore::FontFile &amp;file, std::string src=&quot;&quot;)</argsstring>
+        <name>AppendFontFace</name>
+        <qualifiedname>vrv::SvgDeviceContext::AppendFontFace</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>family</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structvrv_1_1_font_store_1_1_font_file" kindref="compound">FontStore::FontFile</ref> &amp;</type>
+          <declname>file</declname>
+        </param>
+        <param>
+          <type>std::string</type>
+          <declname>src</declname>
+          <defval>&quot;&quot;</defval>
+        </param>
+        <briefdescription>
+<para>Append a @font-face rule for a font file, which is embedded unless a source URL is given. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="344" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a3e68dbf24a6bf3cbb8abafca27d8119e" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::Commit</definition>
         <argsstring>(bool xml_declaration)</argsstring>
         <name>Commit</name>
+        <qualifiedname>vrv::SvgDeviceContext::Commit</qualifiedname>
         <param>
           <type>bool</type>
           <declname>xml_declaration</declname>
@@ -2131,13 +2604,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="322" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="350" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a35c5c359ed81608d498925ce4a5e43a4" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::WriteLine</definition>
         <argsstring>(std::string)</argsstring>
         <name>WriteLine</name>
+        <qualifiedname>vrv::SvgDeviceContext::WriteLine</qualifiedname>
         <param>
           <type>std::string</type>
         </param>
@@ -2147,13 +2621,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="324" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="352" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1aff192181dab1d95ee1e813621281544b" prot="private" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>std::string</type>
         <definition>std::string vrv::SvgDeviceContext::GetColor</definition>
         <argsstring>(int color) const</argsstring>
         <name>GetColor</name>
+        <qualifiedname>vrv::SvgDeviceContext::GetColor</qualifiedname>
         <param>
           <type>int</type>
           <declname>color</declname>
@@ -2164,13 +2639,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="326" column="17"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="354" column="17"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a1f95cd2ecaf74197c2c254e71e5b04d6" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>pugi::xml_node</type>
         <definition>pugi::xml_node vrv::SvgDeviceContext::AddChild</definition>
         <argsstring>(std::string name)</argsstring>
         <name>AddChild</name>
+        <qualifiedname>vrv::SvgDeviceContext::AddChild</qualifiedname>
         <param>
           <type>std::string</type>
           <declname>name</declname>
@@ -2181,13 +2657,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="328" column="20"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="356" column="20"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a82c9426e6a25b8a9dac3867158e458b1" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void vrv::SvgDeviceContext::PrefixCssRules</definition>
         <argsstring>(std::string &amp;rules)</argsstring>
         <name>PrefixCssRules</name>
+        <qualifiedname>vrv::SvgDeviceContext::PrefixCssRules</qualifiedname>
         <param>
           <type>std::string &amp;</type>
           <declname>rules</declname>
@@ -2199,13 +2676,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="342" column="10"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="370" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classvrv_1_1_svg_device_context_1a142b148695f42496a64e951843ee4adc" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>const std::string</type>
         <definition>const std::string vrv::SvgDeviceContext::InsertGlyphRef</definition>
         <argsstring>(const Glyph *glyph)</argsstring>
         <name>InsertGlyphRef</name>
+        <qualifiedname>vrv::SvgDeviceContext::InsertGlyphRef</qualifiedname>
         <param>
           <type>const <ref refid="classvrv_1_1_glyph" kindref="compound">Glyph</ref> *</type>
           <declname>glyph</declname>
@@ -2216,9 +2694,34 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="389" column="23"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="443" column="23"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
+    <sectiondef kind="private-static-func">
+      <memberdef kind="function" id="classvrv_1_1_svg_device_context_1aaf90b9ddf1e29538508e8fb4a3b8d2d4" prot="private" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>static bool vrv::SvgDeviceContext::IsInFontFamilyList</definition>
+        <argsstring>(const std::string &amp;fontFamilyList, const std::string &amp;family)</argsstring>
+        <name>IsInFontFamilyList</name>
+        <qualifiedname>vrv::SvgDeviceContext::IsInFontFamilyList</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>fontFamilyList</declname>
+        </param>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>family</declname>
+        </param>
+        <briefdescription>
+<para>Check if a family is in a font-family list with fallbacks (e.g., &quot;Times, Tinos, serif&quot;). </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="388" column="17"/>
+      </memberdef>
+    </sectiondef>
     <briefdescription>
 <para>This class implements a drawing context for generating SVG files. </para>
     </briefdescription>
@@ -2226,29 +2729,23 @@
 <para>The music font is embedded by incorporating ./data/[fontname]/[glyph].xml glyphs within the SVG file. </para>
     </detaileddescription>
     <inheritancegraph>
+      <node id="2">
+        <label>vrv::DeviceContext</label>
+        <link refid="classvrv_1_1_device_context"/>
+      </node>
       <node id="1">
         <label>vrv::SvgDeviceContext</label>
         <link refid="classvrv_1_1_svg_device_context"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
-      <node id="2">
-        <label>vrv::DeviceContext</label>
-        <link refid="classvrv_1_1_device_context"/>
-      </node>
     </inheritancegraph>
     <collaborationgraph>
-      <node id="3">
-        <label>vrv::Zone</label>
-        <link refid="classvrv_1_1_zone"/>
-        <childnode refid="4" relation="public-inheritance">
-        </childnode>
-        <childnode refid="6" relation="public-inheritance">
-        </childnode>
-        <childnode refid="7" relation="public-inheritance">
-        </childnode>
-        <childnode refid="8" relation="public-inheritance">
-        </childnode>
+      <node id="7">
+        <label>AttCoordinated</label>
+      </node>
+      <node id="8">
+        <label>AttCoordinatedUl</label>
       </node>
       <node id="6">
         <label>AttTyped</label>
@@ -2256,18 +2753,6 @@
       <node id="5">
         <label>vrv::BoundingBox</label>
         <link refid="classvrv_1_1_bounding_box"/>
-      </node>
-      <node id="8">
-        <label>AttCoordinatedUl</label>
-      </node>
-      <node id="1">
-        <label>vrv::SvgDeviceContext</label>
-        <link refid="classvrv_1_1_svg_device_context"/>
-        <childnode refid="2" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="7">
-        <label>AttCoordinated</label>
       </node>
       <node id="2">
         <label>vrv::DeviceContext</label>
@@ -2282,13 +2767,32 @@
         <childnode refid="5" relation="public-inheritance">
         </childnode>
       </node>
+      <node id="1">
+        <label>vrv::SvgDeviceContext</label>
+        <link refid="classvrv_1_1_svg_device_context"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>vrv::Zone</label>
+        <link refid="classvrv_1_1_zone"/>
+        <childnode refid="4" relation="public-inheritance">
+        </childnode>
+        <childnode refid="6" relation="public-inheritance">
+        </childnode>
+        <childnode refid="7" relation="public-inheritance">
+        </childnode>
+        <childnode refid="8" relation="public-inheritance">
+        </childnode>
+      </node>
     </collaborationgraph>
-    <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="39" column="1" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="39" bodyend="432"/>
+    <location file="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" line="42" column="1" bodyfile="/home/runner/work/verovio/verovio/include/vrv/svgdevicecontext.h" bodystart="42" bodyend="498"/>
     <listofallmembers>
       <member refid="classvrv_1_1_svg_device_context_1a1f95cd2ecaf74197c2c254e71e5b04d6" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>AddChild</name></member>
       <member refid="classvrv_1_1_svg_device_context_1a1104b099bf2419013d2c790e0e4ac292" prot="public" virt="virtual"><scope>vrv::SvgDeviceContext</scope><name>AddDescription</name></member>
       <member refid="classvrv_1_1_svg_device_context_1aa6570014062a3eab57cfeafac933edbe" prot="public" virt="virtual"><scope>vrv::SvgDeviceContext</scope><name>AddGraphicClass</name></member>
       <member refid="classvrv_1_1_svg_device_context_1a2f56ce603bd94fea5f23d21fa7117799" prot="public" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>AppendAdditionalAttributes</name></member>
+      <member refid="classvrv_1_1_svg_device_context_1adbac6a0ca1a7bcc96a233df806db25e7" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>AppendFontFace</name></member>
       <member refid="classvrv_1_1_svg_device_context_1aa978c5f1995e03c72f491407086894eb" prot="public" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>AppendIdAndClass</name></member>
       <member refid="classvrv_1_1_svg_device_context_1a396f5dbd47acc0900cc12b6afec02408" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>AppendStrokeDashArray</name></member>
       <member refid="classvrv_1_1_svg_device_context_1ae8ccd1ac1be92568a27e76a4c1e3e5ac" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>AppendStrokeLineCap</name></member>
@@ -2296,6 +2800,7 @@
       <member refid="classvrv_1_1_svg_device_context_1ab0a402361306d2957ab9be9ba2c24393" prot="public" virt="virtual"><scope>vrv::SvgDeviceContext</scope><name>ApplyOffset</name></member>
       <member refid="classvrv_1_1_svg_device_context_1a3e68dbf24a6bf3cbb8abafca27d8119e" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>Commit</name></member>
       <member refid="classvrv_1_1_svg_device_context_1a98b9adbbd2c5998c9e219fbc51a89700" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>CopyFileToStream</name></member>
+      <member refid="classvrv_1_1_svg_device_context_1ad36227b979263a884e07fd451fc9370f" prot="public" virt="virtual"><scope>vrv::SvgDeviceContext</scope><name>CreateGraphicPlaceholder</name></member>
       <member refid="classvrv_1_1_device_context_1a48b74c4a9ba8bb520dab35be4b7e2ff3" prot="public" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>DeactivateGraphic</name></member>
       <member refid="classvrv_1_1_device_context_1a872fc5700311884640e4956cac4a26a9" prot="public" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>DeactivateGraphicX</name></member>
       <member refid="classvrv_1_1_device_context_1a9843522526eee72a9db4cc5ab566f943" prot="public" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>DeactivateGraphicY</name></member>
@@ -2308,6 +2813,7 @@
       <member refid="classvrv_1_1_svg_device_context_1af1898bfdc5d179afcbec9456634c932d" prot="public" virt="virtual"><scope>vrv::SvgDeviceContext</scope><name>DrawCubicBezierPathFilled</name></member>
       <member refid="classvrv_1_1_svg_device_context_1a529662dd7b2d84d74c36d0d02efc2fe4" prot="public" virt="virtual"><scope>vrv::SvgDeviceContext</scope><name>DrawEllipse</name></member>
       <member refid="classvrv_1_1_svg_device_context_1ad8e628ec63c6a7c3fb93cc9f2ea2d465" prot="public" virt="virtual"><scope>vrv::SvgDeviceContext</scope><name>DrawEllipticArc</name></member>
+      <member refid="classvrv_1_1_svg_device_context_1a823718d6c5303bd32e0c53b444b66837" prot="public" virt="virtual"><scope>vrv::SvgDeviceContext</scope><name>DrawGraphicBoundingBox</name></member>
       <member refid="classvrv_1_1_svg_device_context_1a4705b98e132f5675a093b9bb824eb35a" prot="public" virt="virtual"><scope>vrv::SvgDeviceContext</scope><name>DrawGraphicUri</name></member>
       <member refid="classvrv_1_1_svg_device_context_1abdd9a2a2379508112c59f3848e798e11" prot="public" virt="virtual"><scope>vrv::SvgDeviceContext</scope><name>DrawLine</name></member>
       <member refid="classvrv_1_1_svg_device_context_1a39c5cefcde73bdea9179e39f8a6a6f19" prot="public" virt="virtual"><scope>vrv::SvgDeviceContext</scope><name>DrawMusicText</name></member>
@@ -2319,25 +2825,28 @@
       <member refid="classvrv_1_1_svg_device_context_1ac4bbc65fbdf314bf7d8150cdcd2b84d4" prot="public" virt="virtual"><scope>vrv::SvgDeviceContext</scope><name>DrawRotatedText</name></member>
       <member refid="classvrv_1_1_svg_device_context_1a63fb322b5382384cab8b784a5318ade9" prot="public" virt="virtual"><scope>vrv::SvgDeviceContext</scope><name>DrawRoundedRectangle</name></member>
       <member refid="classvrv_1_1_svg_device_context_1ad7c3d96f0a2aa3446c9fbd4ce282d43f" prot="public" virt="virtual"><scope>vrv::SvgDeviceContext</scope><name>DrawSpline</name></member>
-      <member refid="classvrv_1_1_svg_device_context_1a9c5ad4036cfe9cefc1e9cedd34eefd96" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>DrawSvgBoundingBox</name></member>
       <member refid="classvrv_1_1_svg_device_context_1ad54ccf427dc297c450a39ae1bbf3ddf4" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>DrawSvgBoundingBoxRectangle</name></member>
       <member refid="classvrv_1_1_svg_device_context_1a9b499f80817f838c388edc2d29bc4c0d" prot="public" virt="virtual"><scope>vrv::SvgDeviceContext</scope><name>DrawSvgShape</name></member>
       <member refid="classvrv_1_1_svg_device_context_1a5a1276fd6b78197f8430b0c7a02eb4be" prot="public" virt="virtual"><scope>vrv::SvgDeviceContext</scope><name>DrawText</name></member>
+      <member refid="classvrv_1_1_svg_device_context_1a1804ebbd42fb8211901c565576104f46" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>DrawTextAsPaths</name></member>
+      <member refid="classvrv_1_1_svg_device_context_1a9d2e282acbbe5d87c2440477090d2a80" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>DrawTextAsTspan</name></member>
       <member refid="classvrv_1_1_svg_device_context_1ad5bbd67aeec1b31c48ffeeaa4c02f12c" prot="public" virt="virtual"><scope>vrv::SvgDeviceContext</scope><name>EndCustomGraphic</name></member>
       <member refid="classvrv_1_1_svg_device_context_1a16eced8fcf0d3d3d04f1666429a45062" prot="public" virt="virtual"><scope>vrv::SvgDeviceContext</scope><name>EndGraphic</name></member>
       <member refid="classvrv_1_1_svg_device_context_1afef3eca51c26e35fe3f72d12e2d43840" prot="public" virt="virtual"><scope>vrv::SvgDeviceContext</scope><name>EndPage</name></member>
       <member refid="classvrv_1_1_svg_device_context_1a4725cccebdad6e2add2b59a9e50a39d4" prot="public" virt="virtual"><scope>vrv::SvgDeviceContext</scope><name>EndResumedGraphic</name></member>
       <member refid="classvrv_1_1_svg_device_context_1a85c3f19fc88c23fe1cfa4d9d168ad24c" prot="public" virt="virtual"><scope>vrv::SvgDeviceContext</scope><name>EndText</name></member>
       <member refid="classvrv_1_1_svg_device_context_1a8136fc784d6fb5ae5d1006f55800ee3a" prot="public" virt="virtual"><scope>vrv::SvgDeviceContext</scope><name>EndTextGraphic</name></member>
-      <member refid="classvrv_1_1_device_context_1ad84a1087282a4d2fb59608b7d7be52e3" prot="public" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>GetBaseSize</name></member>
+      <member refid="classvrv_1_1_svg_device_context_1a0f325fcdaacc5a3f778cc80060d41697" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>FinishTextLine</name></member>
+      <member refid="classvrv_1_1_device_context_1a78aeaef0b21795c00f4fa401e7a8d7a6" prot="public" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>GetBaseSize</name></member>
       <member refid="classvrv_1_1_device_context_1ae75546b4b0f092e4ccf2f38c6f095647" prot="public" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>GetClassId</name></member>
       <member refid="classvrv_1_1_svg_device_context_1aff192181dab1d95ee1e813621281544b" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>GetColor</name></member>
       <member refid="classvrv_1_1_device_context_1acdebf9a4d984c79b202251461b51262f" prot="public" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>GetContentHeight</name></member>
       <member refid="classvrv_1_1_svg_device_context_1aa924b39defc555046d658c2abe70d0d9" prot="public" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>GetFacsimile</name></member>
-      <member refid="classvrv_1_1_device_context_1acd0ad30e8097f77c67038758a14bd45e" prot="public" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>GetFont</name></member>
+      <member refid="classvrv_1_1_device_context_1a29a725ad21be3a7886c73d78899e3393" prot="public" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>GetFont</name></member>
       <member refid="classvrv_1_1_device_context_1a88705a2a673cfaf4e7ab3b40e0a9bdab" prot="public" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>GetHeight</name></member>
       <member refid="classvrv_1_1_svg_device_context_1abfd6840cd5d0da3d098847a5640ac5f7" prot="public" virt="virtual"><scope>vrv::SvgDeviceContext</scope><name>GetLogicalOrigin</name></member>
-      <member refid="classvrv_1_1_device_context_1a0b80390c8eef092e088b652a045576ab" prot="public" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>GetResources</name></member>
+      <member refid="classvrv_1_1_device_context_1add3f8f7311be33418da67be3ff905847" prot="public" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>GetMusicGlyph</name></member>
+      <member refid="classvrv_1_1_device_context_1a3151a5cf30786ebabf16b9e16cfe604e" prot="public" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>GetResources</name></member>
       <member refid="classvrv_1_1_device_context_1abab5b52aabcc001b86de218ee64234f0" prot="public" virt="virtual"><scope>vrv::SvgDeviceContext</scope><name>GetSmuflTextExtent</name></member>
       <member refid="classvrv_1_1_svg_device_context_1a49eb15ae209f1ab05b072c5fb9589d3a" prot="public" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>GetStringSVG</name></member>
       <member refid="classvrv_1_1_device_context_1a7e4be7f3e0c8fded20dfdb6dd8a06467" prot="public" virt="virtual"><scope>vrv::SvgDeviceContext</scope><name>GetTextExtent</name></member>
@@ -2348,19 +2857,24 @@
       <member refid="classvrv_1_1_device_context_1aaaa955faca44e2c5f870b3aa08a66ee0" prot="public" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>GetWidth</name></member>
       <member refid="classvrv_1_1_device_context_1a90a1ed33fd0dac78a8289659200c0926" prot="public" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>HasFont</name></member>
       <member refid="classvrv_1_1_device_context_1afbe4b0353109d59def684327743a32f8" prot="public" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>HasResources</name></member>
-      <member refid="classvrv_1_1_svg_device_context_1aadb63bf11317e6153369ef3baffc8df6" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>IncludeTextFont</name></member>
+      <member refid="classvrv_1_1_svg_device_context_1ada36594a6b6559e3539676b7a59946c6" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>IncludeMusicTextFont</name></member>
+      <member refid="classvrv_1_1_svg_device_context_1a97411121152fedc75369481a7be4446e" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>IncludeTextFontFaces</name></member>
       <member refid="classvrv_1_1_svg_device_context_1a142b148695f42496a64e951843ee4adc" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>InsertGlyphRef</name></member>
       <member refid="classvrv_1_1_device_context_1aecf9ed01e0d0c5e6f64f8b90c3e4bedd" prot="public" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>Is</name></member>
+      <member refid="classvrv_1_1_svg_device_context_1aaf90b9ddf1e29538508e8fb4a3b8d2d4" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>IsInFontFamilyList</name></member>
+      <member refid="classvrv_1_1_svg_device_context_1a2a86922c045d4054e1f1c9aea564c033" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>m_boundingBoxNodes</name></member>
       <member refid="classvrv_1_1_device_context_1a2bedf53d6716b9a0a095eab4d36c2ec1" prot="protected" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>m_brushStack</name></member>
       <member refid="classvrv_1_1_svg_device_context_1ab1fab10d547c9871ec5dbf3cf769cf3a" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>m_committed</name></member>
       <member refid="classvrv_1_1_svg_device_context_1a1bab58ca676db44ed4bacc143f039311" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>m_css</name></member>
       <member refid="classvrv_1_1_svg_device_context_1a79fab8345d12d615353d646d0fbc4977" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>m_currentNode</name></member>
       <member refid="classvrv_1_1_svg_device_context_1afee663261898ba2445f1482ed73ce470" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>m_docId</name></member>
       <member refid="classvrv_1_1_svg_device_context_1a89043a67354672f664125a38335bb1a7" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>m_facsimile</name></member>
+      <member refid="classvrv_1_1_svg_device_context_1a6236849675c89929b5fc8f7790c32f6b" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>m_floatingSpanGraphics</name></member>
       <member refid="classvrv_1_1_device_context_1a15965e5f7cd0e4dfc75fe44ef7f5ac72" prot="protected" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>m_fontStack</name></member>
       <member refid="classvrv_1_1_svg_device_context_1a4d021b7be99fb6f19e3592761e578b6d" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>m_formatRaw</name></member>
       <member refid="classvrv_1_1_svg_device_context_1ab64ad09f8bc1f99122d16261c787d808" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>m_glyphCodeFontCounter</name></member>
       <member refid="classvrv_1_1_svg_device_context_1a95699ee3b09839de430a3c546d03c12f" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>m_glyphPostfixId</name></member>
+      <member refid="classvrv_1_1_svg_device_context_1ab822e7d9e232d42b57aa2d361c256b62" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>m_graphicPlaceholders</name></member>
       <member refid="classvrv_1_1_svg_device_context_1a2c965223da045c62c00022bdc4bf8995" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>m_html5</name></member>
       <member refid="classvrv_1_1_svg_device_context_1ad6f5e5e9d2f6a58a113c1ffd4d2beccd" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>m_indent</name></member>
       <member refid="classvrv_1_1_device_context_1a07ec2ee8e4d62cd3adb5459f9cd62a67" prot="protected" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>m_isDeactivatedX</name></member>
@@ -2383,8 +2897,15 @@
       <member refid="classvrv_1_1_svg_device_context_1a6bb969dc2bab4b2dc9861377a5924f1f" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>m_svgNode</name></member>
       <member refid="classvrv_1_1_svg_device_context_1ab31fe6357db3d17a24c70852a152aeb9" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>m_svgNodeStack</name></member>
       <member refid="classvrv_1_1_svg_device_context_1a88f621fa5b159ddfc8c5ed63583c0a40" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>m_svgViewBox</name></member>
+      <member refid="classvrv_1_1_svg_device_context_1afb9a7ad2526788102cafefb31b124213" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>m_textAlignment</name></member>
+      <member refid="classvrv_1_1_svg_device_context_1a103a0745d2b08c0214d72930965612a1" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>m_textAsPaths</name></member>
+      <member refid="classvrv_1_1_svg_device_context_1a3ce0387fd9f1fabe27422b2c0bd93214" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>m_textCursorX</name></member>
+      <member refid="classvrv_1_1_svg_device_context_1a47eff5d8353d5b636e1be09305e892f1" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>m_textCursorY</name></member>
+      <member refid="classvrv_1_1_svg_device_context_1a45287b1356a8ac6944a78096ef083b25" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>m_textEmbedFont</name></member>
+      <member refid="classvrv_1_1_svg_device_context_1ab4e044e2e4c9c0cd7333aabb6e4dac2d" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>m_textFontFaces</name></member>
+      <member refid="classvrv_1_1_svg_device_context_1a1dba36c24e206c83c064b2c84f30b7a5" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>m_textLineNode</name></member>
+      <member refid="classvrv_1_1_svg_device_context_1a6b16711546ac5d5a752d044a8d1bad5f" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>m_textLineWidth</name></member>
       <member refid="classvrv_1_1_svg_device_context_1a1f5cfe815974f2fc2a847ae700cb1b32" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>m_textY</name></member>
-      <member refid="classvrv_1_1_svg_device_context_1a1c1d608fa0fdc30475554b89a0c7a5b5" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>m_useLiberation</name></member>
       <member refid="classvrv_1_1_svg_device_context_1af84feb2682aac7ee6fce6f4fe847ed61" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>m_vrvTextFont</name></member>
       <member refid="classvrv_1_1_svg_device_context_1a09123acea6322a086d28186023186600" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>m_vrvTextFontFallback</name></member>
       <member refid="classvrv_1_1_svg_device_context_1a6906aaca37890d3807c1ade7084a21fe" prot="public" virt="virtual"><scope>vrv::SvgDeviceContext</scope><name>MoveTextTo</name></member>
@@ -2426,12 +2947,14 @@
       <member refid="classvrv_1_1_svg_device_context_1ae59f5620c868167fef4915c0dfe30618" prot="public" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>SetSvgBoundingBoxes</name></member>
       <member refid="classvrv_1_1_svg_device_context_1a1c297f45536115b38383cff255fa1c5a" prot="public" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>SetSvgContentBoundingBoxes</name></member>
       <member refid="classvrv_1_1_svg_device_context_1a257b967c96a5cb94022707269a92e2f4" prot="public" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>SetSvgViewBox</name></member>
+      <member refid="classvrv_1_1_svg_device_context_1a606793969633cdac6c7fc30ee530d6e1" prot="public" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>SetTextAsPaths</name></member>
       <member refid="classvrv_1_1_svg_device_context_1acc066c9f753fe702c0f05f1729ea7876" prot="public" virt="virtual"><scope>vrv::SvgDeviceContext</scope><name>SetTextBackground</name></member>
+      <member refid="classvrv_1_1_svg_device_context_1a2b329795c6187baeeddc831782e1918e" prot="public" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>SetTextEmbedFont</name></member>
       <member refid="classvrv_1_1_svg_device_context_1a808bd2c543af0b56bc0ab0742c32e5db" prot="public" virt="virtual"><scope>vrv::SvgDeviceContext</scope><name>SetTextForeground</name></member>
-      <member refid="classvrv_1_1_svg_device_context_1a5c2758eb5a508b7ff8c7b359bd1f77e5" prot="public" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>SetUseLiberation</name></member>
       <member refid="classvrv_1_1_device_context_1a667b03b2f73ad526b6eca886a06a27a1" prot="public" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>SetUserScale</name></member>
       <member refid="classvrv_1_1_device_context_1a510a15d197c0f4e78900c8dae1a2e13a" prot="public" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>SetViewBoxFactor</name></member>
       <member refid="classvrv_1_1_device_context_1a60ab4809a1030d0445c6998daf06efcd" prot="public" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>SetWidth</name></member>
+      <member refid="classvrv_1_1_svg_device_context_1a11e7011b60f320821c7ac3e6394c7f08" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>StartBoundingBoxGraphic</name></member>
       <member refid="classvrv_1_1_svg_device_context_1a8fd57d6656b607b95b96739bdfb6a128" prot="public" virt="virtual"><scope>vrv::SvgDeviceContext</scope><name>StartCustomGraphic</name></member>
       <member refid="classvrv_1_1_svg_device_context_1af004f015646e8aaeb637504b932cf0cd" prot="public" virt="virtual"><scope>vrv::SvgDeviceContext</scope><name>StartGraphic</name></member>
       <member refid="classvrv_1_1_svg_device_context_1a25df7dabeece7afc21b9e35a3ab97710" prot="public" virt="virtual"><scope>vrv::SvgDeviceContext</scope><name>StartPage</name></member>
@@ -2439,6 +2962,7 @@
       <member refid="classvrv_1_1_svg_device_context_1ad4cd0f57880e1d39f4d27f2920855827" prot="public" virt="virtual"><scope>vrv::SvgDeviceContext</scope><name>StartTextGraphic</name></member>
       <member refid="classvrv_1_1_svg_device_context_1a727ac745356e3376007c8c0490c9871f" prot="public" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>SvgDeviceContext</name></member>
       <member refid="classvrv_1_1_svg_device_context_1a9982cebfe646f247292b295840b7bb94" prot="public" virt="virtual"><scope>vrv::SvgDeviceContext</scope><name>UseGlobalStyling</name></member>
+      <member refid="classvrv_1_1_svg_device_context_1a91818dc3adf0df0716443849df390966" prot="public" virt="virtual"><scope>vrv::SvgDeviceContext</scope><name>UseGlobalTextStyling</name></member>
       <member refid="classvrv_1_1_svg_device_context_1a7abe1801d138c3b4c28bf0df55c27f1c" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>VrvTextFont</name></member>
       <member refid="classvrv_1_1_svg_device_context_1acd44e950a2c3446f70a4a13cc90eb17d" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>VrvTextFontFallback</name></member>
       <member refid="classvrv_1_1_svg_device_context_1a35c5c359ed81608d498925ce4a5e43a4" prot="private" virt="non-virtual"><scope>vrv::SvgDeviceContext</scope><name>WriteLine</name></member>

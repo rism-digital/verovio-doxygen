@@ -1,16 +1,18 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.1" xml:lang="en-US">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
   <compounddef id="classvrv_1_1_prepare_pedals_functor" kind="class" language="C++" prot="public">
     <compoundname>vrv::PreparePedalsFunctor</compoundname>
     <basecompoundref refid="classvrv_1_1_doc_functor" prot="public" virt="non-virtual">vrv::DocFunctor</basecompoundref>
     <includes refid="preparedatafunctor_8h" local="no">preparedatafunctor.h</includes>
-      <sectiondef kind="user-defined">
+    <innerclass refid="structvrv_1_1_prepare_pedals_functor_1_1_active_pedal_segment" prot="private">vrv::PreparePedalsFunctor::ActivePedalSegment</innerclass>
+    <sectiondef kind="user-defined">
       <header>Constructors, destructors</header>
       <memberdef kind="function" id="classvrv_1_1_prepare_pedals_functor_1a707c18dacfa05531d004718cdbce67a4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>vrv::PreparePedalsFunctor::PreparePedalsFunctor</definition>
         <argsstring>(Doc *doc)</argsstring>
         <name>PreparePedalsFunctor</name>
+        <qualifiedname>vrv::PreparePedalsFunctor::PreparePedalsFunctor</qualifiedname>
         <param>
           <type><ref refid="classvrv_1_1_doc" kindref="compound">Doc</ref> *</type>
           <declname>doc</declname>
@@ -28,6 +30,7 @@
         <definition>virtual vrv::PreparePedalsFunctor::~PreparePedalsFunctor</definition>
         <argsstring>()=default</argsstring>
         <name>~PreparePedalsFunctor</name>
+        <qualifiedname>vrv::PreparePedalsFunctor::~PreparePedalsFunctor</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -36,31 +39,14 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" line="588" column="13"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="user-defined">
-      <memberdef kind="function" id="classvrv_1_1_prepare_pedals_functor_1a2e92281b95d352f6b9e1c8b1be9fed7b" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
-        <type>FunctorCode</type>
-        <definition>FunctorCode vrv::PreparePedalsFunctor::VisitMeasureEnd</definition>
-        <argsstring>(Measure *measure) override</argsstring>
-        <name>VisitMeasureEnd</name>
-        <reimplements refid="classvrv_1_1_functor_interface_1ac0574ac1eed98cd6f39621233ff0bcee">VisitMeasureEnd</reimplements>
-        <param>
-          <type><ref refid="classvrv_1_1_measure" kindref="compound">Measure</ref> *</type>
-          <declname>measure</declname>
-        </param>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" line="600" column="17"/>
-      </memberdef>
+    </sectiondef>
+    <sectiondef kind="user-defined">
       <memberdef kind="function" id="classvrv_1_1_prepare_pedals_functor_1a1df3a50ac3f371882a32761b6e3b2414" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>FunctorCode</type>
         <definition>FunctorCode vrv::PreparePedalsFunctor::VisitPedal</definition>
         <argsstring>(Pedal *pedal) override</argsstring>
         <name>VisitPedal</name>
+        <qualifiedname>vrv::PreparePedalsFunctor::VisitPedal</qualifiedname>
         <reimplements refid="classvrv_1_1_functor_interface_1a32a209470afc9c036a3c004e669ff274">VisitPedal</reimplements>
         <param>
           <type><ref refid="classvrv_1_1_pedal" kindref="compound">Pedal</ref> *</type>
@@ -72,30 +58,147 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" line="601" column="17"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" line="600" column="17"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="private-attrib">
-      <memberdef kind="variable" id="classvrv_1_1_prepare_pedals_functor_1aaea8c495a089fd5b2023a76723ae5daf" prot="private" static="no" mutable="no">
-        <type>std::list&lt; <ref refid="classvrv_1_1_pedal" kindref="compound">Pedal</ref> * &gt;</type>
-        <definition>std::list&lt;Pedal *&gt; vrv::PreparePedalsFunctor::m_pedalLines</definition>
-        <argsstring></argsstring>
-        <name>m_pedalLines</name>
+      <memberdef kind="function" id="classvrv_1_1_prepare_pedals_functor_1aaf7acfbf6fd9b001cf1185f3a8ba1935" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>FunctorCode</type>
+        <definition>FunctorCode vrv::PreparePedalsFunctor::VisitScoreDef</definition>
+        <argsstring>(ScoreDef *scoreDef) override</argsstring>
+        <name>VisitScoreDef</name>
+        <qualifiedname>vrv::PreparePedalsFunctor::VisitScoreDef</qualifiedname>
+        <reimplements refid="classvrv_1_1_functor_interface_1a8565999b5d47469eac6281864c70766d">VisitScoreDef</reimplements>
+        <param>
+          <type><ref refid="classvrv_1_1_score_def" kindref="compound">ScoreDef</ref> *</type>
+          <declname>scoreDef</declname>
+        </param>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" line="612" column="15" bodyfile="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" bodystart="612" bodyend="-1"/>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" line="601" column="17"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="public-func">
+      <memberdef kind="function" id="classvrv_1_1_prepare_pedals_functor_1a3dc01f0c29681eb00b01dcf784fc2ae7" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>FunctorCode</type>
+        <definition>FunctorCode vrv::PreparePedalsFunctor::VisitScoreOrPartElement</definition>
+        <argsstring>(ScoreOrPartElement *scoreOrPart) override</argsstring>
+        <name>VisitScoreOrPartElement</name>
+        <qualifiedname>vrv::PreparePedalsFunctor::VisitScoreOrPartElement</qualifiedname>
+        <reimplements refid="classvrv_1_1_functor_interface_1a520dd0320bf6ca3af0ee15c1ce29de7a">VisitScoreOrPartElement</reimplements>
+        <param>
+          <type><ref refid="classvrv_1_1_score_or_part_element" kindref="compound">ScoreOrPartElement</ref> *</type>
+          <declname>scoreOrPart</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" line="602" column="17"/>
+      </memberdef>
+      <memberdef kind="function" id="classvrv_1_1_prepare_pedals_functor_1a2a74dd2ad1f346256acd16f459ab4278" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>FunctorCode</type>
+        <definition>FunctorCode vrv::PreparePedalsFunctor::VisitStaffDef</definition>
+        <argsstring>(StaffDef *staffDef) override</argsstring>
+        <name>VisitStaffDef</name>
+        <qualifiedname>vrv::PreparePedalsFunctor::VisitStaffDef</qualifiedname>
+        <reimplements refid="classvrv_1_1_functor_interface_1a33cb7a096ef56e953ce3628834cbe525">VisitStaffDef</reimplements>
+        <param>
+          <type><ref refid="classvrv_1_1_staff_def" kindref="compound">StaffDef</ref> *</type>
+          <declname>staffDef</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" line="603" column="17"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-type">
+      <memberdef kind="typedef" id="classvrv_1_1_prepare_pedals_functor_1a95ac18e8de9b48f13537caa3a34bda4a" prot="private" static="no">
+        <type>std::pair&lt; std::vector&lt; int &gt;, std::string &gt;</type>
+        <definition>using vrv::PreparePedalsFunctor::PedalKey =  std::pair&lt;std::vector&lt;int&gt;, std::string&gt;</definition>
+        <argsstring></argsstring>
+        <name>PedalKey</name>
+        <qualifiedname>vrv::PreparePedalsFunctor::PedalKey</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" line="613" column="5" bodyfile="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" bodystart="613" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classvrv_1_1_prepare_pedals_functor_1a403d1a6958130ad4756e9af99e69a0e0" prot="private" static="no" mutable="no">
+        <type>std::map&lt; PedalKey, ActivePedalSegment &gt;</type>
+        <definition>std::map&lt;PedalKey, ActivePedalSegment&gt; vrv::PreparePedalsFunctor::m_activePedals</definition>
+        <argsstring></argsstring>
+        <name>m_activePedals</name>
+        <qualifiedname>vrv::PreparePedalsFunctor::m_activePedals</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" line="619" column="14" bodyfile="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" bodystart="619" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classvrv_1_1_prepare_pedals_functor_1a24c599645913ab9e7ea26cf945e1c6c0" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int vrv::PreparePedalsFunctor::m_nextGrpId</definition>
+        <argsstring></argsstring>
+        <name>m_nextGrpId</name>
+        <qualifiedname>vrv::PreparePedalsFunctor::m_nextGrpId</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" line="621" column="9" bodyfile="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" bodystart="621" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classvrv_1_1_prepare_pedals_functor_1a4cef5c0eb7927c74e46e7dfb03fc3ddd" prot="private" static="no" mutable="no">
+        <type>data_PEDALSTYLE</type>
+        <definition>data_PEDALSTYLE vrv::PreparePedalsFunctor::m_drawingPedalStyle</definition>
+        <argsstring></argsstring>
+        <name>m_drawingPedalStyle</name>
+        <qualifiedname>vrv::PreparePedalsFunctor::m_drawingPedalStyle</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" line="623" column="21" bodyfile="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" bodystart="623" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classvrv_1_1_prepare_pedals_functor_1aa242abb0017de6190c63c0f69c1669ef" prot="private" static="no" mutable="no">
+        <type>std::map&lt; int, data_PEDALSTYLE &gt;</type>
+        <definition>std::map&lt;int, data_PEDALSTYLE&gt; vrv::PreparePedalsFunctor::m_drawingPedalStyleForStaffN</definition>
+        <argsstring></argsstring>
+        <name>m_drawingPedalStyleForStaffN</name>
+        <qualifiedname>vrv::PreparePedalsFunctor::m_drawingPedalStyleForStaffN</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" line="625" column="14" bodyfile="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" bodystart="625" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
       <memberdef kind="function" id="classvrv_1_1_prepare_pedals_functor_1a1659fec8302ddd96913a98f12702eed8" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="virtual">
         <type>bool</type>
         <definition>bool vrv::PreparePedalsFunctor::ImplementsEndInterface</definition>
         <argsstring>() const override</argsstring>
         <name>ImplementsEndInterface</name>
+        <qualifiedname>vrv::PreparePedalsFunctor::ImplementsEndInterface</qualifiedname>
         <reimplements refid="classvrv_1_1_functor_base_1a0cc9af470047efc125f52ebab16adcac">ImplementsEndInterface</reimplements>
         <briefdescription>
 <para>Return true if the functor implements the end interface. </para>
@@ -106,22 +209,30 @@
         </inbodydescription>
         <location file="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" line="594" column="10" bodyfile="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" bodystart="594" bodyend="594"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>This class matches down and up pedal lines. </para>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
-      <node id="4">
-        <label>vrv::FunctorBase</label>
-        <link refid="classvrv_1_1_functor_base"/>
-      </node>
       <node id="2">
         <label>vrv::DocFunctor</label>
         <link refid="classvrv_1_1_doc_functor"/>
         <childnode refid="3" relation="public-inheritance">
         </childnode>
+      </node>
+      <node id="3">
+        <label>vrv::Functor</label>
+        <link refid="classvrv_1_1_functor"/>
+        <childnode refid="4" relation="public-inheritance">
+        </childnode>
+        <childnode refid="5" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>vrv::FunctorBase</label>
+        <link refid="classvrv_1_1_functor_base"/>
       </node>
       <node id="5">
         <label>vrv::FunctorInterface</label>
@@ -133,6 +244,104 @@
         <childnode refid="2" relation="public-inheritance">
         </childnode>
       </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="14">
+        <label>AttBarring</label>
+      </node>
+      <node id="29">
+        <label>AttDistances</label>
+      </node>
+      <node id="15">
+        <label>AttDurationDefault</label>
+      </node>
+      <node id="16">
+        <label>AttDurationRatio</label>
+      </node>
+      <node id="30">
+        <label>AttEndings</label>
+      </node>
+      <node id="38">
+        <label>AttLabelled</label>
+      </node>
+      <node id="17">
+        <label>AttLyricStyle</label>
+      </node>
+      <node id="18">
+        <label>AttMeasureNumbers</label>
+      </node>
+      <node id="19">
+        <label>AttMidiTempo</label>
+      </node>
+      <node id="20">
+        <label>AttMmTempo</label>
+      </node>
+      <node id="21">
+        <label>AttMultinumMeasures</label>
+      </node>
+      <node id="39">
+        <label>AttNNumberLike</label>
+      </node>
+      <node id="22">
+        <label>AttOctaveDefault</label>
+      </node>
+      <node id="31">
+        <label>AttOptimization</label>
+      </node>
+      <node id="23">
+        <label>AttPianoPedals</label>
+      </node>
+      <node id="24">
+        <label>AttSpacing</label>
+      </node>
+      <node id="25">
+        <label>AttSystems</label>
+      </node>
+      <node id="26">
+        <label>AttTextStyle</label>
+      </node>
+      <node id="32">
+        <label>AttTimeBase</label>
+      </node>
+      <node id="33">
+        <label>AttTuning</label>
+      </node>
+      <node id="27">
+        <label>AttTyped</label>
+      </node>
+      <node id="8">
+        <label>vrv::BoundingBox</label>
+        <link refid="classvrv_1_1_bounding_box"/>
+      </node>
+      <node id="6">
+        <label>vrv::Doc</label>
+        <link refid="classvrv_1_1_doc"/>
+        <childnode refid="7" relation="public-inheritance">
+        </childnode>
+        <childnode refid="9" relation="usage">
+          <edgelabel>m_selectionFollowing</edgelabel>
+          <edgelabel>m_selectionPreceding</edgelabel>
+        </childnode>
+        <childnode refid="40" relation="usage">
+          <edgelabel>m_focusRange</edgelabel>
+        </childnode>
+        <childnode refid="42" relation="usage">
+          <edgelabel>m_expansionMap</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>vrv::DocFunctor</label>
+        <link refid="classvrv_1_1_doc_functor"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>m_doc</edgelabel>
+        </childnode>
+      </node>
+      <node id="42">
+        <label>vrv::ExpansionMap</label>
+        <link refid="classvrv_1_1_expansion_map"/>
+      </node>
       <node id="3">
         <label>vrv::Functor</label>
         <link refid="classvrv_1_1_functor"/>
@@ -141,83 +350,126 @@
         <childnode refid="5" relation="public-inheritance">
         </childnode>
       </node>
-    </inheritancegraph>
-    <collaborationgraph>
-      <node id="6">
-        <label>vrv::Doc</label>
-        <link refid="classvrv_1_1_doc"/>
-        <childnode refid="7" relation="public-inheritance">
-        </childnode>
-        <childnode refid="9" relation="usage">
-          <edgelabel>m_focusRange</edgelabel>
-        </childnode>
-        <childnode refid="13" relation="usage">
-          <edgelabel>m_selectionFollowing</edgelabel>
-          <edgelabel>m_selectionPreceding</edgelabel>
-        </childnode>
-        <childnode refid="41" relation="usage">
-          <edgelabel>m_expansionMap</edgelabel>
-        </childnode>
-      </node>
-      <node id="38">
-        <label>vrv::PageElement</label>
-        <link refid="classvrv_1_1_page_element"/>
-        <childnode refid="7" relation="public-inheritance">
-        </childnode>
-        <childnode refid="30" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="25">
-        <label>AttMultinumMeasures</label>
-      </node>
-      <node id="15">
-        <label>vrv::ScoreDefElement</label>
-        <link refid="classvrv_1_1_score_def_element"/>
-        <childnode refid="7" relation="public-inheritance">
-        </childnode>
-        <childnode refid="16" relation="public-inheritance">
-        </childnode>
-        <childnode refid="30" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="20">
-        <label>AttDurationRatio</label>
-      </node>
       <node id="4">
         <label>vrv::FunctorBase</label>
         <link refid="classvrv_1_1_functor_base"/>
       </node>
+      <node id="5">
+        <label>vrv::FunctorInterface</label>
+        <link refid="classvrv_1_1_functor_interface"/>
+      </node>
+      <node id="13">
+        <label>vrv::Interface</label>
+        <link refid="classvrv_1_1_interface"/>
+      </node>
+      <node id="7">
+        <label>vrv::Object</label>
+        <link refid="classvrv_1_1_object"/>
+        <childnode refid="8" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="28">
+        <label>vrv::ObjectListInterface</label>
+        <link refid="classvrv_1_1_object_list_interface"/>
+      </node>
+      <node id="9">
+        <label>vrv::Page</label>
+        <link refid="classvrv_1_1_page"/>
+        <childnode refid="7" relation="public-inheritance">
+        </childnode>
+        <childnode refid="10" relation="usage">
+          <edgelabel>m_drawingScoreDef</edgelabel>
+        </childnode>
+        <childnode refid="34" relation="usage">
+          <edgelabel>m_score</edgelabel>
+          <edgelabel>m_scoreEnd</edgelabel>
+        </childnode>
+      </node>
+      <node id="35">
+        <label>vrv::PageElement</label>
+        <link refid="classvrv_1_1_page_element"/>
+        <childnode refid="7" relation="public-inheritance">
+        </childnode>
+        <childnode refid="27" relation="public-inheritance">
+        </childnode>
+      </node>
       <node id="37">
-        <label>vrv::ScoreOrPartElement</label>
-        <link refid="classvrv_1_1_score_or_part_element"/>
+        <label>vrv::PageMilestoneEnd</label>
+        <link refid="classvrv_1_1_page_milestone_end"/>
+        <childnode refid="35" relation="public-inheritance">
+        </childnode>
+        <childnode refid="7" relation="usage">
+          <edgelabel>m_start</edgelabel>
+        </childnode>
+      </node>
+      <node id="36">
+        <label>vrv::PageMilestoneInterface</label>
+        <link refid="classvrv_1_1_page_milestone_interface"/>
+        <childnode refid="37" relation="usage">
+          <edgelabel>m_end</edgelabel>
+        </childnode>
+      </node>
+      <node id="40">
+        <label>vrv::PageRange</label>
+        <link refid="classvrv_1_1_page_range"/>
+        <childnode refid="41" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="41">
+        <label>vrv::Pages</label>
+        <link refid="classvrv_1_1_pages"/>
+        <childnode refid="7" relation="public-inheritance">
+        </childnode>
         <childnode refid="38" relation="public-inheritance">
         </childnode>
         <childnode refid="39" relation="public-inheritance">
         </childnode>
+      </node>
+      <node id="1">
+        <label>vrv::PreparePedalsFunctor</label>
+        <link refid="classvrv_1_1_prepare_pedals_functor"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="10">
+        <label>vrv::ScoreDef</label>
+        <link refid="classvrv_1_1_score_def"/>
         <childnode refid="11" relation="public-inheritance">
+        </childnode>
+        <childnode refid="28" relation="public-inheritance">
+        </childnode>
+        <childnode refid="29" relation="public-inheritance">
+        </childnode>
+        <childnode refid="30" relation="public-inheritance">
+        </childnode>
+        <childnode refid="31" relation="public-inheritance">
+        </childnode>
+        <childnode refid="32" relation="public-inheritance">
+        </childnode>
+        <childnode refid="33" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="11">
+        <label>vrv::ScoreDefElement</label>
+        <link refid="classvrv_1_1_score_def_element"/>
+        <childnode refid="7" relation="public-inheritance">
         </childnode>
         <childnode refid="12" relation="public-inheritance">
         </childnode>
+        <childnode refid="27" relation="public-inheritance">
+        </childnode>
       </node>
-      <node id="29">
-        <label>AttSystems</label>
-      </node>
-      <node id="18">
-        <label>AttBarring</label>
-      </node>
-      <node id="32">
-        <label>AttDistances</label>
-      </node>
-      <node id="30">
-        <label>AttTyped</label>
-      </node>
-      <node id="8">
-        <label>vrv::BoundingBox</label>
-        <link refid="classvrv_1_1_bounding_box"/>
-      </node>
-      <node id="16">
+      <node id="12">
         <label>vrv::ScoreDefInterface</label>
         <link refid="classvrv_1_1_score_def_interface"/>
+        <childnode refid="13" relation="public-inheritance">
+        </childnode>
+        <childnode refid="14" relation="public-inheritance">
+        </childnode>
+        <childnode refid="15" relation="public-inheritance">
+        </childnode>
+        <childnode refid="16" relation="public-inheritance">
+        </childnode>
         <childnode refid="17" relation="public-inheritance">
         </childnode>
         <childnode refid="18" relation="public-inheritance">
@@ -238,165 +490,21 @@
         </childnode>
         <childnode refid="26" relation="public-inheritance">
         </childnode>
-        <childnode refid="27" relation="public-inheritance">
-        </childnode>
-        <childnode refid="28" relation="public-inheritance">
-        </childnode>
-        <childnode refid="29" relation="public-inheritance">
-        </childnode>
       </node>
-      <node id="36">
-        <label>AttTuning</label>
-      </node>
-      <node id="17">
-        <label>vrv::Interface</label>
-        <link refid="classvrv_1_1_interface"/>
-      </node>
-      <node id="24">
-        <label>AttMmTempo</label>
-      </node>
-      <node id="23">
-        <label>AttMidiTempo</label>
-      </node>
-      <node id="10">
-        <label>vrv::Pages</label>
-        <link refid="classvrv_1_1_pages"/>
-        <childnode refid="7" relation="public-inheritance">
-        </childnode>
-        <childnode refid="11" relation="public-inheritance">
-        </childnode>
-        <childnode refid="12" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="33">
-        <label>AttEndings</label>
-      </node>
-      <node id="28">
-        <label>AttSpacing</label>
-      </node>
-      <node id="39">
-        <label>vrv::PageMilestoneInterface</label>
-        <link refid="classvrv_1_1_page_milestone_interface"/>
-        <childnode refid="40" relation="usage">
-          <edgelabel>m_end</edgelabel>
-        </childnode>
-      </node>
-      <node id="26">
-        <label>AttOctaveDefault</label>
-      </node>
-      <node id="2">
-        <label>vrv::DocFunctor</label>
-        <link refid="classvrv_1_1_doc_functor"/>
-        <childnode refid="3" relation="public-inheritance">
-        </childnode>
-        <childnode refid="6" relation="usage">
-          <edgelabel>m_doc</edgelabel>
-        </childnode>
-      </node>
-      <node id="40">
-        <label>vrv::PageMilestoneEnd</label>
-        <link refid="classvrv_1_1_page_milestone_end"/>
-        <childnode refid="38" relation="public-inheritance">
-        </childnode>
-        <childnode refid="7" relation="usage">
-          <edgelabel>m_start</edgelabel>
-        </childnode>
-      </node>
-      <node id="5">
-        <label>vrv::FunctorInterface</label>
-        <link refid="classvrv_1_1_functor_interface"/>
-      </node>
-      <node id="41">
-        <label>vrv::ExpansionMap</label>
-        <link refid="classvrv_1_1_expansion_map"/>
-      </node>
-      <node id="9">
-        <label>vrv::PageRange</label>
-        <link refid="classvrv_1_1_page_range"/>
-        <childnode refid="10" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="21">
-        <label>AttLyricStyle</label>
-      </node>
-      <node id="19">
-        <label>AttDurationDefault</label>
-      </node>
-      <node id="14">
-        <label>vrv::ScoreDef</label>
-        <link refid="classvrv_1_1_score_def"/>
-        <childnode refid="15" relation="public-inheritance">
-        </childnode>
-        <childnode refid="31" relation="public-inheritance">
-        </childnode>
-        <childnode refid="32" relation="public-inheritance">
-        </childnode>
-        <childnode refid="33" relation="public-inheritance">
-        </childnode>
-        <childnode refid="34" relation="public-inheritance">
-        </childnode>
+      <node id="34">
+        <label>vrv::ScoreOrPartElement</label>
+        <link refid="classvrv_1_1_score_or_part_element"/>
         <childnode refid="35" relation="public-inheritance">
         </childnode>
         <childnode refid="36" relation="public-inheritance">
         </childnode>
-      </node>
-      <node id="1">
-        <label>vrv::PreparePedalsFunctor</label>
-        <link refid="classvrv_1_1_prepare_pedals_functor"/>
-        <childnode refid="2" relation="public-inheritance">
+        <childnode refid="38" relation="public-inheritance">
         </childnode>
-      </node>
-      <node id="34">
-        <label>AttOptimization</label>
-      </node>
-      <node id="27">
-        <label>AttPianoPedals</label>
-      </node>
-      <node id="7">
-        <label>vrv::Object</label>
-        <link refid="classvrv_1_1_object"/>
-        <childnode refid="8" relation="public-inheritance">
+        <childnode refid="39" relation="public-inheritance">
         </childnode>
-      </node>
-      <node id="22">
-        <label>AttMeasureNumbers</label>
-      </node>
-      <node id="31">
-        <label>vrv::ObjectListInterface</label>
-        <link refid="classvrv_1_1_object_list_interface"/>
-      </node>
-      <node id="3">
-        <label>vrv::Functor</label>
-        <link refid="classvrv_1_1_functor"/>
-        <childnode refid="4" relation="public-inheritance">
-        </childnode>
-        <childnode refid="5" relation="public-inheritance">
-        </childnode>
-      </node>
-      <node id="13">
-        <label>vrv::Page</label>
-        <link refid="classvrv_1_1_page"/>
-        <childnode refid="7" relation="public-inheritance">
-        </childnode>
-        <childnode refid="14" relation="usage">
-          <edgelabel>m_drawingScoreDef</edgelabel>
-        </childnode>
-        <childnode refid="37" relation="usage">
-          <edgelabel>m_score</edgelabel>
-          <edgelabel>m_scoreEnd</edgelabel>
-        </childnode>
-      </node>
-      <node id="35">
-        <label>AttTimeBase</label>
-      </node>
-      <node id="12">
-        <label>AttNNumberLike</label>
-      </node>
-      <node id="11">
-        <label>AttLabelled</label>
       </node>
     </collaborationgraph>
-    <location file="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" line="581" column="1" bodyfile="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" bodystart="581" bodyend="613"/>
+    <location file="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" line="581" column="1" bodyfile="/home/runner/work/verovio/verovio/include/vrv/preparedatafunctor.h" bodystart="581" bodyend="626"/>
     <listofallmembers>
       <member refid="classvrv_1_1_doc_functor_1a25eb1412bf1c48280933292b0dd26c39" prot="public" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>DocFunctor</name></member>
       <member refid="classvrv_1_1_functor_1a49b8e700f8f3b3b232d6a7e558438908" prot="public" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>Functor</name></member>
@@ -404,16 +512,20 @@
       <member refid="classvrv_1_1_functor_interface_1a7a1d67dea0f876f2a8dc736204ec6603" prot="public" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>FunctorInterface</name></member>
       <member refid="classvrv_1_1_functor_base_1a7ed4d14dc996ffe7a86231566fd9e06b" prot="public" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>GetCode</name></member>
       <member refid="classvrv_1_1_functor_base_1a1dc2bd77ebadb86695b34484c72d3d6a" prot="public" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>GetDirection</name></member>
-      <member refid="classvrv_1_1_doc_functor_1a529b3b4a949efdad3088db07eb96f6f3" prot="public" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>GetDoc</name></member>
-      <member refid="classvrv_1_1_functor_base_1abd2a529c6eb36f4fe29ef14792766433" prot="public" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>GetFilters</name></member>
+      <member refid="classvrv_1_1_doc_functor_1a7a37d0b80f9ebcc322d09f8e0900ebd4" prot="public" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>GetDoc</name></member>
+      <member refid="classvrv_1_1_functor_base_1a00809a2a64dbe984162ea81b903c3e29" prot="public" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>GetFilters</name></member>
       <member refid="classvrv_1_1_prepare_pedals_functor_1a1659fec8302ddd96913a98f12702eed8" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>ImplementsEndInterface</name></member>
+      <member refid="classvrv_1_1_prepare_pedals_functor_1a403d1a6958130ad4756e9af99e69a0e0" prot="private" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>m_activePedals</name></member>
       <member refid="classvrv_1_1_doc_functor_1a7ea8ec6a07220ec7287e648e0a4ce8df" prot="protected" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>m_doc</name></member>
-      <member refid="classvrv_1_1_prepare_pedals_functor_1aaea8c495a089fd5b2023a76723ae5daf" prot="private" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>m_pedalLines</name></member>
+      <member refid="classvrv_1_1_prepare_pedals_functor_1a4cef5c0eb7927c74e46e7dfb03fc3ddd" prot="private" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>m_drawingPedalStyle</name></member>
+      <member refid="classvrv_1_1_prepare_pedals_functor_1aa242abb0017de6190c63c0f69c1669ef" prot="private" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>m_drawingPedalStyleForStaffN</name></member>
+      <member refid="classvrv_1_1_prepare_pedals_functor_1a24c599645913ab9e7ea26cf945e1c6c0" prot="private" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>m_nextGrpId</name></member>
+      <member refid="classvrv_1_1_prepare_pedals_functor_1a95ac18e8de9b48f13537caa3a34bda4a" prot="private" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>PedalKey</name></member>
       <member refid="classvrv_1_1_prepare_pedals_functor_1a707c18dacfa05531d004718cdbce67a4" prot="public" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>PreparePedalsFunctor</name></member>
       <member refid="classvrv_1_1_functor_base_1a08c690f2a45f5c15e38c86f1d461f02c" prot="public" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>ResetCode</name></member>
       <member refid="classvrv_1_1_functor_base_1af34204cf6852d525df006eb588cb2111" prot="public" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>SetCode</name></member>
       <member refid="classvrv_1_1_functor_base_1a1626c36afa525748588b3de2d4312907" prot="public" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>SetDirection</name></member>
-      <member refid="classvrv_1_1_functor_base_1a459bb10918c10c82573d644054c18d13" prot="public" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>SetFilters</name></member>
+      <member refid="classvrv_1_1_functor_base_1a6b5f023edfde699ead8ae3f8cc4245ea" prot="public" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>SetFilters</name></member>
       <member refid="classvrv_1_1_functor_base_1a8ee0a7ab511cfc7e2ea1367212b42617" prot="public" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>SetVisibleOnly</name></member>
       <member refid="classvrv_1_1_functor_base_1ad3c83180489aa76f1afb5b5e6fa0c52e" prot="public" virt="non-virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisibleOnly</name></member>
       <member refid="classvrv_1_1_functor_interface_1acd94de717a9eb6601de2b1c48878ac36" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitAccid</name></member>
@@ -545,7 +657,7 @@
       <member refid="classvrv_1_1_functor_interface_1ad128b5777dd03b5f74206c31ddd5e464" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitMeasure</name></member>
       <member refid="classvrv_1_1_functor_interface_1ab29e108ec8ccfac5798f8411559ccf7a" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitMeasureAligner</name></member>
       <member refid="classvrv_1_1_functor_interface_1ac3b027742e0c46243eb4b7cfe1dd50ab" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitMeasureAlignerEnd</name></member>
-      <member refid="classvrv_1_1_prepare_pedals_functor_1a2e92281b95d352f6b9e1c8b1be9fed7b" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitMeasureEnd</name></member>
+      <member refid="classvrv_1_1_functor_interface_1ac0574ac1eed98cd6f39621233ff0bcee" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitMeasureEnd</name></member>
       <member refid="classvrv_1_1_functor_interface_1ad0cb80221b52c0f84f6f9b113fe3f1f9" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitMensur</name></member>
       <member refid="classvrv_1_1_functor_interface_1ad5274bc1fa7d42487447b59aae7eaab0" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitMensurEnd</name></member>
       <member refid="classvrv_1_1_functor_interface_1a7910c2579969a2a82b079568fcdeed9a" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitMeterSig</name></member>
@@ -627,12 +739,12 @@
       <member refid="classvrv_1_1_functor_interface_1af55a42c30bd3a45228f6777ebd0143a8" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitSb</name></member>
       <member refid="classvrv_1_1_functor_interface_1abeb10c937514cfcae8c040a0060162c9" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitSbEnd</name></member>
       <member refid="classvrv_1_1_functor_interface_1add596524e106d0aad0afb99f322eaea7" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitScore</name></member>
-      <member refid="classvrv_1_1_functor_interface_1a8565999b5d47469eac6281864c70766d" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitScoreDef</name></member>
+      <member refid="classvrv_1_1_prepare_pedals_functor_1aaf7acfbf6fd9b001cf1185f3a8ba1935" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitScoreDef</name></member>
       <member refid="classvrv_1_1_functor_interface_1a616302f40042a408f4e2131d5190317a" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitScoreDefElement</name></member>
       <member refid="classvrv_1_1_functor_interface_1aa91f866e66afacb77880f0c43042e90f" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitScoreDefElementEnd</name></member>
       <member refid="classvrv_1_1_functor_interface_1a48ca2aea98cebc411414e197a11d2192" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitScoreDefEnd</name></member>
       <member refid="classvrv_1_1_functor_interface_1a6f661646e07355884c24db1a5cadfb91" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitScoreEnd</name></member>
-      <member refid="classvrv_1_1_functor_interface_1a520dd0320bf6ca3af0ee15c1ce29de7a" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitScoreOrPartElement</name></member>
+      <member refid="classvrv_1_1_prepare_pedals_functor_1a3dc01f0c29681eb00b01dcf784fc2ae7" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitScoreOrPartElement</name></member>
       <member refid="classvrv_1_1_functor_interface_1a3b7ea0d4a431319bc1f911cfe6b44874" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitScoreOrPartElementEnd</name></member>
       <member refid="classvrv_1_1_functor_interface_1aef52cba275e4f753832b4b70929349d8" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitSection</name></member>
       <member refid="classvrv_1_1_functor_interface_1a80b4b1d9425101a7cab9b1cb42194282" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitSectionEnd</name></member>
@@ -643,7 +755,7 @@
       <member refid="classvrv_1_1_functor_interface_1a1956d3f16097d400f7f042badda376a2" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitStaff</name></member>
       <member refid="classvrv_1_1_functor_interface_1a5c5bb00d27fa5a77a4d1c4cc73307f4e" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitStaffAlignment</name></member>
       <member refid="classvrv_1_1_functor_interface_1a6e96bd107bfd3b335547e679a031d73f" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitStaffAlignmentEnd</name></member>
-      <member refid="classvrv_1_1_functor_interface_1a33cb7a096ef56e953ce3628834cbe525" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitStaffDef</name></member>
+      <member refid="classvrv_1_1_prepare_pedals_functor_1a2a74dd2ad1f346256acd16f459ab4278" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitStaffDef</name></member>
       <member refid="classvrv_1_1_functor_interface_1a7f81bc1bcfbc36be4465eec25f81c340" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitStaffDefEnd</name></member>
       <member refid="classvrv_1_1_functor_interface_1a4b80ed3481267850344d5fde93995521" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitStaffEnd</name></member>
       <member refid="classvrv_1_1_functor_interface_1a215c0a2be993402ee52255e3e9f21334" prot="public" virt="virtual"><scope>vrv::PreparePedalsFunctor</scope><name>VisitStaffGrp</name></member>

@@ -25,7 +25,7 @@
 var NAVTREE =
 [
   [ "Verovio", "index.html", [
-    [ "Modules", "modules.html", "modules" ],
+    [ "Topics", "topics.html", "topics" ],
     [ "Classes", "annotated.html", [
       [ "Class List", "annotated.html", "annotated_dup" ],
       [ "Class Index", "classes.html", null ],
@@ -47,41 +47,18 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "abbr_8h_source.html",
-"classvrv_1_1_adjust_ossia_staff_def_functor.html#ae595bb9ce38b8107e1bc19020a1a44f1",
-"classvrv_1_1_app.html#a03151f608ed89d30ee7fff04fd506bc5",
-"classvrv_1_1_beam_element_coord.html#a87b8c722e99d658486232481f61979c2",
-"classvrv_1_1_caesura.html#a61285075b2796212e53c4db819639051",
-"classvrv_1_1_collect_and_process.html#a772fb9abe1ca5a76cb32bb5da913a22f",
-"classvrv_1_1_const_functor_interface.html#ade181cbf1e8ebb9c39dd71b882e84f9e",
-"classvrv_1_1_cursor.html#ac4e2e5b2ab236374215d589426f3f562",
-"classvrv_1_1_doc.html#a2375896e4a43e3a23c798c48fd5a8f70",
-"classvrv_1_1_dynam.html#aedec545385fa0d3d2a70bb8197aab290",
-"classvrv_1_1_ending.html#a2f322dc416cd68b48ac2692e173f489d",
-"classvrv_1_1_find_spanned_layer_elements_functor.html#a12a593f2197e4b35a39d2b147d485412",
-"classvrv_1_1_functor_interface.html#a240df75dc3b51ecbfad569527491677d",
-"classvrv_1_1_g_a_b_c_input.html#acc4fa3c4618ed379ad2992c726d88789",
-"classvrv_1_1_humdrum_input.html",
-"classvrv_1_1_humdrum_input.html#a96bc6ed7f6195d0c9347a8d6914a6200",
-"classvrv_1_1_init_max_measure_duration_functor.html#ab47a268ad729e915f683135d14396eda",
-"classvrv_1_1_layer.html#ae4ab5665285cd18a1784d83cf7fb41c5",
-"classvrv_1_1_m_e_i_input.html#a951053a328bc96692ee8f3a620aa4404",
-"classvrv_1_1_measure_aligner.html#ad32c2551ae190f29ae458fbe5185a025",
-"classvrv_1_1_object.html#a1f38d88b64a7f79bfea9303a16c1f556",
-"classvrv_1_1_option.html#a605929a76631b73d73b83d8ecf6ed101",
-"classvrv_1_1_options.html#a68f639357c0a5e439e81bad3a2e07f09",
-"classvrv_1_1_page.html#a1961ef25e7007de65fd7d68f37c78af5",
-"classvrv_1_1_point.html#af2aff1e06b6b00c9e3941adeeb52d0e4",
-"classvrv_1_1_refrain.html#ad12233f99bfa2766ce30130a5893730d",
-"classvrv_1_1_running_element.html#ad72120452b33134d7e92522e88864984",
-"classvrv_1_1_scoring_up_functor.html#a71550bf318d5e94104be06d0425cd582",
-"classvrv_1_1_staff_def.html#a5b130da96f4e9bf269dc12fd2c5f1952",
-"classvrv_1_1_syl.html#a0131f2864a12c619d24ae1d6b5611b07",
-"classvrv_1_1_tab_grp.html#a04acee72bd2fed1bd113497fbe99dc6e",
-"classvrv_1_1_toolkit.html#a3a00a9335de59deb1dd2785d5c944397",
-"classvrv_1_1_tuplet_bracket.html#a82b5940e92da188eaa80c7c25f785716",
-"classvrv_1_1_view.html#acb648bb781cabe48e14c5402d40aca06",
-"layer_8h_source.html"
+"classvrv_1_1_b_trem.html#a9963ff35c8b7abea13d52f912e3c83ea",
+"classvrv_1_1_device_context.html#add3f8f7311be33418da67be3ff905847",
+"classvrv_1_1_find_all_referring_objects_functor.html",
+"classvrv_1_1_layer_def.html#aa9cb25251f86a26f94502cc13fceb9c4",
+"classvrv_1_1_music_xml_output.html",
+"classvrv_1_1_page_range.html#ad2e25c7d9b188200da71ce669cd76271",
+"classvrv_1_1_score_def_interface.html#a18894cce558b97f738253e4dd05cf3c2",
+"classvrv_1_1_system_aligner.html#ab6b0e36e540076316ca9c3e242a400a7",
+"classvrv_1_1_verse.html#a5022420900bb50d029ad1226325b42aa",
+"restore_8h_source.html"
 ];
 
-var SYNCONMSG = 'click to disable panel synchronisation';
-var SYNCOFFMSG = 'click to enable panel synchronisation';
+var SYNCONMSG = 'click to disable panel synchronization';
+var SYNCOFFMSG = 'click to enable panel synchronization';
+var LISTOFALLMEMBERS = 'List of all members';

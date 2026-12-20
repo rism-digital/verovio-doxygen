@@ -7,6 +7,7 @@ var classvrv_1_1_floating_curve_positioner =
     [ "ClearSpannedElements", "classvrv_1_1_floating_curve_positioner.html#acf6229982048e963f98e56b66074d33f", null ],
     [ "GetSpannedElements", "classvrv_1_1_floating_curve_positioner.html#aefec39dd4e558c3bd02998144285cccc", null ],
     [ "MoveFrontHorizontal", "classvrv_1_1_floating_curve_positioner.html#a4fbc85ac14f92d9d51fe346f56a5a574", null ],
+    [ "ResetCachedLayout", "classvrv_1_1_floating_curve_positioner.html#a72096d5586718a657eb821147f3a47f4", null ],
     [ "ResetCurveParams", "classvrv_1_1_floating_curve_positioner.html#a91f91d2639e931d321fae0dc47dd2f07", null ],
     [ "UpdateCurveParams", "classvrv_1_1_floating_curve_positioner.html#a30ccff64031b6f8e36666e5ff1890223", null ]
 ];

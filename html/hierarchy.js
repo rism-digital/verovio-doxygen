@@ -504,6 +504,7 @@ var hierarchy =
       [ "vrv::Ending", "classvrv_1_1_ending.html", null ],
       [ "vrv::Gliss", "classvrv_1_1_gliss.html", null ],
       [ "vrv::Octave", "classvrv_1_1_octave.html", null ],
+      [ "vrv::Pedal", "classvrv_1_1_pedal.html", null ],
       [ "vrv::Trill", "classvrv_1_1_trill.html", null ]
     ] ],
     [ "AttLineRendBase", null, [
@@ -514,6 +515,7 @@ var hierarchy =
       [ "vrv::Gliss", "classvrv_1_1_gliss.html", null ],
       [ "vrv::Hairpin", "classvrv_1_1_hairpin.html", null ],
       [ "vrv::Octave", "classvrv_1_1_octave.html", null ],
+      [ "vrv::Pedal", "classvrv_1_1_pedal.html", null ],
       [ "vrv::Slur", "classvrv_1_1_slur.html", null ],
       [ "vrv::Tie", "classvrv_1_1_tie.html", null ]
     ] ],
@@ -881,6 +883,9 @@ var hierarchy =
     [ "AttTextRendition", null, [
       [ "vrv::Rend", "classvrv_1_1_rend.html", null ]
     ] ],
+    [ "AttTextStyle", null, [
+      [ "vrv::ScoreDefInterface", "classvrv_1_1_score_def_interface.html", null ]
+    ] ],
     [ "AttTiePresent", null, [
       [ "vrv::Chord", "classvrv_1_1_chord.html", null ],
       [ "vrv::Note", "classvrv_1_1_note.html", null ]
@@ -1097,7 +1102,8 @@ var hierarchy =
       ] ]
     ] ],
     [ "vrv::Brush", "classvrv_1_1_brush.html", null ],
-    [ "vrv::ClassRegistrar< T >", "classvrv_1_1_class_registrar.html", null ],
+    [ "vrv::ClassRegistrar&lt; T &gt;", "classvrv_1_1_class_registrar.html", null ],
+    [ "vrv::Clipboard", "classvrv_1_1_clipboard.html", null ],
     [ "vrv::ClosestBB", "structvrv_1_1_closest_b_b.html", null ],
     [ "vrv::ClosestNeume", "structvrv_1_1_closest_neume.html", null ],
     [ "vrv::CollectAndProcess", "classvrv_1_1_collect_and_process.html", [
@@ -1161,6 +1167,7 @@ var hierarchy =
     ] ],
     [ "vrv::ControlPointAdjustment", "structvrv_1_1_control_point_adjustment.html", null ],
     [ "vrv::ControlPointConstraint", "structvrv_1_1_control_point_constraint.html", null ],
+    [ "vrv::FontStore::Counters", "structvrv_1_1_font_store_1_1_counters.html", null ],
     [ "vrv::CurveSpannedElement", "classvrv_1_1_curve_spanned_element.html", null ],
     [ "vrv::CustomTuning", "classvrv_1_1_custom_tuning.html", null ],
     [ "vrv::LedgerLine::Dash", "classvrv_1_1_ledger_line_1_1_dash.html", null ],
@@ -1186,13 +1193,20 @@ var hierarchy =
       ] ]
     ] ],
     [ "vrv::ExpansionMap", "classvrv_1_1_expansion_map.html", null ],
+    [ "vrv::FontStore::FaceIdentity", "structvrv_1_1_font_store_1_1_face_identity.html", null ],
     [ "vrv::FeatureExtractor", "classvrv_1_1_feature_extractor.html", null ],
     [ "vrv::Filters", "classvrv_1_1_filters.html", null ],
+    [ "vrv::FontStore::FontFile", "structvrv_1_1_font_store_1_1_font_file.html", null ],
     [ "vrv::FontInfo", "classvrv_1_1_font_info.html", null ],
+    [ "vrv::FontStore", "classvrv_1_1_font_store.html", null ],
+    [ "std::formatter", null, [
+      [ "std::formatter< E >", "structstd_1_1formatter_3_01_e_01_4.html", null ]
+    ] ],
     [ "vrv::Fraction", "classvrv_1_1_fraction.html", null ],
     [ "vrv::FunctorBase", "classvrv_1_1_functor_base.html", [
       [ "vrv::ConstFunctor", "classvrv_1_1_const_functor.html", null ],
       [ "vrv::Functor", "classvrv_1_1_functor.html", [
+        [ "vrv::AddLayerFunctor", "classvrv_1_1_add_layer_functor.html", null ],
         [ "vrv::AddStaffFunctor", "classvrv_1_1_add_staff_functor.html", null ],
         [ "vrv::AdjustXOverflowFunctor", "classvrv_1_1_adjust_x_overflow_functor.html", null ],
         [ "vrv::AdjustXRelForTranscriptionFunctor", "classvrv_1_1_adjust_x_rel_for_transcription_functor.html", null ],
@@ -1203,6 +1217,7 @@ var hierarchy =
         [ "vrv::ConvertToPageBasedFunctor", "classvrv_1_1_convert_to_page_based_functor.html", null ],
         [ "vrv::ConvertToUnCastOffMensuralFunctor", "classvrv_1_1_convert_to_un_cast_off_mensural_functor.html", null ],
         [ "vrv::CursorFunctor", "classvrv_1_1_cursor_functor.html", null ],
+        [ "vrv::DeleteLayerFunctor", "classvrv_1_1_delete_layer_functor.html", null ],
         [ "vrv::DeleteStaffFunctor", "classvrv_1_1_delete_staff_functor.html", null ],
         [ "vrv::DocFunctor", "classvrv_1_1_doc_functor.html", [
           [ "vrv::AdjustAccidXFunctor", "classvrv_1_1_adjust_accid_x_functor.html", null ],
@@ -1269,7 +1284,8 @@ var hierarchy =
           [ "vrv::TransposeFunctor", "classvrv_1_1_transpose_functor.html", [
             [ "vrv::TransposeSelectedMdivFunctor", "classvrv_1_1_transpose_selected_mdiv_functor.html", null ],
             [ "vrv::TransposeToSoundingPitchFunctor", "classvrv_1_1_transpose_to_sounding_pitch_functor.html", null ]
-          ] ]
+          ] ],
+          [ "vrv::UpdateStaffGrpFunctor", "classvrv_1_1_update_staff_grp_functor.html", null ]
         ] ],
         [ "vrv::FindAllByComparisonFunctor", "classvrv_1_1_find_all_by_comparison_functor.html", null ],
         [ "vrv::InitMaxMeasureDurationFunctor", "classvrv_1_1_init_max_measure_duration_functor.html", null ],
@@ -1317,6 +1333,9 @@ var hierarchy =
       [ "vrv::Functor", "classvrv_1_1_functor.html", null ]
     ] ],
     [ "vrv::Glyph", "classvrv_1_1_glyph.html", null ],
+    [ "vrv::FontStore::GlyphAnchor", "structvrv_1_1_font_store_1_1_glyph_anchor.html", null ],
+    [ "vrv::FontStore::GlyphMetrics", "structvrv_1_1_font_store_1_1_glyph_metrics.html", null ],
+    [ "vrv::FontStore::GlyphPlacement", "structvrv_1_1_font_store_1_1_glyph_placement.html", null ],
     [ "vrv::HumdrumReferenceItem", "structvrv_1_1_humdrum_reference_item.html", null ],
     [ "vrv::HumdrumSignifiers", "classvrv_1_1_humdrum_signifiers.html", null ],
     [ "vrv::Input", "classvrv_1_1_input.html", [
@@ -1350,6 +1369,7 @@ var hierarchy =
     [ "vrv::KeyAccidInfo", "structvrv_1_1_key_accid_info.html", null ],
     [ "vrv::LedgerLine", "classvrv_1_1_ledger_line.html", null ],
     [ "vrv::cmme::mensInfo", "structvrv_1_1cmme_1_1mens_info.html", null ],
+    [ "vrv::MIDIBuilder", "classvrv_1_1_m_i_d_i_builder.html", null ],
     [ "vrv::MIDIHeldNote", "structvrv_1_1_m_i_d_i_held_note.html", null ],
     [ "vrv::MIDINote", "structvrv_1_1_m_i_d_i_note.html", null ],
     [ "vrv::NearEndCollision", "structvrv_1_1_near_end_collision.html", null ],
@@ -1404,6 +1424,7 @@ var hierarchy =
       [ "vrv::MEIOutput", "classvrv_1_1_m_e_i_output.html", [
         [ "vrv::MEIOutputExtended", "classvrv_1_1_m_e_i_output_extended.html", null ]
       ] ],
+      [ "vrv::MusicXmlOutput", "classvrv_1_1_music_xml_output.html", null ],
       [ "vrv::PAEOutput", "classvrv_1_1_p_a_e_output.html", null ]
     ] ],
     [ "vrv::PageMilestoneInterface", "classvrv_1_1_page_milestone_interface.html", [
@@ -1416,6 +1437,7 @@ var hierarchy =
     [ "vrv::Resources", "classvrv_1_1_resources.html", null ],
     [ "vrv::RuntimeClock", "classvrv_1_1_runtime_clock.html", null ],
     [ "vrv::SegmentedLine", "classvrv_1_1_segmented_line.html", null ],
+    [ "vrv::FontStore::ShapedRun", "structvrv_1_1_font_store_1_1_shaped_run.html", null ],
     [ "vrv::SpannedElements", "structvrv_1_1_spanned_elements.html", null ],
     [ "vrv::StaffDefDrawingInterface", "classvrv_1_1_staff_def_drawing_interface.html", [
       [ "vrv::StaffDef", "classvrv_1_1_staff_def.html", null ]
@@ -1434,6 +1456,7 @@ var hierarchy =
     ] ],
     [ "vrv::TabCourseSort", "classvrv_1_1_tab_course_sort.html", null ],
     [ "vrv::TextDrawingParams", "classvrv_1_1_text_drawing_params.html", null ],
+    [ "vrv::TextEnclosure", "structvrv_1_1_text_enclosure.html", null ],
     [ "vrv::TextExtend", "classvrv_1_1_text_extend.html", null ],
     [ "vrv::Timemap", "classvrv_1_1_timemap.html", null ],
     [ "vrv::TimemapEntry", "structvrv_1_1_timemap_entry.html", null ],
